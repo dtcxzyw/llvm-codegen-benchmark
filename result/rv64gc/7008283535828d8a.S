@@ -1,22 +1,24 @@
 func0000000000000005:
 	lui	a2, 16
 	addi	a2, a2, -1
-	and	a1, a1, a2
 	and	a0, a0, a2
-	sub	a0, a0, a1
-	srai	a1, a0, 63
-	xor	a0, a0, a1
+	and	a1, a1, a2
+	bltu	a1, a0, .LBB0_2
+	sub	a0, a1, a0
+	ret
+.LBB0_2:
 	sub	a0, a0, a1
 	ret
 
 func0000000000000007:
 	lui	a2, 16
 	addi	a2, a2, -1
-	and	a1, a1, a2
 	and	a0, a0, a2
-	sub	a0, a0, a1
-	srai	a1, a0, 63
-	xor	a0, a0, a1
+	and	a1, a1, a2
+	bltu	a1, a0, .LBB1_2
+	sub	a0, a1, a0
+	ret
+.LBB1_2:
 	sub	a0, a0, a1
 	ret
 

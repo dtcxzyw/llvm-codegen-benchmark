@@ -1,19 +1,26 @@
 func00000000000014ca:
+	li	a1, 1
 	sext.w	a0, a0
-	addi	a0, a0, -1
-	srai	a1, a0, 63
-	xor	a0, a0, a1
-	subw	a0, a0, a1
+	blt	a1, a0, .LBB0_2
+	subw	a0, a1, a0
+	slti	a0, a0, 100
+	xori	a0, a0, 1
+	ret
+.LBB0_2:
+	addiw	a0, a0, -1
 	slti	a0, a0, 100
 	xori	a0, a0, 1
 	ret
 
 func00000000000014c6:
+	li	a1, 1
 	sext.w	a0, a0
-	addi	a0, a0, -1
-	srai	a1, a0, 63
-	xor	a0, a0, a1
-	subw	a0, a0, a1
+	blt	a1, a0, .LBB1_2
+	subw	a0, a1, a0
+	slti	a0, a0, 4
+	ret
+.LBB1_2:
+	addiw	a0, a0, -1
 	slti	a0, a0, 4
 	ret
 

@@ -1,9 +1,11 @@
 func00000000000000a6:
+	li	a1, 1
 	sext.w	a0, a0
+	blt	a1, a0, .LBB0_2
+	sub	a0, a1, a0
+	ret
+.LBB0_2:
 	addi	a0, a0, -1
-	srai	a1, a0, 63
-	xor	a0, a0, a1
-	sub	a0, a0, a1
 	ret
 
 func00000000000000f4:

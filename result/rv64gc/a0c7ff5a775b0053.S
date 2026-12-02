@@ -41,14 +41,18 @@ func0000000000000084:
 	ret
 
 func00000000000000ca:
-	sext.w	a1, a1
 	sext.w	a0, a0
-	sub	a0, a0, a1
-	srai	a1, a0, 63
-	xor	a0, a0, a1
-	lui	a2, 4096
+	sext.w	a1, a1
+	blt	a1, a0, .LBB3_2
+	subw	a0, a1, a0
+	lui	a1, 4096
+	addi	a1, a1, -1
+	slt	a0, a1, a0
+	ret
+.LBB3_2:
 	subw	a0, a0, a1
-	addi	a2, a2, -1
-	slt	a0, a2, a0
+	lui	a1, 4096
+	addi	a1, a1, -1
+	slt	a0, a1, a0
 	ret
 
