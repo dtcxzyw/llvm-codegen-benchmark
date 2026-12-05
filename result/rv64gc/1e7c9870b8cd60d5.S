@@ -19,8 +19,8 @@ func0000000000000000:
 	li	a0, 6
 	ret
 .LBB1_2:
-	sraiw	a0, a1, 31
-	srliw	a0, a0, 29
+	sext.w	a0, a1
+	srli	a0, a0, 61
 	addw	a0, a0, a1
 	slli	a0, a0, 29
 	srli	a0, a0, 32

@@ -37,13 +37,12 @@ func0000000000000014:
 	ret
 
 func0000000000000008:
-	mov	x8, #-5
 	neg	x9, x1
 	add	x10, x0, x1
-	movk	x8, #16383, lsl #48
+	mov	x8, #4611686018427387900
 	and	x9, x10, x9
 	cmp	x9, x8
-	cset	w0, hi
+	cset	w0, hs
 	ret
 
 func00000000000000f4:

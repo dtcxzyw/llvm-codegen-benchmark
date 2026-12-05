@@ -33,10 +33,9 @@ func0000000000000021:
 
 func0000000000000024:
 	cmp	x1, #0
-	mov	x9, #281401962266624
+	mov	x9, #-73014444033
 	csel	x8, x2, x0, eq
-	movk	x9, #65535, lsl #48
 	cmp	x8, x9
-	cset	w0, lo
+	cset	w0, ls
 	ret
 

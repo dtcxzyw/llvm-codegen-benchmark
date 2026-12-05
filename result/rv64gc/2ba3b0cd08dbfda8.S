@@ -1,7 +1,7 @@
 func00000000000000a1:
 	li	a2, 2
-	sraiw	a3, a1, 31
-	srliw	a3, a3, 30
+	sext.w	a3, a1
+	srli	a3, a3, 62
 	add	a1, a1, a3
 	sraiw	a1, a1, 2
 	blt	a2, a1, .LBB0_2

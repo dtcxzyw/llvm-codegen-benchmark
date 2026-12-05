@@ -23,8 +23,7 @@ func0000000000000008:
 
 func000000000000000c:
 	sxtb	w8, w1
-	ubfx	w8, w8, #7, #3
-	orr	w0, w0, w8
+	orr	w0, w0, w8, lsr #29
 	ret
 
 func0000000000000009:

@@ -36,8 +36,8 @@ func000000000000000a:
 	ret
 
 func0000000000000001:
-	sraiw	a2, a1, 31
-	srliw	a2, a2, 24
+	sext.w	a2, a1
+	srli	a2, a2, 56
 	add	a2, a2, a1
 	andi	a2, a2, -256
 	subw	a1, a1, a2

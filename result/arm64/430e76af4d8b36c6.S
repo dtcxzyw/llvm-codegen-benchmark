@@ -185,11 +185,10 @@ func0000000000000039:
 	ret
 
 func000000000000014b:
-	mov	x8, #-3
 	cmp	x0, x1
-	movk	x8, #32767, lsl #48
+	mov	x8, #9223372036854775806
 	ccmp	x2, x8, #0, lt
-	cset	w0, gt
+	cset	w0, ge
 	ret
 
 func0000000000000104:

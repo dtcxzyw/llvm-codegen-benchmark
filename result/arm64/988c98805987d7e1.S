@@ -22,11 +22,10 @@ func0000000000000041:
 
 func0000000000000004:
 	add	x8, x1, x2
-	mov	x9, #1
+	mov	x9, #2199023255552
 	lsr	x8, x8, x0
-	movk	x9, #512, lsl #32
 	cmp	x8, x9
-	cset	w0, lo
+	cset	w0, ls
 	ret
 
 func0000000000000044:

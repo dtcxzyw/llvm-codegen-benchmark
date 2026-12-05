@@ -1,8 +1,7 @@
 func0000000000000001:
 	sub	w8, w0, #116
 	sxth	w9, w8
-	ubfx	w9, w9, #29, #2
-	add	w9, w8, w9
+	add	w9, w8, w9, lsr #30
 	and	w9, w9, #0xfffc
 	sub	w8, w8, w9
 	sxth	w0, w8

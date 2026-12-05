@@ -8,15 +8,13 @@ func0000000000000038:
 
 func0000000000000026:
 	subw	a0, a0, a1
-	slli	a1, a0, 30
-	srli	a1, a1, 61
+	srli	a1, a0, 61
 	addw	a0, a0, a1
 	ret
 
 func00000000000000a6:
 	subw	a0, a0, a1
-	slli	a1, a0, 30
-	srli	a1, a1, 61
+	srli	a1, a0, 61
 	addw	a0, a0, a1
 	ret
 

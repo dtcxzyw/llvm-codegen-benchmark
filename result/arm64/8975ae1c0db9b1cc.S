@@ -5,8 +5,8 @@ func0000000000000048:
 	ret
 
 func0000000000000008:
-	mov	w8, #-3
+	mov	w8, #-2
 	cmp	x0, x8
-	csinv	w0, w0, wzr, ls
+	csinv	w0, w0, wzr, lo
 	ret
 

@@ -29,8 +29,8 @@ func0000000000000020:
 
 func0000000000000000:
 	add	a1, a1, a2
-	sraiw	a2, a0, 31
-	srliw	a2, a2, 30
+	sext.w	a2, a0
+	srli	a2, a2, 62
 	add	a0, a0, a2
 	sraiw	a0, a0, 2
 	sub	a0, a1, a0

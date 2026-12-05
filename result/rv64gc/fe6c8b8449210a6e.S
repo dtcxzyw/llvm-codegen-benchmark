@@ -4,7 +4,6 @@ func0000000000000001:
 	mv	a1, a2
 .LBB0_2:
 	slliw	a0, a1, 29
-	slli	a0, a0, 31
 	srli	a0, a0, 62
 	or	a0, a0, a1
 	ret

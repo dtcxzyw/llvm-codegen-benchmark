@@ -19,8 +19,8 @@ func000000000000001a:
 	ret
 
 func0000000000000010:
-	sraiw	a3, a2, 31
-	srliw	a3, a3, 28
+	sext.w	a3, a2
+	srli	a3, a3, 60
 	addw	a2, a2, a3
 	andi	a2, a2, -16
 	slli	a2, a2, 2

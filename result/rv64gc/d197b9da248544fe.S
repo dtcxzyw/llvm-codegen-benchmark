@@ -1,7 +1,7 @@
 func0000000000000012:
 	mv	a3, a0
-	sraiw	a0, a1, 31
-	srliw	a0, a0, 29
+	sext.w	a0, a1
+	srli	a0, a0, 61
 	add	a0, a0, a1
 	sraiw	a0, a0, 3
 	addw	a0, a0, a2

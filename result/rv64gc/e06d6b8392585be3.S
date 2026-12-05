@@ -2,9 +2,8 @@ func0000000000000000:
 	lui	a2, 1
 	sub	a1, a1, a0
 	addi	a0, a2, 704
-	add	a0, a0, a1
-	sraiw	a1, a0, 31
-	srliw	a1, a1, 30
+	addw	a0, a0, a1
+	srli	a1, a0, 62
 	add	a0, a0, a1
 	sraiw	a0, a0, 2
 	ret
@@ -24,9 +23,8 @@ func0000000000000008:
 
 func0000000000000002:
 	sub	a1, a1, a0
-	addi	a0, a1, 63
-	sraiw	a1, a0, 31
-	srliw	a1, a1, 29
+	addiw	a0, a1, 63
+	srli	a1, a0, 61
 	add	a0, a0, a1
 	sraiw	a0, a0, 3
 	ret

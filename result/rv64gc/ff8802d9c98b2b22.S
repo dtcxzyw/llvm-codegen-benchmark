@@ -11,8 +11,8 @@ func0000000000000000:
 func0000000000000001:
 	andi	a1, a1, 1
 	bnez	a1, .LBB1_2
-	sraiw	a1, a2, 31
-	srliw	a1, a1, 29
+	sext.w	a1, a2
+	srli	a1, a1, 61
 	addw	a1, a1, a2
 	srli	a1, a1, 3
 	addw	a0, a0, a1

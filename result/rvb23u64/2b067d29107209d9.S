@@ -1,8 +1,7 @@
 func000000000000000a:
 	slli	a1, a0, 3
-	addi	a1, a1, -128
-	sraiw	a1, a1, 31
-	srliw	a1, a1, 27
+	addiw	a1, a1, -128
+	srli	a1, a1, 59
 	sh3add	a0, a0, a1
 	addi	a0, a0, -128
 	sraiw	a0, a0, 5
@@ -10,9 +9,8 @@ func000000000000000a:
 
 func0000000000000000:
 	slli	a1, a0, 3
-	addi	a1, a1, 39
-	sraiw	a1, a1, 31
-	srliw	a1, a1, 29
+	addiw	a1, a1, 39
+	srli	a1, a1, 61
 	sh3add	a0, a0, a1
 	addi	a0, a0, 39
 	sraiw	a0, a0, 3
@@ -20,9 +18,8 @@ func0000000000000000:
 
 func0000000000000002:
 	slli	a1, a0, 2
-	addi	a1, a1, 71
-	sraiw	a1, a1, 31
-	srliw	a1, a1, 26
+	addiw	a1, a1, 71
+	srli	a1, a1, 58
 	sh2add	a0, a0, a1
 	addi	a0, a0, 71
 	sraiw	a0, a0, 6

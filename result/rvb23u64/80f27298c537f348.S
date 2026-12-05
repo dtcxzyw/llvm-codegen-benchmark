@@ -1,7 +1,7 @@
 func0000000000000005:
 	li	a1, 2
-	sraiw	a2, a0, 31
-	srliw	a2, a2, 30
+	sext.w	a2, a0
+	srli	a2, a2, 62
 	add	a0, a0, a2
 	sraiw	a0, a0, 2
 	max	a0, a0, a1

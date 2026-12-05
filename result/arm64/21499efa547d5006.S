@@ -13,11 +13,10 @@ func000000000000000c:
 	ret
 
 func0000000000000006:
-	mov	x8, #1
+	mov	x8, #4611686018427387904
 	and	w9, w1, w0
-	movk	x8, #16384, lsl #48
 	cmp	x2, x8
-	cset	w8, lt
+	cset	w8, le
 	and	w0, w9, w8
 	ret
 

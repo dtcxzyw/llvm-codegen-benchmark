@@ -1,7 +1,6 @@
 func0000000000000001:
 	sxtb	w8, w0
-	ubfx	w8, w8, #12, #3
-	add	w8, w0, w8
+	add	w8, w0, w8, lsr #29
 	sbfx	w8, w8, #3, #5
 	sbfiz	x0, x8, #2, #32
 	ret

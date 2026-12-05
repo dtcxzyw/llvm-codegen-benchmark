@@ -3,8 +3,7 @@
 	.quad	0x41f0000000000000
 	.prefalign	4, .Lfunc_end0, nop
 func0000000000000002:
-	vpmovzxdq	%xmm0, %ymm0
-	vcvtqq2pd	%ymm0, %ymm0
+	vcvtudq2pd	%xmm0, %ymm0
 	vbroadcastsd	.LCPI0_0(%rip), %ymm1
 	vdivpd	%ymm0, %ymm1, %ymm0
 	vcvttpd2uqq	%ymm0, %ymm0

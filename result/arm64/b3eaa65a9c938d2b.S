@@ -75,12 +75,11 @@ func0000000000000094:
 
 func0000000000000088:
 	add	x8, x2, x1
-	mov	x9, #-5
+	mov	x9, #4611686018427387900
 	sub	x8, x8, #1
-	movk	x9, #16383, lsl #48
 	and	x8, x8, x0
 	cmp	x8, x9
-	cset	w0, hi
+	cset	w0, hs
 	ret
 
 func00000000000000f4:

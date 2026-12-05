@@ -1,16 +1,14 @@
 func0000000000000048:
-	mov	x8, #-3
-	movk	x8, #16383, lsl #48
+	mov	x8, #4611686018427387902
 	cmp	x1, x8
-	cset	w8, hi
+	cset	w8, hs
 	bic	w0, w8, w0
 	ret
 
 func0000000000000058:
-	mov	x8, #-3
-	movk	x8, #8191, lsl #48
+	mov	x8, #2305843009213693950
 	cmp	x1, x8
-	cset	w8, hi
+	cset	w8, hs
 	bic	w0, w8, w0
 	ret
 

@@ -1,6 +1,6 @@
 func00000000000000e1:
-	sraiw	a2, a1, 31
-	srliw	a2, a2, 23
+	sext.w	a2, a1
+	srli	a2, a2, 55
 	add	a1, a1, a2
 	sraiw	a1, a1, 9
 	bgtz	a1, .LBB0_2
@@ -12,8 +12,8 @@ func00000000000000e1:
 	ret
 
 func00000000000000ec:
-	sraiw	a2, a1, 31
-	srliw	a2, a2, 27
+	sext.w	a2, a1
+	srli	a2, a2, 59
 	add	a1, a1, a2
 	sraiw	a1, a1, 5
 	bgtz	a1, .LBB1_2

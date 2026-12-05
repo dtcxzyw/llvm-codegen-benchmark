@@ -36,9 +36,8 @@ func0000000000000061:
 	ret
 
 func0000000000000161:
-	addi	a1, a1, -4
-	sraiw	a2, a1, 31
-	srliw	a2, a2, 29
+	addiw	a1, a1, -4
+	srli	a2, a1, 61
 	add	a1, a1, a2
 	sraiw	a1, a1, 3
 	addiw	a0, a0, 1

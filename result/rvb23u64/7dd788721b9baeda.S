@@ -1,7 +1,6 @@
 func0000000000000002:
-	addi	a0, a0, 16
-	sraiw	a1, a0, 31
-	srliw	a1, a1, 28
+	addiw	a0, a0, 16
+	srli	a1, a0, 60
 	add	a1, a1, a0
 	andi	a1, a1, -16
 	sub	a0, a0, a1
@@ -9,9 +8,8 @@ func0000000000000002:
 	ret
 
 func0000000000000001:
-	addi	a0, a0, 2
-	sraiw	a1, a0, 31
-	srliw	a1, a1, 30
+	addiw	a0, a0, 2
+	srli	a1, a0, 62
 	add	a1, a1, a0
 	andi	a1, a1, -4
 	subw	a0, a0, a1

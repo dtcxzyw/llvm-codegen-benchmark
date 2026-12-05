@@ -9,10 +9,9 @@ func0000000000000318:
 func0000000000000118:
 	mov	x8, #-9223372036854775805
 	cmp	x1, x8
-	mov	x8, #2
-	movk	x8, #32768, lsl #48
+	mov	x8, #-9223372036854775807
 	ccmp	x2, x8, #2, ne
-	cset	w8, lo
+	cset	w8, ls
 	orr	w8, w8, w0
 	and	w0, w8, #0x1
 	ret

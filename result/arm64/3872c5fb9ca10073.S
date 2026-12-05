@@ -59,13 +59,12 @@ func0000000000000214:
 
 func0000000000000208:
 	add	x9, x1, x0
-	mov	x8, #-5
 	neg	x10, x0
+	mov	x8, #4611686018427387900
 	sub	x9, x9, #1
-	movk	x8, #16383, lsl #48
 	and	x9, x9, x10
 	cmp	x9, x8
-	cset	w0, hi
+	cset	w0, hs
 	ret
 
 func00000000000002f4:

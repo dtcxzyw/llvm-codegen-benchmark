@@ -1,8 +1,7 @@
 func00000000000000c6:
-	mov	x8, #1
-	movk	x8, #16384, lsl #48
+	mov	x8, #4611686018427387904
 	cmp	x2, x8
-	cset	w8, lt
+	cset	w8, le
 	cmp	w1, #0
 	and	w8, w0, w8
 	csel	w0, wzr, w8, pl

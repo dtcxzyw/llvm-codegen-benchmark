@@ -1,7 +1,6 @@
 func000000000000000a:
-	add	a1, a1, a2
-	sraiw	a2, a1, 31
-	srliw	a2, a2, 26
+	addw	a1, a1, a2
+	srli	a2, a1, 58
 	add	a1, a1, a2
 	sext.w	a0, a0
 	sraiw	a1, a1, 6
@@ -28,9 +27,8 @@ func0000000000000041:
 	ret
 
 func0000000000000001:
-	add	a1, a1, a2
-	sraiw	a2, a1, 31
-	srliw	a2, a2, 30
+	addw	a1, a1, a2
+	srli	a2, a1, 62
 	add	a1, a1, a2
 	sext.w	a0, a0
 	sraiw	a1, a1, 2
@@ -39,9 +37,8 @@ func0000000000000001:
 	ret
 
 func000000000000000c:
-	add	a1, a1, a2
-	sraiw	a2, a1, 31
-	srliw	a2, a2, 28
+	addw	a1, a1, a2
+	srli	a2, a1, 60
 	add	a1, a1, a2
 	sext.w	a0, a0
 	sraiw	a1, a1, 4
@@ -59,9 +56,8 @@ func000000000000004a:
 	ret
 
 func0000000000000006:
-	add	a1, a1, a2
-	sraiw	a2, a1, 31
-	srliw	a2, a2, 29
+	addw	a1, a1, a2
+	srli	a2, a1, 61
 	add	a1, a1, a2
 	sext.w	a0, a0
 	sraiw	a1, a1, 3

@@ -9,22 +9,20 @@ func0000000000000002:
 	li	a3, 52
 	mul	a2, a2, a3
 	add	a0, a0, a1
-	sub	a0, a0, a2
-	sraiw	a1, a0, 31
-	srliw	a1, a1, 26
+	subw	a0, a0, a2
+	srli	a1, a0, 58
 	add	a0, a0, a1
 	sraiw	a0, a0, 6
 	ret
 
 func0000000000000000:
-	sraiw	a2, a1, 31
-	srliw	a2, a2, 29
+	sext.w	a2, a1
+	srli	a2, a2, 61
 	add	a2, a2, a1
 	andi	a2, a2, -8
 	add	a0, a0, a1
-	sub	a0, a0, a2
-	sraiw	a1, a0, 31
-	srliw	a1, a1, 29
+	subw	a0, a0, a2
+	srli	a1, a0, 61
 	add	a0, a0, a1
 	sraiw	a0, a0, 3
 	ret

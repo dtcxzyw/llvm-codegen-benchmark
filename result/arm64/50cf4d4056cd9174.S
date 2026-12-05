@@ -9,8 +9,7 @@ func0000000000000000:
 
 func0000000000000001:
 	sxth	w8, w0
-	ubfx	w8, w8, #28, #3
-	add	w8, w0, w8
+	add	w8, w0, w8, lsr #29
 	sxth	w8, w8
 	ubfx	x0, x8, #3, #16
 	ret

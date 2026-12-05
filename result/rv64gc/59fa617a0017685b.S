@@ -29,8 +29,8 @@ func0000000000000010:
 func0000000000000000:
 	li	a3, 365
 	mul	a1, a1, a3
-	sraiw	a3, a2, 31
-	srliw	a3, a3, 30
+	sext.w	a3, a2
+	srli	a3, a3, 62
 	add	a2, a2, a3
 	sraiw	a2, a2, 2
 	sub	a0, a0, a2

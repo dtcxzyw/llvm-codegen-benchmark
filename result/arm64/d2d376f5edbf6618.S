@@ -6,9 +6,9 @@ func0000000000000302:
 
 func0000000000000308:
 	add	x8, x1, x2
-	mov	w9, #-31
+	mov	w9, #-32
 	cmp	x8, x9
-	ccmp	w0, #0, #0, hs
+	ccmp	w0, #0, #0, hi
 	cset	w0, ne
 	ret
 

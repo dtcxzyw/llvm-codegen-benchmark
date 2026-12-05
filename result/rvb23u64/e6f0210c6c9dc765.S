@@ -15,9 +15,8 @@ func0000000000000002:
 	ret
 
 func0000000000000010:
-	neg	a1, a0
-	sraiw	a1, a1, 31
-	srliw	a1, a1, 29
+	negw	a1, a0
+	srli	a1, a1, 61
 	sub	a1, a1, a0
 	sraiw	a0, a1, 3
 	ret

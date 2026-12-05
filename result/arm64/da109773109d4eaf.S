@@ -7,13 +7,12 @@ func0000000000000002:
 	eor	x9, x9, x9, lsl #30
 	movk	x8, #36700, lsl #48
 	madd	x8, x1, x8, x9
-	mov	x9, #36701
+	mov	x9, #-28836
 	movk	x9, #62914, lsl #16
-	movk	x9, #23592, lsl #32
-	movk	x9, #655, lsl #48
+	eor	x9, x9, x9, lsl #30
 	ror	x8, x8, #2
 	cmp	x8, x9
-	cset	w8, lo
+	cset	w8, ls
 	orr	w8, w0, w8
 	and	w0, w8, #0x1
 	ret

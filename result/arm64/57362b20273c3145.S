@@ -1,9 +1,8 @@
 func0000000000000081:
-	mov	x8, #2
-	movk	x8, #32768, lsl #48
+	mov	x8, #-9223372036854775805
 	cmp	x0, x8
 	mov	x8, #-9223372036854775807
-	ccmp	x0, x8, #4, le
+	ccmp	x0, x8, #4, lt
 	cset	w0, eq
 	ret
 

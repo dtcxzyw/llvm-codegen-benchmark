@@ -1,11 +1,10 @@
 func0000000000000108:
 	mul	x8, x1, x2
-	mov	x9, #65535
+	mov	x9, #2524971008
 	cmp	w0, #4095
-	movk	x9, #38527, lsl #16
 	movk	x9, #152, lsl #32
 	ccmp	x8, x9, #2, ls
-	cset	w0, hi
+	cset	w0, hs
 	ret
 
 func0000000000000426:

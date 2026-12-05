@@ -19,7 +19,6 @@ func0000000000000546:
 
 func00000000000004c6:
 	sext.w	a2, a1
-	slli	a2, a2, 30
 	srli	a2, a2, 61
 	sext.w	a0, a0
 	addw	a1, a1, a2

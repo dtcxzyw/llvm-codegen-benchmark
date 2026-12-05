@@ -66,11 +66,10 @@ func0000000000000281:
 	ret
 
 func00000000000000ca:
-	mov	x8, #1
+	mov	x8, #4611686018427387904
 	cmn	w0, #1
-	movk	x8, #16384, lsl #48
 	ccmp	x1, x8, #0, gt
-	cset	w0, lt
+	cset	w0, le
 	ret
 
 func00000000000000cc:

@@ -68,11 +68,10 @@ func000000000000002c:
 	ret
 
 func0000000000000048:
-	mov	x8, #-3
+	mov	x8, #2305843009213693950
 	add	x9, x1, #16
-	movk	x8, #8191, lsl #48
 	cmp	x0, x8
-	csinv	x0, x9, xzr, ls
+	csinv	x0, x9, xzr, lo
 	ret
 
 func000000000000004a:

@@ -31,9 +31,8 @@ func0000000000000080:
 func0000000000000000:
 	lui	a3, 1712
 	addi	a3, a3, 448
-	add	a2, a2, a3
-	sraiw	a3, a2, 31
-	srliw	a3, a3, 30
+	addw	a2, a2, a3
+	srli	a3, a2, 62
 	add	a2, a2, a3
 	lui	a3, 1048568
 	add	a0, a0, a1
@@ -77,9 +76,8 @@ func0000000000000015:
 	ret
 
 func00000000000000bd:
-	addi	a2, a2, -1
-	sraiw	a3, a2, 31
-	srliw	a3, a3, 30
+	addiw	a2, a2, -1
+	srli	a3, a2, 62
 	add	a2, a2, a3
 	sraiw	a2, a2, 2
 	add	a0, a0, a1

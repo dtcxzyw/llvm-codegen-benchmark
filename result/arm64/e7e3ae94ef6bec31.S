@@ -40,11 +40,10 @@ func0000000000000023:
 	ret
 
 func0000000000000053:
-	mov	x8, #2
+	mov	x8, #-9223372036854775805
 	mov	w9, #24
-	movk	x8, #32768, lsl #48
 	cmp	x2, x8
-	cset	w8, gt
+	cset	w8, ge
 	orr	w8, w8, w1
 	tst	w8, #0x1
 	mov	w8, #8

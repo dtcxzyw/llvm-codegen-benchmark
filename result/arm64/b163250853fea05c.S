@@ -17,19 +17,17 @@ func0000000000000021:
 	ret
 
 func0000000000000024:
-	mov	x8, #1
+	mov	x8, #4611686018427387904
 	orr	x9, x0, x1
-	movk	x8, #16384, lsl #48
 	cmp	x9, x8
-	cset	w0, lo
+	cset	w0, ls
 	ret
 
 func0000000000000026:
-	mov	x8, #1
+	mov	x8, #4611686018427387904
 	orr	x9, x0, x1
-	movk	x8, #16384, lsl #48
 	cmp	x9, x8
-	cset	w0, lt
+	cset	w0, le
 	ret
 
 func000000000000000a:

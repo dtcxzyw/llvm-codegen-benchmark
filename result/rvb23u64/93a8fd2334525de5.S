@@ -12,9 +12,8 @@ func0000000000000002:
 	ret
 
 func0000000000000000:
-	slli	a0, a0, 30
-	sraiw	a0, a0, 31
-	zext.w	a0, a0
+	slliw	a0, a0, 30
+	srli	a0, a0, 32
 	ret
 
 func0000000000000001:

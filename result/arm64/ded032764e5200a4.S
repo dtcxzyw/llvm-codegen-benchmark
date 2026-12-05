@@ -27,12 +27,12 @@ func0000000000000108:
 
 func0000000000000148:
 	and	w9, w1, #0xff
-	mov	x8, #-3689348814741910324
+	mov	x8, #3689348814741910323
 	sub	w9, w9, #58
-	movk	x8, #3276, lsl #48
+	eor	x8, x8, #0x3ffffffffffffff8
 	cmn	w9, #10
 	ccmp	x0, x8, #0, hs
-	cset	w0, ge
+	cset	w0, gt
 	ret
 
 func0000000000000024:

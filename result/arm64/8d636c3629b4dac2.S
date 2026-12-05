@@ -26,10 +26,10 @@ func0000000000000188:
 
 func0000000000000184:
 	mov	w8, w1
-	mov	w9, #-31
+	mov	w9, #-32
 	add	x8, x0, x8, lsl #5
 	cmp	x8, x9
-	cset	w0, lo
+	cset	w0, ls
 	ret
 
 func00000000000001a1:

@@ -20,13 +20,12 @@ func0000000000000001:
 	movk	x8, #10485, lsl #32
 	movk	x8, #36700, lsl #48
 	mul	x8, x9, x8
-	mov	x9, #36701
+	mov	x9, #-28836
 	movk	x9, #62914, lsl #16
-	movk	x9, #23592, lsl #32
-	movk	x9, #655, lsl #48
+	eor	x9, x9, x9, lsl #30
 	ror	x8, x8, #2
 	cmp	x8, x9
-	cset	w0, lo
+	cset	w0, ls
 	ret
 
 func0000000000000018:

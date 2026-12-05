@@ -15,12 +15,11 @@ func00000000000001a1:
 	ret
 
 func0000000000000148:
-	mov	x8, #-3
 	lsl	x9, x0, #3
-	movk	x8, #8191, lsl #48
-	add	x9, x9, #16
+	mov	x8, #2305843009213693950
 	cmp	x0, x8
-	csinv	x0, x9, xzr, ls
+	add	x9, x9, #16
+	csinv	x0, x9, xzr, lo
 	ret
 
 func00000000000001e1:

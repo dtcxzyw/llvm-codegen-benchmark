@@ -244,10 +244,9 @@ func0000000000000019:
 
 func000000000000000f:
 	fmov	x9, d0
-	mov	x8, #1
-	movk	x8, #32752, lsl #48
+	mov	x8, #9218868437227405312
 	cmp	x9, x8
-	cset	w0, lo
+	cset	w0, ls
 	ret
 
 func0000000000000306:

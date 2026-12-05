@@ -183,10 +183,9 @@ func0000000000000314:
 	ret
 
 func0000000000000034:
-	mov	x8, #1
-	movk	x8, #2, lsl #32
+	mov	x8, #8589934592
 	cmp	x0, x8
-	ccmp	x1, #0, #0, lo
+	ccmp	x1, #0, #0, ls
 	cset	w0, eq
 	ret
 

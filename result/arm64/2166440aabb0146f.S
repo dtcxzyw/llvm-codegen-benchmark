@@ -6,11 +6,10 @@ func0000000000000021:
 	ret
 
 func0000000000000026:
-	mov	x9, #1
 	orr	x8, x1, x2
-	movk	x9, #16384, lsl #48
+	mov	x9, #4611686018427387904
 	cmp	x8, x9
-	cset	w8, lt
+	cset	w8, le
 	and	w0, w0, w8
 	ret
 

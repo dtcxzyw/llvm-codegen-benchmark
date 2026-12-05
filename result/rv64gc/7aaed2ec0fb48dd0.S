@@ -3,8 +3,8 @@ func0000000000000000:
 	bnez	a0, .LBB0_2
 	mv	a1, a2
 .LBB0_2:
-	sraiw	a0, a1, 31
-	srliw	a0, a0, 28
+	sext.w	a0, a1
+	srli	a0, a0, 60
 	add	a0, a0, a1
 	sraiw	a0, a0, 4
 	ret

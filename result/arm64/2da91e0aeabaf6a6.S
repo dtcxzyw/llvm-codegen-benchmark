@@ -1,10 +1,9 @@
 func0000000000000024:
 	mov	w8, w1
-	mov	x9, #1
+	mov	x9, #4611686018427387904
 	orr	x8, x8, x0, lsl #32
-	movk	x9, #16384, lsl #48
 	cmp	x8, x9
-	cset	w0, lo
+	cset	w0, ls
 	ret
 
 func00000000000000a1:

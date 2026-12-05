@@ -1,8 +1,8 @@
 func0000000000000308:
 	add	x8, x1, x2, lsl #5
-	mov	w9, #-31
+	mov	w9, #-32
 	cmp	x8, x9
-	cset	w8, lo
+	cset	w8, ls
 	orr	w8, w8, w0
 	and	w0, w8, #0x1
 	ret

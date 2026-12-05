@@ -2,9 +2,8 @@ func0000000000000008:
 	lui	a1, 423892
 	srli	a0, a0, 3
 	addi	a1, a1, 1743
-	mul	a0, a0, a1
-	sraiw	a1, a0, 31
-	srliw	a1, a1, 26
+	mulw	a0, a0, a1
+	srli	a1, a0, 58
 	add	a0, a0, a1
 	sraiw	a0, a0, 6
 	ret

@@ -55,10 +55,9 @@ func0000000000000064:
 	ret
 
 func0000000000000046:
-	mov	x8, #2
-	movk	x8, #32768, lsl #48
+	mov	x8, #-9223372036854775807
 	cmp	x0, x8
-	csinc	x0, xzr, x0, ge
+	csinc	x0, xzr, x0, gt
 	ret
 
 func000000000000000c:

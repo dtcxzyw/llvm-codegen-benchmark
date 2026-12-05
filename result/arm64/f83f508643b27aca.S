@@ -1,10 +1,9 @@
 func0000000000000008:
-	mov	w8, #-3
-	mov	w9, #-2
+	mov	w8, #-2
 	cmp	x2, x8
-	csinv	w8, w1, wzr, ls
+	csinv	w9, w1, wzr, lo
 	tst	w0, #0x1
-	csel	w0, w9, w8, ne
+	csel	w0, w8, w9, ne
 	ret
 
 func0000000000000001:

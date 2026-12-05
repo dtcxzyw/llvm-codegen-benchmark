@@ -101,10 +101,10 @@ func000000000000018a:
 	ret
 
 func0000000000000186:
-	mov	w8, #-16777215
+	mov	w8, #-16777216
 	cmp	x2, x8
 	mov	x8, #4294967296
-	cset	w9, lt
+	cset	w9, le
 	cmp	x0, x8
 	orr	w8, w9, w1
 	cset	w9, lt

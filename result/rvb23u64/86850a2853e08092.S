@@ -3,8 +3,8 @@ func0000000000000020:
 	sh2add	a1, a2, a1
 	li	a2, 365
 	mul	a2, a2, a1
-	sraiw	a3, a1, 31
-	srliw	a3, a3, 30
+	sext.w	a3, a1
+	srli	a3, a3, 62
 	add	a1, a1, a3
 	add	a0, a0, a2
 	sraiw	a1, a1, 2
@@ -28,11 +28,10 @@ func00000000000000a0:
 func0000000000000000:
 	lui	a2, 1
 	addi	a2, a2, 703
-	add	a1, a1, a2
+	addw	a1, a1, a2
 	li	a2, 365
 	mul	a2, a2, a1
-	sraiw	a3, a1, 31
-	srliw	a3, a3, 30
+	srli	a3, a1, 62
 	add	a1, a1, a3
 	add	a0, a0, a2
 	sraiw	a1, a1, 2

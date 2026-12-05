@@ -1,7 +1,6 @@
 func0000000000000121:
-	addi	a1, a1, 7
-	sraiw	a2, a1, 31
-	srliw	a2, a2, 29
+	addiw	a1, a1, 7
+	srli	a2, a1, 61
 	add	a1, a1, a2
 	sraiw	a1, a1, 3
 	sext.w	a0, a0
@@ -52,9 +51,8 @@ func0000000000000006:
 
 func0000000000000026:
 	lui	a2, 1048574
-	add	a1, a1, a2
-	sraiw	a2, a1, 31
-	srliw	a2, a2, 24
+	addw	a1, a1, a2
+	srli	a2, a1, 56
 	add	a1, a1, a2
 	sraiw	a1, a1, 8
 	addw	a0, a0, a1
@@ -62,9 +60,8 @@ func0000000000000026:
 	ret
 
 func000000000000010a:
-	addi	a1, a1, 7
-	sraiw	a2, a1, 31
-	srliw	a2, a2, 29
+	addiw	a1, a1, 7
+	srli	a2, a1, 61
 	add	a1, a1, a2
 	sraiw	a1, a1, 3
 	subw	a0, a0, a1

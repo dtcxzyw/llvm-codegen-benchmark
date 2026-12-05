@@ -313,13 +313,12 @@ func00000000000000d8:
 	ret
 
 func0000000000000098:
-	mov	x8, #36701
+	mov	x8, #-28836
 	cmp	w0, #1
 	movk	x8, #62914, lsl #16
-	movk	x8, #23592, lsl #32
-	movk	x8, #655, lsl #48
+	eor	x8, x8, x8, lsl #30
 	ccmp	x1, x8, #2, hi
-	cset	w0, lo
+	cset	w0, ls
 	ret
 
 func0000000000000086:

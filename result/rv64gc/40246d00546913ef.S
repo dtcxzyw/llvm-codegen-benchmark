@@ -3,8 +3,7 @@ func0000000000000000:
 	sext.w	a4, a2
 	addi	a3, a3, -1311
 	mul	a3, a4, a3
-	sraiw	a4, a2, 31
-	srliw	a4, a4, 30
+	srli	a4, a4, 62
 	add	a2, a2, a4
 	sraiw	a2, a2, 2
 	add	a1, a1, a2
@@ -39,8 +38,7 @@ func0000000000000011:
 	sext.w	a4, a2
 	addi	a3, a3, -1311
 	mul	a3, a4, a3
-	sraiw	a4, a2, 31
-	srliw	a4, a4, 30
+	srli	a4, a4, 62
 	add	a2, a2, a4
 	sraiw	a2, a2, 2
 	add	a1, a1, a2

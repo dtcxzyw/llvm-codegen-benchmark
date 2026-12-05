@@ -15,8 +15,8 @@ func0000000000000007:
 
 func0000000000000003:
 	li	a1, 2
-	sraiw	a2, a0, 31
-	srliw	a2, a2, 27
+	sext.w	a2, a0
+	srli	a2, a2, 59
 	add	a0, a0, a2
 	sraiw	a0, a0, 5
 	blt	a1, a0, .LBB1_2

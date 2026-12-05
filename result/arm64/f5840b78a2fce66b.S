@@ -5,10 +5,9 @@ func0000000000000008:
 	ret
 
 func0000000000000004:
-	mov	x8, #2
-	movk	x8, #32768, lsl #48
+	mov	x8, #-9223372036854775807
 	cmp	x0, x8
-	cset	w0, lt
+	cset	w0, le
 	ret
 
 func0000000000000014:

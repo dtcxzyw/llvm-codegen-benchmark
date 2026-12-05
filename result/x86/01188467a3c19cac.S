@@ -57,7 +57,6 @@ func0000000000000004:
 	.prefalign	4, .Lfunc_end7, nop
 func000000000000004a:
 	movslq	%edi, %rax
-	shrq	$31, %rax
-	andl	$7, %eax
+	shrq	$61, %rax
 	retq
 

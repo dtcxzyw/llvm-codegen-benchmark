@@ -1,6 +1,5 @@
 func0000000000000001:
 	sext.b	a1, a0
-	slli	a1, a1, 49
 	srli	a1, a1, 61
 	add	a1, a1, a0
 	andi	a1, a1, -8

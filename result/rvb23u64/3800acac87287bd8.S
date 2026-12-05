@@ -11,18 +11,16 @@ func000000000000000a:
 
 func0000000000000000:
 	mul	a1, a1, a2
-	mul	a0, a0, a1
-	sraiw	a1, a0, 31
-	srliw	a1, a1, 29
+	mulw	a0, a0, a1
+	srli	a1, a0, 61
 	add	a0, a0, a1
 	sraiw	a0, a0, 3
 	ret
 
 func0000000000000018:
 	mul	a1, a1, a2
-	mul	a0, a0, a1
-	sraiw	a1, a0, 31
-	srliw	a1, a1, 27
+	mulw	a0, a1, a0
+	srli	a1, a0, 59
 	add	a0, a0, a1
 	sraiw	a0, a0, 5
 	ret

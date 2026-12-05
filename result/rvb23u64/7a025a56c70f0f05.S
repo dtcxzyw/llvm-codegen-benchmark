@@ -9,8 +9,8 @@ func0000000000000046:
 
 func0000000000000041:
 	sh2add	a1, a1, a1
-	sraiw	a2, a1, 31
-	srliw	a2, a2, 29
+	sext.w	a2, a1
+	srli	a2, a2, 61
 	add	a1, a1, a2
 	sext.w	a0, a0
 	sraiw	a1, a1, 3

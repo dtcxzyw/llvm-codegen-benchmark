@@ -22,11 +22,10 @@ func0000000000000088:
 	ret
 
 func000000000000008c:
-	mov	x9, #-9
 	sub	x8, x1, x2
-	movk	x9, #32767, lsl #48
+	mov	x9, #9223372036854775800
 	cmp	x8, x9
-	ccmp	x0, #0, #0, ls
+	ccmp	x0, #0, #0, lo
 	cset	w0, ne
 	ret
 

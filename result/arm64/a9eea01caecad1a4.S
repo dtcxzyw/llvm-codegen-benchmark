@@ -47,11 +47,10 @@ func0000000000000006:
 
 func0000000000000004:
 	tst	w2, #0x1
-	mov	x9, #1
+	mov	x9, #72057594037927936
 	csel	x8, x0, x1, ne
-	movk	x9, #256, lsl #48
 	cmp	x8, x9
-	cset	w0, lo
+	cset	w0, ls
 	ret
 
 func0000000000000014:

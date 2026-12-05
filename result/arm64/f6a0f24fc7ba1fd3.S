@@ -55,12 +55,11 @@ func0000000000000024:
 
 func0000000000000008:
 	cmp	x1, x2
-	mov	x9, #-5
+	mov	x9, #4611686018427387900
 	csel	x8, x1, x2, lt
-	movk	x9, #16383, lsl #48
 	sub	x8, x0, x8
 	cmp	x8, x9
-	cset	w0, hi
+	cset	w0, hs
 	ret
 
 func000000000000008a:

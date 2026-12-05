@@ -89,11 +89,9 @@ func000000000000014a:
 	ret
 
 func0000000000000088:
-	mov	x8, #140737488289792
-	movk	x8, #61441
-	cmp	x1, x8
 	mov	x8, #140737488351232
-	cset	w9, lo
+	cmp	x1, x8
+	cset	w9, ls
 	cmp	x0, x8
 	cset	w8, hi
 	eor	w0, w8, w9

@@ -11,9 +11,8 @@ func0000000000000013:
 
 func0000000000000011:
 	li	a1, 2
-	addi	a0, a0, 31
-	sraiw	a2, a0, 31
-	srliw	a2, a2, 27
+	addiw	a0, a0, 31
+	srli	a2, a0, 59
 	add	a0, a0, a2
 	sraiw	a0, a0, 5
 	blt	a1, a0, .LBB1_2

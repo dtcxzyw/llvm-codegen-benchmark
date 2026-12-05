@@ -57,10 +57,9 @@ func0000000000006204:
 	ret
 
 func000000000000c20c:
-	mov	x8, #8
-	movk	x8, #32768, lsl #48
+	mov	x8, #-9223372036854775801
 	cmp	x1, x8
-	ccmp	w2, #0, #0, hs
+	ccmp	w2, #0, #0, hi
 	ccmp	x0, #0, #8, eq
 	cset	w0, mi
 	ret

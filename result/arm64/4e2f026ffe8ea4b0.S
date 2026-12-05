@@ -12,13 +12,12 @@ func0000000000000021:
 	ret
 
 func0000000000000008:
-	mov	x8, #-5
+	mov	x8, #4611686018427387900
 	add	x9, x0, x1
-	movk	x8, #16383, lsl #48
 	cmp	x9, x8
 	mov	x8, #-2
 	movk	x8, #49151, lsl #48
-	csel	x0, x8, x9, hi
+	csel	x0, x8, x9, hs
 	ret
 
 func0000000000000006:

@@ -16,9 +16,8 @@ func0000000000000000:
 	ret
 
 func0000000000000004:
-	addi	a2, a2, 4
-	sraiw	a3, a2, 31
-	srliw	a3, a3, 30
+	addiw	a2, a2, 4
+	srli	a3, a2, 62
 	add	a3, a3, a2
 	add	a1, a1, a2
 	andi	a3, a3, -4

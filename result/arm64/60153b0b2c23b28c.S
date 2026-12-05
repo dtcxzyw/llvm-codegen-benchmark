@@ -5,10 +5,10 @@ func0000000000000028:
 	movk	x8, #52429
 	mul	x8, x9, x8
 	mov	x9, #-3689348814741910324
-	movk	x9, #3276, lsl #48
+	eor	x9, x9, #0xc000000000000001
 	ror	x8, x8, #2
 	ccmp	x8, x9, #2, hi
-	cset	w0, ls
+	cset	w0, lo
 	ret
 
 func0000000000000024:

@@ -1,7 +1,6 @@
 func00000000000004c1:
 	subw	a0, a0, a1
-	slli	a1, a0, 30
-	srli	a1, a1, 61
+	srli	a1, a0, 61
 	addw	a0, a0, a1
 	seqz	a0, a0
 	ret
@@ -27,8 +26,7 @@ func00000000000014c1:
 
 func00000000000014ca:
 	subw	a0, a0, a1
-	slli	a1, a0, 30
-	srli	a1, a1, 61
+	srli	a1, a0, 61
 	addw	a0, a0, a1
 	sgtz	a0, a0
 	ret

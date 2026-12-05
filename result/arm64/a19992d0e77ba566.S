@@ -31,12 +31,11 @@ func0000000000000008:
 
 func0000000000000014:
 	cmp	x1, x2
-	mov	x9, #1
+	mov	x9, #1099511627776
 	csel	x8, x1, x2, lo
-	movk	x9, #256, lsl #32
 	sub	x8, x0, x8
 	cmp	x8, x9
-	cset	w0, lo
+	cset	w0, ls
 	ret
 
 func0000000000000028:

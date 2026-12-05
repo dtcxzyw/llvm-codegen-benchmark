@@ -2,10 +2,9 @@ func0000000000000084:
 	mov	x8, #-4294967296
 	orr	x9, x0, x1
 	add	x8, x9, x8
-	mov	x9, #-8589934592
-	movk	x9, #32768, lsl #16
+	mov	x9, #-6442450945
 	cmp	x8, x9
-	cset	w0, lo
+	cset	w0, ls
 	ret
 
 func00000000000000b4:

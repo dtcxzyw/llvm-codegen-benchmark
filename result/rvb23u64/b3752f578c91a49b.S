@@ -1,7 +1,6 @@
 func0000000000000000:
-	mul	a1, a1, a2
-	sraiw	a2, a1, 31
-	srliw	a2, a2, 29
+	mulw	a1, a1, a2
+	srli	a2, a1, 61
 	add	a1, a1, a2
 	sraiw	a1, a1, 3
 	addw	a0, a0, a1

@@ -11,8 +11,7 @@ func00000000000000a6:
 	slli	a2, a1, 3
 	sub	a1, a1, a2
 	addw	a0, a0, a1
-	slli	a1, a0, 30
-	srli	a1, a1, 61
+	srli	a1, a0, 61
 	addw	a0, a0, a1
 	ret
 
@@ -29,8 +28,7 @@ func0000000000000026:
 	slli	a2, a1, 3
 	sub	a1, a1, a2
 	addw	a0, a0, a1
-	slli	a1, a0, 30
-	srli	a1, a1, 61
+	srli	a1, a0, 61
 	addw	a0, a0, a1
 	ret
 

@@ -83,11 +83,9 @@ func0000000000000081:
 	ret
 
 func00000000000000ca:
-	mov	x8, #6
-	movk	x8, #32768, lsl #48
-	cmp	x0, x8
 	mov	x8, #-9223372036854775801
-	ccmp	x1, x8, #0, gt
+	cmp	x0, x8
+	ccmp	x1, x8, #0, ge
 	cset	w0, lt
 	ret
 
@@ -185,10 +183,9 @@ func0000000000000294:
 	ret
 
 func0000000000000026:
-	mov	x8, #2
-	movk	x8, #32768, lsl #48
+	mov	x8, #-9223372036854775807
 	cmp	x0, x8
-	ccmp	x1, #0, #0, lt
+	ccmp	x1, #0, #0, le
 	cset	w0, eq
 	ret
 

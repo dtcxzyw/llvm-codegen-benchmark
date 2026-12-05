@@ -1,9 +1,8 @@
 func0000000000000014:
-	mov	x8, #1
-	movk	x8, #128, lsl #32
+	mov	x8, #549755813888
 	cmp	x0, x8
 	orr	w8, w1, w2
-	cset	w9, lo
+	cset	w9, ls
 	and	w0, w9, w8
 	ret
 

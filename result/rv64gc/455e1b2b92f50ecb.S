@@ -1,10 +1,10 @@
 func0000000000000001:
-	sraiw	a2, a1, 31
-	sraiw	a3, a0, 31
-	srliw	a2, a2, 29
-	srliw	a3, a3, 29
-	add	a1, a1, a2
-	add	a0, a0, a3
+	sext.w	a2, a0
+	sext.w	a3, a1
+	srli	a3, a3, 61
+	srli	a2, a2, 61
+	add	a1, a1, a3
+	add	a0, a0, a2
 	sraiw	a1, a1, 3
 	sraiw	a0, a0, 3
 	sub	a0, a1, a0

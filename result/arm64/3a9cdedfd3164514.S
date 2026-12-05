@@ -21,12 +21,11 @@ func0000000000000081:
 
 func0000000000000108:
 	mul	x8, x1, x2
-	mov	x9, #65535
-	movk	x9, #38527, lsl #16
+	mov	x9, #2524971008
 	movk	x9, #152, lsl #32
 	mul	x8, x8, x0
 	cmp	x8, x9
-	cset	w0, hi
+	cset	w0, hs
 	ret
 
 func00000000000001e1:

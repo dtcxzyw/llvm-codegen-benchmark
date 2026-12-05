@@ -9,8 +9,8 @@ func000000000000002a:
 	ret
 
 func000000000000000a:
-	sraiw	a2, a1, 31
-	srliw	a2, a2, 29
+	sext.w	a2, a1
+	srli	a2, a2, 61
 	add	a2, a2, a1
 	andi	a2, a2, -8
 	add	a0, a0, a1

@@ -10,11 +10,10 @@ func0000000000000148:
 	mov	w8, #400
 	mov	x9, #16
 	madd	x8, x0, x8, x9
-	mov	x9, #41942
-	movk	x9, #15728, lsl #16
-	movk	x9, #55050, lsl #32
-	movk	x9, #163, lsl #48
+	mov	x9, #-23593
+	movk	x9, #64880, lsl #16
+	eor	x9, x9, x9, lsl #30
 	cmp	x0, x9
-	csinv	x0, x8, xzr, ls
+	csinv	x0, x8, xzr, lo
 	ret
 

@@ -79,9 +79,9 @@ func0000000000000188:
 
 func0000000000000184:
 	add	x8, x0, x1, lsl #5
-	mov	w9, #-31
+	mov	w9, #-32
 	cmp	x8, x9
-	cset	w0, lo
+	cset	w0, ls
 	ret
 
 func0000000000000008:

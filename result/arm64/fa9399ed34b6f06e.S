@@ -26,18 +26,16 @@ func000000000000004a:
 
 func0000000000000044:
 	lsr	x8, x0, x1
-	mov	x9, #1
-	movk	x9, #512, lsl #32
+	mov	x9, #2199023255552
 	cmp	x8, x9
-	cset	w0, lo
+	cset	w0, ls
 	ret
 
 func0000000000000004:
 	lsr	x8, x0, x1
-	mov	x9, #1
-	movk	x9, #512, lsl #32
+	mov	x9, #2199023255552
 	cmp	x8, x9
-	cset	w0, lo
+	cset	w0, ls
 	ret
 
 func000000000000004c:

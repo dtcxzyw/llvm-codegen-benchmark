@@ -1,6 +1,5 @@
 func0000000000000001:
 	slliw	a2, a2, 13
-	slli	a2, a2, 31
 	or	a0, a0, a1
 	srli	a2, a2, 62
 	or	a0, a0, a2

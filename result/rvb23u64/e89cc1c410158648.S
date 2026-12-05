@@ -1,7 +1,6 @@
 func0000000000000141:
-	addi	a1, a1, 7
-	sraiw	a2, a1, 31
-	srliw	a2, a2, 29
+	addiw	a1, a1, 7
+	srli	a2, a1, 61
 	add	a1, a1, a2
 	sraiw	a1, a1, 3
 	addi	a0, a0, 1
@@ -10,9 +9,8 @@ func0000000000000141:
 	ret
 
 func0000000000000166:
-	addi	a1, a1, 31
-	sraiw	a2, a1, 31
-	srliw	a2, a2, 27
+	addiw	a1, a1, 31
+	srli	a2, a1, 59
 	add	a1, a1, a2
 	sraiw	a1, a1, 5
 	addi	a0, a0, 1
@@ -32,9 +30,8 @@ func0000000000000066:
 	ret
 
 func0000000000000061:
-	addi	a1, a1, 63
-	sraiw	a2, a1, 31
-	srliw	a2, a2, 26
+	addiw	a1, a1, 63
+	srli	a2, a1, 58
 	add	a1, a1, a2
 	sraiw	a1, a1, 6
 	addi	a0, a0, 1
@@ -43,9 +40,8 @@ func0000000000000061:
 	ret
 
 func0000000000000021:
-	addi	a1, a1, 63
-	sraiw	a2, a1, 31
-	srliw	a2, a2, 26
+	addiw	a1, a1, 63
+	srli	a2, a1, 58
 	add	a1, a1, a2
 	sraiw	a1, a1, 6
 	addi	a0, a0, 1

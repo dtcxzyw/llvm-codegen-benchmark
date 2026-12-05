@@ -43,11 +43,10 @@ func0000000000000008:
 	mov	w8, #10
 	mov	x9, #-7378697629483820647
 	mul	x8, x1, x8
-	movk	x9, #39319
-	movk	x9, #6553, lsl #48
+	and	x9, x9, #0x7ffffffffffffff8
 	add	x8, x8, w0, sxtb
 	sub	x8, x8, #48
 	cmp	x8, x9
-	cset	w0, hi
+	cset	w0, hs
 	ret
 

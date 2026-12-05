@@ -1,6 +1,6 @@
 func0000000000000001:
-	sraiw	a2, a0, 31
-	srliw	a2, a2, 30
+	sext.w	a2, a0
+	srli	a2, a2, 62
 	add	a2, a2, a0
 	srliw	a2, a2, 2
 	slli	a2, a2, 2

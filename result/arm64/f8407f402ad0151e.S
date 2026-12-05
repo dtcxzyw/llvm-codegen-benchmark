@@ -6,10 +6,9 @@ func00000000000000d4:
 
 func0000000000000024:
 	orr	x8, x0, x1, lsl #32
-	mov	x9, #1
-	movk	x9, #16384, lsl #48
+	mov	x9, #4611686018427387904
 	cmp	x8, x9
-	cset	w0, lo
+	cset	w0, ls
 	ret
 
 func00000000000000a1:
@@ -20,10 +19,9 @@ func00000000000000a1:
 
 func00000000000000a6:
 	orr	x8, x0, x1, lsl #32
-	mov	x9, #1
-	movk	x9, #16384, lsl #48
+	mov	x9, #4611686018427387904
 	cmp	x8, x9
-	cset	w0, lt
+	cset	w0, le
 	ret
 
 func0000000000000021:

@@ -10,9 +10,8 @@ func0000000000000046:
 
 func0000000000000041:
 	slli	a2, a1, 2
-	add	a1, a1, a2
-	sraiw	a2, a1, 31
-	srliw	a2, a2, 29
+	addw	a1, a1, a2
+	srli	a2, a1, 61
 	add	a1, a1, a2
 	sext.w	a0, a0
 	sraiw	a1, a1, 3

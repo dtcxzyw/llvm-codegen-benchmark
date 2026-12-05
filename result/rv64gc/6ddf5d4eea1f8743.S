@@ -55,7 +55,6 @@ func00000000000001a9:
 func000000000000009b:
 	li	a1, 6
 	sext.w	a2, a0
-	slli	a2, a2, 30
 	srli	a2, a2, 61
 	sub	a0, a1, a0
 	subw	a0, a0, a2
@@ -64,7 +63,6 @@ func000000000000009b:
 func0000000000000099:
 	li	a1, 7
 	sext.w	a2, a0
-	slli	a2, a2, 30
 	srli	a2, a2, 61
 	sub	a0, a1, a0
 	subw	a0, a0, a2

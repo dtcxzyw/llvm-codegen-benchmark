@@ -1,8 +1,7 @@
 func0000000000000034:
-	mov	x8, #1
-	movk	x8, #2, lsl #32
+	mov	x8, #8589934592
 	cmp	x0, x8
-	cset	w0, lo
+	cset	w0, ls
 	ret
 
 func0000000000000006:

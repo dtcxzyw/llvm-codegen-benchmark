@@ -13,8 +13,8 @@ func0000000000000000:
 	sext.w	a0, a0
 	addi	a2, a2, -1365
 	mul	a0, a0, a2
-	sraiw	a2, a1, 31
-	srliw	a2, a2, 29
+	sext.w	a2, a1
+	srli	a2, a2, 61
 	add	a1, a1, a2
 	srli	a2, a0, 63
 	srai	a0, a0, 33

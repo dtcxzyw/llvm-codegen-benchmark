@@ -1,7 +1,6 @@
 func0000000000000001:
-	addi	a0, a0, 457
-	sraiw	a1, a0, 31
-	srliw	a1, a1, 23
+	addiw	a0, a0, 457
+	srli	a1, a0, 55
 	add	a0, a0, a1
 	sraiw	a0, a0, 9
 	bgtz	a0, .LBB0_2
@@ -10,9 +9,8 @@ func0000000000000001:
 	ret
 
 func0000000000000009:
-	addi	a0, a0, 7
-	sraiw	a1, a0, 31
-	srliw	a1, a1, 29
+	addiw	a0, a0, 7
+	srli	a1, a0, 61
 	add	a0, a0, a1
 	sraiw	a0, a0, 3
 	bgtz	a0, .LBB1_2

@@ -16,9 +16,8 @@ func0000000000000001:
 	ret
 
 func0000000000000021:
-	addi	a1, a1, 1
-	sraiw	a2, a1, 31
-	srliw	a2, a2, 28
+	addiw	a1, a1, 1
+	srli	a2, a1, 60
 	add	a2, a2, a1
 	andi	a2, a2, -16
 	sext.w	a0, a0
@@ -28,9 +27,8 @@ func0000000000000021:
 	ret
 
 func0000000000000026:
-	addi	a1, a1, 4
-	sraiw	a2, a1, 31
-	srliw	a2, a2, 29
+	addiw	a1, a1, 4
+	srli	a2, a1, 61
 	add	a2, a2, a1
 	andi	a2, a2, -8
 	sext.w	a0, a0

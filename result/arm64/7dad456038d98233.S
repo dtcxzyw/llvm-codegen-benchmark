@@ -1,11 +1,10 @@
 func0000000000000004:
 	and	x9, x0, #0xfffffffffffffff0
-	mov	x8, #-15
+	mov	x8, #9223372036854775792
 	add	x9, x0, x9
-	movk	x8, #32767, lsl #48
 	add	x9, x9, #33
 	cmp	x9, x8
-	cset	w0, lo
+	cset	w0, ls
 	ret
 
 func0000000000000001:

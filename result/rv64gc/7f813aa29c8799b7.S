@@ -17,9 +17,8 @@ func0000000000000000:
 	bnez	a0, .LBB1_2
 	mv	a1, a2
 .LBB1_2:
-	addi	a1, a1, 7
-	sraiw	a0, a1, 31
-	srliw	a0, a0, 29
+	addiw	a1, a1, 7
+	srli	a0, a1, 61
 	add	a0, a0, a1
 	sraiw	a0, a0, 3
 	ret

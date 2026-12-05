@@ -1,8 +1,8 @@
 func0000000000000000:
 	li	a2, 365
 	mul	a2, a1, a2
-	sraiw	a3, a1, 31
-	srliw	a3, a3, 30
+	sext.w	a3, a1
+	srli	a3, a3, 62
 	add	a1, a1, a3
 	add	a0, a0, a2
 	sraiw	a1, a1, 2
@@ -12,8 +12,8 @@ func0000000000000000:
 func0000000000000020:
 	li	a2, 365
 	mul	a2, a1, a2
-	sraiw	a3, a1, 31
-	srliw	a3, a3, 30
+	sext.w	a3, a1
+	srli	a3, a3, 62
 	add	a1, a1, a3
 	add	a0, a0, a2
 	sraiw	a1, a1, 2
