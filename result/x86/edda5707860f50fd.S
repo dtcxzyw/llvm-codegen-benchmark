@@ -35,14 +35,14 @@ func0000000000000004:
 	.quad	0x4000000000000000
 	.prefalign	4, .Lfunc_end2, nop
 func0000000000000007:
-	vmovapd	%xmm0, %xmm1
-	vxorpd	%xmm0, %xmm0, %xmm0
-	vucomisd	%xmm0, %xmm1
+	vxorpd	%xmm1, %xmm1, %xmm1
+	vucomisd	%xmm1, %xmm0
 	jne	.LBB2_1
 	jnp	.LBB2_2
 .LBB2_1:
-	vmovsd	.LCPI2_0(%rip), %xmm0
-	vdivsd	%xmm1, %xmm0, %xmm0
+	vmovsd	.LCPI2_0(%rip), %xmm1
+	vdivsd	%xmm0, %xmm1, %xmm1
 .LBB2_2:
+	vmovapd	%xmm1, %xmm0
 	retq
 

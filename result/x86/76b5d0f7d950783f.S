@@ -11,11 +11,11 @@ func000000000000000a:
 
 	.prefalign	4, .Lfunc_end1, nop
 func0000000000000008:
-	vmovapd	%xmm0, %xmm2
-	vxorpd	%xmm0, %xmm0, %xmm0
+	vxorpd	%xmm2, %xmm2, %xmm2
 	cmpq	$2, %rdi
 	jb	.LBB1_2
-	vdivsd	%xmm1, %xmm2, %xmm0
+	vdivsd	%xmm1, %xmm0, %xmm2
 .LBB1_2:
+	vmovapd	%xmm2, %xmm0
 	retq
 
