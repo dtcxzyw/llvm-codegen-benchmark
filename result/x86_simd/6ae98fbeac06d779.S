@@ -155,7 +155,7 @@ func0000000000000501:
 	.long	1
 	.prefalign	4, .Lfunc_end13, nop
 func0000000000000281:
-	vpsrld	$31, %ymm1, %ymm1
+	vpsrad	$31, %ymm1, %ymm1
 	vpandnd	.LCPI13_0(%rip){1to8}, %ymm1, %ymm1
 	vpcmpeqd	%ymm1, %ymm0, %k0
 	vpmovm2w	%k0, %xmm0

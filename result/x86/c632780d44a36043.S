@@ -30,8 +30,8 @@ func0000000000000020:
 	.prefalign	4, .Lfunc_end4, nop
 func0000000000000010:
 	cmpq	%rsi, %rdx
-	cmovbq	%rsi, %rdx
-	leaq	(%rdx,%rdi), %rax
+	cmovaq	%rdx, %rsi
+	leaq	(%rsi,%rdi), %rax
 	retq
 
 	.prefalign	4, .Lfunc_end5, nop

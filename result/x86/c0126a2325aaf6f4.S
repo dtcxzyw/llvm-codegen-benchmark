@@ -5,10 +5,9 @@ func00000000000000a1:
 	setg	%cl
 	shrb	%cl, %dil
 	movzbl	%dil, %eax
-	cmpb	$2, %al
-	movl	$1, %ecx
-	cmovael	%eax, %ecx
-	movzbl	%cl, %eax
+	cmpb	$1, %al
+	adcl	$0, %eax
+	movzbl	%al, %eax
 	retq
 
 	.prefalign	4, .Lfunc_end1, nop
@@ -17,10 +16,9 @@ func0000000000000141:
 	setb	%cl
 	shrb	%cl, %dil
 	movzbl	%dil, %eax
-	cmpb	$2, %al
-	movl	$1, %ecx
-	cmovael	%eax, %ecx
-	movzbl	%cl, %eax
+	cmpb	$1, %al
+	adcl	$0, %eax
+	movzbl	%al, %eax
 	retq
 
 	.prefalign	4, .Lfunc_end2, nop
@@ -29,9 +27,8 @@ func0000000000000011:
 	sete	%cl
 	shrb	%cl, %dil
 	movzbl	%dil, %eax
-	cmpb	$2, %al
-	movl	$1, %ecx
-	cmovael	%eax, %ecx
-	movzbl	%cl, %eax
+	cmpb	$1, %al
+	adcl	$0, %eax
+	movzbl	%al, %eax
 	retq
 

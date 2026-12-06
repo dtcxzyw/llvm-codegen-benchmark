@@ -6,7 +6,7 @@ func0000000000000014:
 	vpslld	$31, %xmm0, %xmm0
 	vpmovd2m	%xmm0, %k1
 	vmovdqa64	%ymm1, %ymm2 {%k1}
-	vpsrlq	$63, %ymm2, %ymm0
+	vpsraq	$63, %ymm2, %ymm0
 	vpandnq	.LCPI0_0(%rip){1to4}, %ymm0, %ymm0
 	retq
 

@@ -21,7 +21,7 @@ func0000000000000901:
 func0000000000000888:
 	addq	$-384, %rdx
 	cmpq	%rdx, %rsi
-	cmovaeq	%rsi, %rdx
+	cmovaq	%rsi, %rdx
 	cmpq	%rdx, %rdi
 	seta	%al
 	retq

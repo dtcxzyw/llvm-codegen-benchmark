@@ -10,7 +10,7 @@ func0000000000000168:
 func00000000000001e4:
 	leaq	2(%rsi,%rdx), %rax
 	cmpq	%rdi, %rax
-	cmovbq	%rdi, %rax
+	cmovbeq	%rdi, %rax
 	retq
 
 	.prefalign	4, .Lfunc_end2, nop

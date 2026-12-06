@@ -46,7 +46,7 @@ func0000000000000028:
 	.long	1
 	.prefalign	4, .Lfunc_end5, nop
 func0000000000000014:
-	vpsrld	$31, %ymm0, %ymm0
+	vpsrad	$31, %ymm0, %ymm0
 	vpandnd	.LCPI5_0(%rip){1to8}, %ymm0, %ymm0
 	retq
 

@@ -5,9 +5,8 @@ func0000000000000001:
 	andb	$1, %cl
 	shrb	%cl, %dil
 	movzbl	%dil, %eax
-	cmpb	$2, %al
-	movl	$1, %ecx
-	cmovael	%eax, %ecx
-	movzbl	%cl, %eax
+	cmpb	$1, %al
+	adcl	$0, %eax
+	movzbl	%al, %eax
 	retq
 

@@ -23,7 +23,7 @@ func00000000000000a3:
 	.quad	1
 	.prefalign	4, .Lfunc_end2, nop
 func0000000000000050:
-	vpsrlq	$63, %ymm0, %ymm1
+	vpsraq	$63, %ymm0, %ymm1
 	vpandnq	.LCPI2_0(%rip){1to4}, %ymm1, %ymm1
 	vpsllvq	%ymm1, %ymm0, %ymm0
 	retq

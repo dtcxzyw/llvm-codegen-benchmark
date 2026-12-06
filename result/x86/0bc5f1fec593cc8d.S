@@ -24,6 +24,6 @@ func0000000000000048:
 func0000000000000044:
 	leaq	-384(%rsi), %rax
 	cmpq	%rax, %rdi
-	cmovaeq	%rdi, %rax
+	cmovaq	%rdi, %rax
 	retq
 

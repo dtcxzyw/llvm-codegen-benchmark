@@ -6,11 +6,10 @@ func0000000000000674:
 	subb	%dil, %al
 	shrb	%cl, %al
 	movzbl	%al, %eax
-	cmpb	$2, %al
-	movl	$1, %ecx
-	cmovael	%eax, %ecx
-	addb	%dil, %cl
-	cmpb	$6, %cl
+	cmpb	$1, %al
+	adcl	$0, %eax
+	addb	%dil, %al
+	cmpb	$6, %al
 	setb	%al
 	retq
 

@@ -11,9 +11,10 @@ func0000000000000001:
 
 	.prefalign	4, .Lfunc_end1, nop
 func0000000000000004:
+	cmpl	$1, %edi
+	movl	%edi, %ecx
+	adcl	$0, %ecx
 	cmpl	$2, %edi
-	movl	$1, %ecx
-	cmovael	%edi, %ecx
 	movl	$2, %eax
 	cmovael	%ecx, %eax
 	retq

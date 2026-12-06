@@ -62,7 +62,7 @@ func0000000000000514:
 	.long	1
 	.prefalign	4, .Lfunc_end4, nop
 func000000000000028a:
-	vpsrld	$31, %ymm0, %ymm1
+	vpsrad	$31, %ymm0, %ymm1
 	vpxor	%xmm2, %xmm2, %xmm2
 	vpcmpled	%ymm2, %ymm0, %k1
 	vpbroadcastd	.LCPI4_0(%rip), %ymm0

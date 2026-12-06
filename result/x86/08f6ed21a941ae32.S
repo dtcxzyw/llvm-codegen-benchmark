@@ -2,9 +2,9 @@
 	.prefalign	4, .Lfunc_end0, nop
 func0000000000000204:
 	cmpq	%rsi, %rdx
-	cmovbq	%rsi, %rdx
+	cmovaq	%rdx, %rsi
 	incq	%rdi
-	cmpq	%rdx, %rdi
+	cmpq	%rsi, %rdi
 	setb	%al
 	retq
 
@@ -83,18 +83,18 @@ func0000000000000208:
 	.prefalign	4, .Lfunc_end9, nop
 func0000000000000248:
 	cmpq	%rsi, %rdx
-	cmovbq	%rsi, %rdx
+	cmovaq	%rdx, %rsi
 	addq	$-64, %rdi
-	cmpq	%rdx, %rdi
+	cmpq	%rsi, %rdi
 	seta	%al
 	retq
 
 	.prefalign	4, .Lfunc_end10, nop
 func0000000000000244:
 	cmpq	%rsi, %rdx
-	cmovbq	%rsi, %rdx
+	cmovaq	%rdx, %rsi
 	addq	$-2, %rdi
-	cmpq	%rdx, %rdi
+	cmpq	%rsi, %rdi
 	setb	%al
 	retq
 

@@ -3,8 +3,8 @@
 func0000000000000010:
 	movq	%rdi, %rax
 	cmpq	%rsi, %rdx
-	cmovbq	%rsi, %rdx
-	subq	%rdx, %rax
+	cmovaq	%rdx, %rsi
+	subq	%rsi, %rax
 	retq
 
 	.prefalign	4, .Lfunc_end1, nop

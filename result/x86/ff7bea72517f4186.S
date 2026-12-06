@@ -3,10 +3,9 @@
 func0000000000000003:
 	movl	%edx, %ecx
 	shrb	%cl, %sil
-	movzbl	%sil, %ecx
-	cmpb	$2, %cl
-	movl	$1, %eax
-	cmovael	%ecx, %eax
+	movzbl	%sil, %eax
+	cmpb	$1, %al
+	adcl	$0, %eax
 	addb	%dil, %al
 	retq
 

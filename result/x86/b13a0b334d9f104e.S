@@ -9,9 +9,8 @@ func0000000000000000:
 
 	.prefalign	4, .Lfunc_end1, nop
 func0000000000000019:
-	cmpl	$2, %esi
-	movl	$1, %eax
-	cmovael	%esi, %eax
-	addl	%edi, %eax
+	cmpl	$1, %esi
+	adcl	$0, %esi
+	leal	(%rsi,%rdi), %eax
 	retq
 

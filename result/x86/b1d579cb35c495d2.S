@@ -26,8 +26,8 @@ func0000000000000047:
 	.prefalign	4, .Lfunc_end3, nop
 func0000000000000020:
 	cmpq	%rdi, %rsi
-	cmovbq	%rdi, %rsi
+	cmovaq	%rsi, %rdi
 	movl	%edx, %eax
-	addq	%rsi, %rax
+	addq	%rdi, %rax
 	retq
 

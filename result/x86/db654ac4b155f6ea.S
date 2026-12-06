@@ -5,10 +5,9 @@ func0000000000000005:
 	movl	%edi, %eax
 	shrb	%cl, %sil
 	movzbl	%sil, %ecx
-	cmpb	$2, %cl
-	movl	$1, %edx
-	cmovael	%ecx, %edx
-	movzbl	%dl, %ecx
+	cmpb	$1, %cl
+	adcl	$0, %ecx
+	movzbl	%cl, %ecx
 	subl	%ecx, %eax
 	retq
 

@@ -8,8 +8,8 @@ func0000000000000008:
 
 	.prefalign	4, .Lfunc_end1, nop
 func0000000000000004:
-	movq	%rsi, %rax
+	movq	%rdi, %rax
 	cmpq	%rdi, %rsi
-	cmovbq	%rdi, %rax
+	cmovaq	%rsi, %rax
 	retq
 

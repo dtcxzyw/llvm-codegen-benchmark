@@ -2,11 +2,10 @@
 	.prefalign	4, .Lfunc_end0, nop
 func0000000000000006:
 	cmpq	$19, %rdi
-	movl	$19, %ecx
-	cmovbq	%rdi, %rcx
-	cmpl	$2, %ecx
-	movl	$1, %eax
-	cmovael	%ecx, %eax
+	movl	$19, %eax
+	cmovbq	%rdi, %rax
+	cmpl	$1, %eax
+	adcl	$0, %eax
 	retq
 
 	.prefalign	4, .Lfunc_end1, nop

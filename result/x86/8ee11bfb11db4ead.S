@@ -17,14 +17,14 @@ func0000000000000008:
 func0000000000000044:
 	leaq	-3(%rsi), %rax
 	cmpq	%rdi, %rax
-	cmovbq	%rdi, %rax
+	cmovbeq	%rdi, %rax
 	retq
 
 	.prefalign	4, .Lfunc_end3, nop
 func0000000000000064:
 	leaq	24(%rsi), %rax
 	cmpq	%rdi, %rax
-	cmovbq	%rdi, %rax
+	cmovbeq	%rdi, %rax
 	retq
 
 	.prefalign	4, .Lfunc_end4, nop

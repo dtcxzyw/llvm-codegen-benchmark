@@ -7,9 +7,8 @@ func0000000000000019:
 	subb	%dil, %al
 	shrb	%cl, %al
 	movzbl	%al, %eax
-	cmpb	$2, %al
-	movl	$1, %ecx
-	cmovael	%eax, %ecx
-	movzbl	%cl, %eax
+	cmpb	$1, %al
+	adcl	$0, %eax
+	movzbl	%al, %eax
 	retq
 

@@ -71,7 +71,7 @@ func0000000000000018:
 	.short	1
 	.prefalign	4, .Lfunc_end2, nop
 func0000000000000014:
-	vpsrlw	$15, %ymm0, %ymm0
+	vpsraw	$15, %ymm0, %ymm0
 	vpandnd	.LCPI2_1(%rip){1to8}, %ymm0, %ymm0
 	retq
 

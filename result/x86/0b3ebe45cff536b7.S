@@ -11,9 +11,9 @@ func0000000000000204:
 	.prefalign	4, .Lfunc_end1, nop
 func0000000000000244:
 	cmpq	%rdi, %rsi
-	cmovbq	%rdi, %rsi
+	cmovaq	%rsi, %rdi
 	addq	$-2, %rdx
-	cmpq	%rdx, %rsi
+	cmpq	%rdx, %rdi
 	setb	%al
 	retq
 

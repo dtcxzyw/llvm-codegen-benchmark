@@ -12,7 +12,7 @@ func0000000000000064:
 	movl	%edx, %eax
 	addq	%rsi, %rax
 	cmpq	%rdi, %rax
-	cmovbq	%rdi, %rax
+	cmovbeq	%rdi, %rax
 	retq
 
 	.prefalign	4, .Lfunc_end2, nop

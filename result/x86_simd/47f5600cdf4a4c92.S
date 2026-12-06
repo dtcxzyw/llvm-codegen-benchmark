@@ -14,7 +14,7 @@ func000000000000008c:
 	.quad	1
 	.prefalign	4, .Lfunc_end1, nop
 func0000000000000140:
-	vpsrlq	$63, %ymm1, %ymm2
+	vpsraq	$63, %ymm1, %ymm2
 	vpandnq	.LCPI1_0(%rip){1to4}, %ymm2, %ymm2
 	vpsllvq	%ymm2, %ymm1, %ymm1
 	vpaddq	%ymm1, %ymm0, %ymm0

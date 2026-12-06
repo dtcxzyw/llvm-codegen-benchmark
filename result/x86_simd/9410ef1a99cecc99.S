@@ -26,7 +26,7 @@ func0000000000000018:
 	.prefalign	4, .Lfunc_end3, nop
 func0000000000000002:
 	vpxor	%ymm1, %ymm0, %ymm0
-	vpsrld	$31, %ymm0, %ymm0
+	vpsrad	$31, %ymm0, %ymm0
 	vpandnd	.LCPI3_0(%rip){1to8}, %ymm0, %ymm0
 	retq
 

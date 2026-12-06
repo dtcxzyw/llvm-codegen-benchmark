@@ -7,7 +7,7 @@
 func0000000000000114:
 	vpcmpltud	.LCPI0_0(%rip){1to8}, %ymm1, %k1
 	vmovdqa32	%ymm0, %ymm1 {%k1}
-	vpsrld	$31, %ymm1, %ymm0
+	vpsrad	$31, %ymm1, %ymm0
 	vpandnd	.LCPI0_1(%rip){1to8}, %ymm0, %ymm0
 	retq
 
