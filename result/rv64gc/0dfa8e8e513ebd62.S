@@ -1,13 +1,13 @@
 func0000000000000002:
 	li	a1, 1023
 	slli	a1, a1, 52
-	fmv.d.x	fa4, a1
-	fmin.d	fa5, fa0, fa4
+	fmv.d.x	fa5, a1
+	fmin.d	fa4, fa0, fa5
 	andi	a0, a0, 1
 	bnez	a0, .LBB0_2
-	fmv.d	fa1, fa4
+	fmv.d	fa1, fa5
 .LBB0_2:
-	fsub.d	fa0, fa5, fa1
+	fsub.d	fa0, fa4, fa1
 	ret
 
 func0000000000000004:

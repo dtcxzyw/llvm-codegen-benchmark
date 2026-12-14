@@ -37,13 +37,13 @@ func00000000000001b8:
 func0000000000000138:
 	slli	a2, a2, 32
 	srli	a2, a2, 32
-	slli	a0, a0, 32
-	sub	a1, a1, a2
-	srli	a0, a0, 32
-	bltu	a0, a1, .LBB3_2
-	mv	a0, a1
+	slli	a3, a0, 32
+	sub	a0, a1, a2
+	srli	a1, a3, 32
+	bltu	a1, a0, .LBB3_2
+	mv	a1, a0
 .LBB3_2:
-	sltiu	a0, a0, 4
+	sltiu	a0, a1, 4
 	xori	a0, a0, 1
 	ret
 

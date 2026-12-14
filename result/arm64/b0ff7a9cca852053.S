@@ -31,9 +31,8 @@ func0000000000000081:
 	add	x9, x0, x1
 	movk	w8, #915, lsl #16
 	mul	x8, x9, x8
-	mov	x9, #-9223372036854775808
-	cmp	x8, x9
-	cset	w0, eq
+	cmp	xzr, x8
+	cset	w0, vs
 	ret
 
 func000000000000000c:

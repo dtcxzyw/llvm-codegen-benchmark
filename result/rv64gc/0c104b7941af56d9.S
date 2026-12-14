@@ -6,19 +6,19 @@ func0000000000000012:
 	slli	a4, a3, 32
 	srai	a2, a2, 3
 	add	a3, a3, a4
-	mul	a3, a2, a3
-	mv	a2, a1
-	bltu	a3, a1, .LBB0_2
-	mv	a2, a3
+	mul	a2, a2, a3
+	mv	a3, a1
+	bltu	a2, a1, .LBB0_2
+	mv	a3, a2
 .LBB0_2:
-	lui	a3, %hi(.LCPI0_0)
-	ld	a3, %lo(.LCPI0_0)(a3)
+	lui	a2, %hi(.LCPI0_0)
+	ld	a2, %lo(.LCPI0_0)(a2)
 	slli	a0, a0, 63
-	add	a1, a1, a2
+	add	a1, a1, a3
 	srai	a0, a0, 63
 	or	a0, a0, a1
-	bltu	a0, a3, .LBB0_4
-	mv	a0, a3
+	bltu	a0, a2, .LBB0_4
+	mv	a0, a2
 .LBB0_4:
 	ret
 

@@ -29,22 +29,22 @@ func0000000000000a01:
 	ret
 
 func0000000000000221:
-	andi	a3, a2, 1
-	sext.w	a2, a1
-	bnez	a3, .LBB2_2
-	li	a1, -55
+	andi	a2, a2, 1
+	sext.w	a1, a1
+	bnez	a2, .LBB2_2
+	li	a2, -55
 	li	a3, 10
-	bltu	a2, a3, .LBB2_3
+	bltu	a1, a3, .LBB2_3
 	j	.LBB2_4
 .LBB2_2:
-	li	a1, -87
+	li	a2, -87
 	li	a3, 10
-	bgeu	a2, a3, .LBB2_4
+	bgeu	a1, a3, .LBB2_4
 .LBB2_3:
-	li	a1, -48
+	li	a2, -48
 .LBB2_4:
 	neg	a0, a0
-	xor	a0, a0, a1
+	xor	a0, a0, a2
 	seqz	a0, a0
 	ret
 

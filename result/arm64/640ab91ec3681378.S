@@ -16,11 +16,10 @@ func00000000000000c6:
 
 func0000000000000021:
 	cmp	w2, #0
-	mov	x9, #-9223372036854775808
 	cset	w8, eq
-	cmp	x0, x9
+	cmp	xzr, x0
 	and	w8, w1, w8
-	csel	w0, wzr, w8, ne
+	csel	w0, wzr, w8, vc
 	ret
 
 func0000000000000288:

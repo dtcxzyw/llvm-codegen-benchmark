@@ -139,44 +139,44 @@ func000000000000002a:
 	ret
 
 func0000000000000038:
-	sext.w	a3, a2
-	li	a4, 2
-	andi	a2, a1, 1
-	beq	a3, a4, .LBB9_2
-	lui	a1, 48
-	addi	a1, a1, -1
+	sext.w	a2, a2
+	li	a3, 2
+	andi	a1, a1, 1
+	beq	a2, a3, .LBB9_2
+	lui	a2, 48
+	addi	a2, a2, -1
 	sext.w	a0, a0
-	bnez	a2, .LBB9_3
+	bnez	a1, .LBB9_3
 	j	.LBB9_4
 .LBB9_2:
-	lui	a1, 16
-	addi	a1, a1, -1
+	lui	a2, 16
+	addi	a2, a2, -1
 	sext.w	a0, a0
-	beqz	a2, .LBB9_4
+	beqz	a1, .LBB9_4
 .LBB9_3:
-	li	a1, 255
+	li	a2, 255
 .LBB9_4:
-	sltu	a0, a1, a0
+	sltu	a0, a2, a0
 	ret
 
 func0000000000000028:
-	sext.w	a3, a2
-	li	a4, 2
-	andi	a2, a1, 1
-	beq	a3, a4, .LBB10_2
-	lui	a1, 48
-	addi	a1, a1, -1
+	sext.w	a2, a2
+	li	a3, 2
+	andi	a1, a1, 1
+	beq	a2, a3, .LBB10_2
+	lui	a2, 48
+	addi	a2, a2, -1
 	sext.w	a0, a0
-	bnez	a2, .LBB10_3
+	bnez	a1, .LBB10_3
 	j	.LBB10_4
 .LBB10_2:
-	lui	a1, 16
-	addi	a1, a1, -1
+	lui	a2, 16
+	addi	a2, a2, -1
 	sext.w	a0, a0
-	beqz	a2, .LBB10_4
+	beqz	a1, .LBB10_4
 .LBB10_3:
-	li	a1, 255
+	li	a2, 255
 .LBB10_4:
-	sltu	a0, a1, a0
+	sltu	a0, a2, a0
 	ret
 

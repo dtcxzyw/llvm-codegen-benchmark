@@ -17,9 +17,8 @@ func0000000000000024:
 	ret
 
 func000000000000002c:
-	mov	x8, #-9223372036854775808
-	cmp	x1, x8
-	ccmp	x1, x0, #4, ne
+	cmp	xzr, x1
+	ccmp	x1, x0, #4, vc
 	cset	w0, ne
 	ret
 

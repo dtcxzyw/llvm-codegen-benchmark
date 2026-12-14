@@ -13,26 +13,26 @@ func0000000000000034:
 func000000000000002c:
 	li	a2, 1
 	beqz	a1, .LBB1_2
-	slli	a1, a2, 59
-	and	a0, a0, a1
+	slli	a2, a2, 59
+	and	a0, a0, a2
 	snez	a0, a0
 	ret
 .LBB1_2:
-	slli	a1, a2, 51
-	and	a0, a0, a1
+	slli	a2, a2, 51
+	and	a0, a0, a2
 	snez	a0, a0
 	ret
 
 func0000000000000021:
 	li	a2, 1
 	beqz	a1, .LBB2_2
-	slli	a1, a2, 59
-	and	a0, a0, a1
+	slli	a2, a2, 59
+	and	a0, a0, a2
 	seqz	a0, a0
 	ret
 .LBB2_2:
-	slli	a1, a2, 51
-	and	a0, a0, a1
+	slli	a2, a2, 51
+	and	a0, a0, a2
 	seqz	a0, a0
 	ret
 
@@ -65,14 +65,10 @@ func0000000000000301:
 func0000000000000314:
 	lui	a2, 128
 	bltu	a2, a1, .LBB5_2
-	lui	a1, 32
-	addi	a1, a1, -1
-	sltu	a0, a1, a0
-	xori	a0, a0, 1
-	ret
+	lui	a2, 32
 .LBB5_2:
-	addi	a1, a2, -1
-	sltu	a0, a1, a0
+	addi	a2, a2, -1
+	sltu	a0, a2, a0
 	xori	a0, a0, 1
 	ret
 

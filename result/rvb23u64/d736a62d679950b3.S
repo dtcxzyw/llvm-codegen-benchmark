@@ -23,13 +23,13 @@ func0000000000000024:
 	ret
 
 func0000000000000022:
-	fli.s	fa4, 4.0
-	flt.s	a0, fa0, fa4
-	fli.s	fa5, 2.0
+	fli.s	fa5, 4.0
+	flt.s	a0, fa0, fa5
+	fli.s	fa4, 2.0
 	bnez	a0, .LBB1_2
-	fneg.s	fa5, fa4
+	fneg.s	fa4, fa5
 .LBB1_2:
-	fadd.s	fa5, fa5, fa0
+	fadd.s	fa5, fa4, fa0
 	fli.s	fa4, 1.0
 	flt.s	a0, fa5, fa4
 	ret

@@ -287,11 +287,10 @@ func000000000000031e:
 
 func0000000000000310:
 	fmov	x9, d0
-	mov	x8, #-9223372036854775808
-	and	x10, x9, #0x7fffffffffffffff
-	cmp	x9, x8
 	mov	x8, #9218868437227405312
-	ccmp	x10, x8, #0, ne
+	and	x10, x9, #0x7fffffffffffffff
+	cmp	xzr, x9
+	ccmp	x10, x8, #0, vc
 	cset	w0, gt
 	ret
 

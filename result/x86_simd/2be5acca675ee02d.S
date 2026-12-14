@@ -29,9 +29,9 @@ func00000000000000ca:
 
 	.prefalign	4, .Lfunc_end3, nop
 func000000000000014a:
-	vpmovsxdq	%xmm1, %ymm1
 	vpxor	%xmm2, %xmm2, %xmm2
-	vpmaxsq	%ymm2, %ymm1, %ymm1
+	vpmaxsd	%xmm2, %xmm1, %xmm1
+	vpmovzxdq	%xmm1, %ymm1
 	vpcmpgtq	%ymm1, %ymm0, %k0
 	vpmovm2d	%k0, %xmm0
 	vzeroupper

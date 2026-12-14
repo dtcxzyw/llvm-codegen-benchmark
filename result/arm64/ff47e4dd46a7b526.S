@@ -9,9 +9,8 @@ func000000000000018c:
 func0000000000000181:
 	and	w8, w1, #0xff
 	cmp	w8, #45
-	mov	w8, #-2147483648
-	ccmp	w2, w8, #0, ne
-	cset	w8, ne
+	ccmp	wzr, w2, #0, ne
+	cset	w8, vc
 	and	w0, w0, w8
 	ret
 

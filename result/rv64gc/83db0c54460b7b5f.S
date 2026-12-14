@@ -1,10 +1,10 @@
 func000000000000000a:
-	subw	a2, a1, a2
-	sext.w	a1, a0
-	blt	a1, a2, .LBB0_2
-	mv	a1, a2
+	subw	a1, a1, a2
+	sext.w	a2, a0
+	blt	a2, a1, .LBB0_2
+	mv	a2, a1
 .LBB0_2:
-	subw	a0, a0, a1
+	subw	a0, a0, a2
 	sgtz	a0, a0
 	ret
 

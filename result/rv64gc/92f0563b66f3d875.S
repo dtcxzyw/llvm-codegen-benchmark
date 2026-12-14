@@ -35,12 +35,12 @@ func0000000000000010:
 	ret
 
 func0000000000000019:
-	sext.w	a3, a1
-	addiw	a1, a2, 112
-	blt	a1, a3, .LBB4_2
-	mv	a1, a3
+	sext.w	a1, a1
+	addiw	a2, a2, 112
+	blt	a2, a1, .LBB4_2
+	mv	a2, a1
 .LBB4_2:
-	addw	a0, a0, a1
+	addw	a0, a0, a2
 	ret
 
 func0000000000000001:

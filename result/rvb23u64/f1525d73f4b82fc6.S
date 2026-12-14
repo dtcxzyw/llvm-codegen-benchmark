@@ -1,19 +1,19 @@
 func0000000000000021:
 	li	a2, -18
-	sext.w	a0, a0
-	lui	a1, %hi(.promoted_doubles.func0000000000000021)
-	addi	a1, a1, %lo(.promoted_doubles.func0000000000000021)
-	beq	a0, a2, .LBB0_2
+	sext.w	a1, a0
+	lui	a0, %hi(.promoted_doubles.func0000000000000021)
+	addi	a0, a0, %lo(.promoted_doubles.func0000000000000021)
+	beq	a1, a2, .LBB0_2
 	fli.d	fa0, 0.25
 	li	a2, -6
-	beq	a0, a2, .LBB0_3
+	beq	a1, a2, .LBB0_3
 	j	.LBB0_4
 .LBB0_2:
-	fld	fa0, 0(a1)
+	fld	fa0, 0(a0)
 	li	a2, -6
-	bne	a0, a2, .LBB0_4
+	bne	a1, a2, .LBB0_4
 .LBB0_3:
-	fld	fa0, 8(a1)
+	fld	fa0, 8(a0)
 .LBB0_4:
 	ret
 

@@ -7,7 +7,7 @@ func0000000000000031:
 	addl	%eax, %ecx
 	movl	%ecx, %edx
 	shrl	$31, %edx
-	sarl	$5, %ecx
+	shrl	$5, %ecx
 	addl	%edx, %ecx
 	imull	$60, %ecx, %ecx
 	subl	%ecx, %eax

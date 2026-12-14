@@ -13,9 +13,8 @@ func000000000000254a:
 
 func0000000000000021:
 	sub	w8, w1, w2
-	mov	w9, #-2147483648
-	cmp	w8, w9
-	ccmn	w0, #1, #0, eq
+	cmp	wzr, w8
+	ccmn	w0, #1, #0, vs
 	cset	w0, eq
 	ret
 

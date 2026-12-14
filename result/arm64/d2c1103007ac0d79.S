@@ -23,9 +23,8 @@ func0000000000000104:
 	ret
 
 func0000000000000034:
-	mov	x8, #-9223372036854775808
-	cmp	x2, x8
-	cset	w8, eq
+	cmp	xzr, x2
+	cset	w8, vs
 	tst	w1, #0xfe
 	and	w8, w8, w0
 	csel	w0, wzr, w8, ne

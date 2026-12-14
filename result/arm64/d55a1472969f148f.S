@@ -20,11 +20,10 @@ func0000000000000302:
 	ret
 
 func0000000000000318:
-	mov	w8, #-2147483648
-	and	x9, x1, #0xffff
-	cmp	w0, w8
 	mov	w8, #32768
-	ccmp	x9, x8, #0, eq
+	and	x9, x1, #0xffff
+	cmp	wzr, w0
+	ccmp	x9, x8, #0, vs
 	cset	w0, ne
 	ret
 

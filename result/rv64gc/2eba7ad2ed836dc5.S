@@ -21,15 +21,15 @@ func0000000000000004:
 	ret
 
 func0000000000000005:
-	fmv.d.x	fa4, zero
-	fmv.d	fa5, fa0
-	fle.d	a0, fa0, fa4
+	fmv.d.x	fa5, zero
+	fle.d	a0, fa0, fa5
 	li	a1, 2047
 	slli	a1, a1, 51
-	fmv.d.x	fa0, a1
+	fmv.d.x	fa5, a1
 	bnez	a0, .LBB2_2
-	fmul.d	fa0, fa5, fa0
+	fmul.d	fa5, fa0, fa5
 .LBB2_2:
+	fmv.d	fa0, fa5
 	ret
 
 .LCPI3_0:

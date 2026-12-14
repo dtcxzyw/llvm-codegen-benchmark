@@ -1,8 +1,7 @@
 func0000000000000021:
-	mov	w8, #-2147483648
-	cmp	w0, w8
 	mov	w8, #2147483647
-	csneg	w0, w8, w0, eq
+	negs	w9, w0
+	csel	w0, w8, w9, vs
 	ret
 
 func0000000000000074:

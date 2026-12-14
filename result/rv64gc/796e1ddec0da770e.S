@@ -9,11 +9,11 @@ func0000000000000003:
 	ret
 
 func0000000000000000:
-	sext.w	a3, a1
-	zext.b	a1, a2
-	bltu	a3, a1, .LBB1_2
-	mv	a1, a3
+	sext.w	a1, a1
+	zext.b	a2, a2
+	bltu	a1, a2, .LBB1_2
+	mv	a2, a1
 .LBB1_2:
-	addw	a0, a0, a1
+	addw	a0, a0, a2
 	ret
 

@@ -34,12 +34,12 @@ func0000000000000504:
 
 func0000000000000be1:
 	li	a3, 2
-	sub	a2, a1, a2
-	sub	a1, a3, a0
-	bltu	a1, a2, .LBB3_2
-	mv	a1, a2
+	sub	a1, a1, a2
+	sub	a2, a3, a0
+	bltu	a2, a1, .LBB3_2
+	mv	a2, a1
 .LBB3_2:
-	add	a0, a0, a1
+	add	a0, a0, a2
 	addi	a0, a0, -2
 	seqz	a0, a0
 	ret

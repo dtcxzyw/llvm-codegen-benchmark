@@ -20,11 +20,11 @@ func0000000000000004:
 	lui	a0, %hi(.promoted_doubles.func0000000000000004)
 	addi	a0, a0, %lo(.promoted_doubles.func0000000000000004)
 	bnez	a1, .LBB1_4
-	fmv.d	fa5, fa0
-	fld	fa4, 0(a0)
-	fld	fa0, 8(a0)
-	fmul.d	fa5, fa5, fa4
-	flt.d	a0, fa0, fa5
+	fld	fa5, 0(a0)
+	fld	fa4, 8(a0)
+	fmul.d	fa5, fa0, fa5
+	fmv.d	fa0, fa4
+	flt.d	a0, fa4, fa5
 	bnez	a0, .LBB1_3
 	fmv.d	fa0, fa5
 .LBB1_3:

@@ -1,16 +1,16 @@
 func0000000000000001:
-	andi	a2, a1, 1
-	mv	a1, a0
-	bnez	a2, .LBB0_2
-	li	a0, 1384
-	bnez	a1, .LBB0_3
+	andi	a1, a1, 1
+	bnez	a1, .LBB0_2
+	li	a1, 1384
+	bnez	a0, .LBB0_3
 	j	.LBB0_4
 .LBB0_2:
-	li	a0, 1376
-	beqz	a1, .LBB0_4
+	li	a1, 1376
+	beqz	a0, .LBB0_4
 .LBB0_3:
-	li	a0, 1392
+	li	a1, 1392
 .LBB0_4:
+	mv	a0, a1
 	ret
 
 func0000000000000018:

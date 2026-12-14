@@ -13,8 +13,7 @@ func000000000000018c:
 	sub	w9, w0, #94
 	bfxil	w8, w1, #0, #23
 	lsl	w8, w8, w9
-	mov	w9, #-2147483648
-	cmp	w8, w9
-	cset	w0, ne
+	cmp	wzr, w8
+	cset	w0, vc
 	ret
 

@@ -35,10 +35,9 @@ func0000000000000068:
 	ret
 
 func0000000000000001:
-	mov	x8, #-9223372036854775808
-	add	x9, x2, #8
-	cmp	x1, x8
-	csel	x0, x9, x0, eq
+	add	x8, x2, #8
+	cmp	xzr, x1
+	csel	x0, x8, x0, vs
 	ret
 
 func000000000000006a:

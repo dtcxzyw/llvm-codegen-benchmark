@@ -89,9 +89,8 @@ func0000000000000184:
 
 func000000000000002c:
 	cmp	w1, #0
-	mov	x8, #-9223372036854775808
-	ccmp	x2, x8, #0, ne
-	cset	w8, eq
+	ccmp	xzr, x2, #0, ne
+	cset	w8, vs
 	and	w0, w0, w8
 	ret
 

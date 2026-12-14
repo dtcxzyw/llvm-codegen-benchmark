@@ -4,8 +4,7 @@ func0000000000000061:
 	srl	a0, a0, a2
 	sll	a3, a4, a3
 	or	a0, a0, a3
-	addi	a3, a2, -64
-	srli	a3, a3, 63
+	sltiu	a3, a2, 64
 	srl	a1, a1, a2
 	czero.eqz	a0, a0, a3
 	czero.nez	a1, a1, a3
@@ -20,8 +19,7 @@ func0000000000000041:
 	srl	a0, a0, a2
 	sll	a3, a4, a3
 	or	a0, a0, a3
-	addi	a3, a2, -64
-	srli	a3, a3, 63
+	sltiu	a3, a2, 64
 	srl	a1, a1, a2
 	czero.eqz	a0, a0, a3
 	czero.nez	a1, a1, a3
@@ -36,8 +34,7 @@ func000000000000004c:
 	srl	a0, a0, a2
 	sll	a3, a4, a3
 	or	a0, a0, a3
-	addi	a3, a2, -64
-	srli	a3, a3, 63
+	sltiu	a3, a2, 64
 	srl	a1, a1, a2
 	czero.eqz	a0, a0, a3
 	czero.nez	a1, a1, a3
@@ -51,8 +48,7 @@ func0000000000000021:
 	srl	a0, a0, a2
 	sll	a3, a4, a3
 	or	a0, a0, a3
-	addi	a3, a2, -64
-	srli	a3, a3, 63
+	sltiu	a3, a2, 64
 	srl	a1, a1, a2
 	czero.nez	a2, a1, a3
 	czero.eqz	a1, a1, a3
@@ -68,8 +64,7 @@ func000000000000006c:
 	srl	a0, a0, a2
 	sll	a3, a4, a3
 	or	a0, a0, a3
-	addi	a3, a2, -64
-	srli	a3, a3, 63
+	sltiu	a3, a2, 64
 	srl	a1, a1, a2
 	czero.eqz	a0, a0, a3
 	czero.nez	a1, a1, a3

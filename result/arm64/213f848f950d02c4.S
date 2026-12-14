@@ -116,9 +116,8 @@ func000000000000010a:
 
 func0000000000000050:
 	cmp	x0, x1
-	mov	x8, #-9223372036854775808
-	ccmp	x2, x8, #4, ls
-	cset	w0, eq
+	ccmp	xzr, x2, #1, ls
+	cset	w0, vs
 	ret
 
 func0000000000000250:
@@ -327,16 +326,14 @@ func000000000000030e:
 
 func0000000000000312:
 	cmp	x0, x1
-	mov	x8, #-9223372036854775808
-	ccmp	x2, x8, #0, lo
-	cset	w0, ne
+	ccmp	xzr, x2, #0, lo
+	cset	w0, vc
 	ret
 
 func0000000000000070:
 	cmp	x0, x1
-	mov	x8, #-9223372036854775808
-	ccmp	x2, x8, #4, ls
-	cset	w0, eq
+	ccmp	xzr, x2, #1, ls
+	cset	w0, vs
 	ret
 
 func0000000000000670:

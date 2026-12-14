@@ -54,10 +54,9 @@ func00000000000000f1:
 	ret
 
 func00000000000000a1:
-	mov	x8, #-9223372036854775808
 	bfi	x1, x0, #8, #56
-	cmp	x1, x8
-	cset	w0, eq
+	cmp	xzr, x1
+	cset	w0, vs
 	ret
 
 func0000000000000004:

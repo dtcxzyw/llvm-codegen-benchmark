@@ -8,21 +8,21 @@ func0000000000000000:
 	ret
 
 func0000000000000008:
-	sext.w	a2, a0
-	addiw	a0, a1, -1
-	blt	a2, a0, .LBB1_2
-	mv	a0, a2
+	sext.w	a0, a0
+	addiw	a1, a1, -1
+	blt	a0, a1, .LBB1_2
+	mv	a1, a0
 .LBB1_2:
-	addiw	a0, a0, 1
+	addiw	a0, a1, 1
 	ret
 
 func000000000000000d:
-	sext.w	a2, a0
-	addiw	a0, a1, 1
-	blt	a2, a0, .LBB2_2
-	mv	a0, a2
+	sext.w	a0, a0
+	addiw	a1, a1, 1
+	blt	a0, a1, .LBB2_2
+	mv	a1, a0
 .LBB2_2:
-	addiw	a0, a0, -1
+	addiw	a0, a1, -1
 	ret
 
 func0000000000000009:
@@ -44,12 +44,12 @@ func0000000000000010:
 	ret
 
 func000000000000000b:
-	sext.w	a2, a0
-	addiw	a0, a1, 6
-	blt	a2, a0, .LBB5_2
-	mv	a0, a2
+	sext.w	a0, a0
+	addiw	a1, a1, 6
+	blt	a0, a1, .LBB5_2
+	mv	a1, a0
 .LBB5_2:
-	addiw	a0, a0, 5
+	addiw	a0, a1, 5
 	ret
 
 func0000000000000004:
@@ -80,12 +80,12 @@ func0000000000000019:
 	ret
 
 func000000000000000a:
-	sext.w	a2, a0
-	addiw	a0, a1, 6
-	blt	a2, a0, .LBB9_2
-	mv	a0, a2
+	sext.w	a0, a0
+	addiw	a1, a1, 6
+	blt	a0, a1, .LBB9_2
+	mv	a1, a0
 .LBB9_2:
-	addiw	a0, a0, 14
+	addiw	a0, a1, 14
 	ret
 
 func000000000000001f:

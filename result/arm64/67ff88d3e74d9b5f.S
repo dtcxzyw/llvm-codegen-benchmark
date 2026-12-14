@@ -1,9 +1,8 @@
 func000000000000000b:
-	mov	x8, #-9223372036854775808
-	and	x9, x0, #0x1
-	cmp	x1, x8
 	mov	w8, #3
-	cinc	x8, x8, ne
+	cmp	xzr, x1
+	and	x9, x0, #0x1
+	cinc	x8, x8, vc
 	add	x0, x8, x9
 	ret
 

@@ -15,10 +15,9 @@ func0000000000000058:
 	ret
 
 func0000000000000042:
-	mov	w8, #-2147483648
-	cmp	w1, w8
+	cmp	wzr, w1
 	mov	w8, #2147483647
-	ccmp	w2, w8, #0, eq
+	ccmp	w2, w8, #0, vs
 	cset	w8, eq
 	orr	w8, w0, w8
 	and	w0, w8, #0x1

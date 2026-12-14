@@ -11,23 +11,23 @@ func0000000000000003:
 	ret
 
 func0000000000000004:
-	li	a4, 4
-	sext.w	a3, a1
-	subw	a1, a4, a2
-	bltu	a1, a3, .LBB1_2
-	mv	a1, a3
+	li	a3, 4
+	sext.w	a1, a1
+	subw	a2, a3, a2
+	bltu	a2, a1, .LBB1_2
+	mv	a2, a1
 .LBB1_2:
-	add	a0, a0, a1
+	add	a0, a0, a2
 	ret
 
 func0000000000000037:
-	li	a4, 8
-	sext.w	a3, a1
-	subw	a1, a4, a2
-	bltu	a1, a3, .LBB2_2
-	mv	a1, a3
+	li	a3, 8
+	sext.w	a1, a1
+	subw	a2, a3, a2
+	bltu	a2, a1, .LBB2_2
+	mv	a2, a1
 .LBB2_2:
-	add	a0, a0, a1
+	add	a0, a0, a2
 	ret
 
 func000000000000000b:
@@ -44,13 +44,13 @@ func000000000000000b:
 	ret
 
 func0000000000000034:
-	lui	a4, 1
-	sext.w	a3, a1
-	subw	a1, a4, a2
-	bltu	a1, a3, .LBB4_2
-	mv	a1, a3
+	lui	a3, 1
+	sext.w	a1, a1
+	subw	a2, a3, a2
+	bltu	a2, a1, .LBB4_2
+	mv	a2, a1
 .LBB4_2:
-	add	a0, a0, a1
+	add	a0, a0, a2
 	ret
 
 func000000000000003f:

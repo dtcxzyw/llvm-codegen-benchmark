@@ -91,12 +91,12 @@ func0000000000000008:
 	ret
 
 func00000000000000c6:
-	sext.w	a2, a0
-	sext.w	a0, a1
-	blt	a0, a2, .LBB10_2
-	mv	a0, a2
+	sext.w	a0, a0
+	sext.w	a1, a1
+	blt	a1, a0, .LBB10_2
+	mv	a1, a0
 .LBB10_2:
-	srli	a0, a0, 63
+	srli	a0, a1, 63
 	ret
 
 func0000000000000046:

@@ -1,11 +1,10 @@
 func0000000000000141:
 	asr	w8, w2, #31
 	tst	w0, #0x1
-	mov	w9, #-2147483648
 	eor	w8, w8, #0x7fffffff
 	csel	w8, w8, w1, ne
-	cmp	w8, w9
-	cset	w0, eq
+	cmp	wzr, w8
+	cset	w0, vs
 	ret
 
 func0000000000000021:

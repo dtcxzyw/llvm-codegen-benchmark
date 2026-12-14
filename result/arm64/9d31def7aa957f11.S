@@ -1,8 +1,7 @@
 func0000000000000021:
-	mov	w8, #-2147483648
-	add	w9, w1, w0
-	cmp	w0, w8
-	csinc	w0, w9, wzr, ne
+	add	w8, w1, w0
+	cmp	wzr, w0
+	csinc	w0, w8, wzr, vc
 	ret
 
 func0000000000000001:

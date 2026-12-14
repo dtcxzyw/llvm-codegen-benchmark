@@ -9,19 +9,19 @@ func0000000000000000:
 	ret
 
 func0000000000000002:
-	andi	a2, a1, 1
-	mv	a1, a0
-	bnez	a2, .LBB1_2
-	li	a0, 3
 	andi	a1, a1, 1
-	beqz	a1, .LBB1_3
+	bnez	a1, .LBB1_2
+	li	a1, 3
+	andi	a0, a0, 1
+	beqz	a0, .LBB1_3
 	j	.LBB1_4
 .LBB1_2:
-	li	a0, 1
-	andi	a1, a1, 1
-	bnez	a1, .LBB1_4
+	li	a1, 1
+	andi	a0, a0, 1
+	bnez	a0, .LBB1_4
 .LBB1_3:
-	li	a0, 2
+	li	a1, 2
 .LBB1_4:
+	mv	a0, a1
 	ret
 

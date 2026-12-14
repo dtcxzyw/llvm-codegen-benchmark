@@ -23,12 +23,12 @@ func0000000000000028:
 	ret
 
 func000000000000000a:
-	sext.w	a2, a1
-	sext.w	a1, a0
-	blt	a1, a2, .LBB3_2
-	mv	a1, a2
+	sext.w	a1, a1
+	sext.w	a2, a0
+	blt	a2, a1, .LBB3_2
+	mv	a2, a1
 .LBB3_2:
-	subw	a0, a0, a1
+	subw	a0, a0, a2
 	sgtz	a0, a0
 	ret
 
@@ -46,12 +46,12 @@ func000000000000002c:
 	ret
 
 func0000000000000026:
-	sext.w	a2, a1
-	sext.w	a1, a0
-	blt	a1, a2, .LBB6_2
-	mv	a1, a2
+	sext.w	a1, a1
+	sext.w	a2, a0
+	blt	a2, a1, .LBB6_2
+	mv	a2, a1
 .LBB6_2:
-	subw	a0, a0, a1
+	subw	a0, a0, a2
 	slti	a0, a0, 64
 	ret
 

@@ -113,12 +113,11 @@ func0000000000000826:
 
 func0000000000000821:
 	mov	w8, #10239
-	mov	x9, #-9223372036854775808
 	movk	w8, #61035, lsl #16
 	cmp	w1, w8
 	cinc	x8, x0, hi
-	cmp	x8, x9
-	cset	w0, eq
+	cmp	xzr, x8
+	cset	w0, vs
 	ret
 
 func0000000000000c44:

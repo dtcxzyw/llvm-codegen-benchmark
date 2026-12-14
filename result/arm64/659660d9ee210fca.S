@@ -1,8 +1,7 @@
 func00000000000000a1:
-	mov	x8, #-9223372036854775808
-	cmp	x0, x8
 	mov	w8, #31
-	csneg	w0, w8, w1, eq
+	cmp	xzr, x0
+	csneg	w0, w8, w1, vs
 	ret
 
 func00000000000001a4:

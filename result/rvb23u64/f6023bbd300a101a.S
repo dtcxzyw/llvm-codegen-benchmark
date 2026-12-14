@@ -51,20 +51,20 @@ func000000000000000a:
 	ret
 
 func000000000000000c:
-	fmv.d	fa5, fa0
-	fli.d	fa4, 1.0
-	fle.d	a1, fa4, fa0
+	fli.d	fa5, 1.0
+	fle.d	a1, fa5, fa0
 	andi	a0, a0, 1
-	fli.d	fa0, 1.0
 	beqz	a1, .LBB3_3
 	beqz	a0, .LBB3_4
 .LBB3_2:
+	fmv.d	fa0, fa5
 	ret
 .LBB3_3:
-	fmv.d	fa0, fa5
+	fmv.d	fa5, fa0
 	bnez	a0, .LBB3_2
 .LBB3_4:
-	fli.d	fa0, 1.0
+	fli.d	fa5, 1.0
+	fmv.d	fa0, fa5
 	ret
 
 .promoted_doubles.func0000000000000004:

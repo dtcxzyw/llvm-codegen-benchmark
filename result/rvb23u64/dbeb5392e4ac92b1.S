@@ -10,12 +10,12 @@ func0000000000000008:
 	ret
 
 func0000000000000002:
-	fcvt.s.d	fa4, fa1
-	fli.s	fa5, 1.0
-	flt.s	a0, fa4, fa5
+	fcvt.s.d	fa5, fa1
+	fli.s	fa4, 1.0
+	flt.s	a0, fa5, fa4
 	bnez	a0, .LBB1_2
-	fmv.s	fa5, fa4
+	fmv.s	fa4, fa5
 .LBB1_2:
-	fdiv.s	fa0, fa0, fa5
+	fdiv.s	fa0, fa0, fa4
 	ret
 

@@ -33,9 +33,8 @@ func000000000000001f:
 	ret
 
 func0000000000000014:
-	mov	w8, #-2147483648
-	cmp	w2, w8
-	cneg	w8, w1, eq
+	cmp	wzr, w2
+	cneg	w8, w1, vs
 	add	w0, w0, w8
 	ret
 

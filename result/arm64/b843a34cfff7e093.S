@@ -7,10 +7,9 @@ func0000000000000061:
 
 func000000000000006c:
 	mov	w8, #51712
-	mov	x9, #-9223372036854775808
 	movk	w8, #15258, lsl #16
 	mul	x8, x0, x8
-	cmp	x8, x9
-	cset	w0, ne
+	cmp	xzr, x8
+	cset	w0, vc
 	ret
 

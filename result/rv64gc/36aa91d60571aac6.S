@@ -1,55 +1,55 @@
 func0000000000000007:
-	andi	a3, a2, 1
-	sext.w	a2, a1
-	bnez	a3, .LBB0_2
-	li	a1, 408
+	andi	a2, a2, 1
+	sext.w	a1, a1
+	bnez	a2, .LBB0_2
+	li	a2, 408
 	li	a3, 1
-	beq	a2, a3, .LBB0_3
+	beq	a1, a3, .LBB0_3
 	j	.LBB0_4
 .LBB0_2:
-	li	a1, 344
+	li	a2, 344
 	li	a3, 1
-	bne	a2, a3, .LBB0_4
+	bne	a1, a3, .LBB0_4
 .LBB0_3:
-	li	a1, 280
+	li	a2, 280
 .LBB0_4:
-	add	a0, a0, a1
-	ret
-
-func0000000000000006:
-	andi	a2, a2, 1
-	sext.w	a3, a1
-	lui	a1, 1048573
-	bnez	a2, .LBB1_2
-	addi	a2, a1, -629
-	li	a4, 2
-	beq	a3, a4, .LBB1_3
-	j	.LBB1_4
-.LBB1_2:
-	addi	a2, a1, -627
-	li	a4, 2
-	bne	a3, a4, .LBB1_4
-.LBB1_3:
-	addi	a2, a1, -625
-.LBB1_4:
-	slli	a2, a2, 5
 	add	a0, a0, a2
 	ret
 
-func0000000000000004:
+func0000000000000006:
 	andi	a3, a2, 1
 	sext.w	a2, a1
-	bnez	a3, .LBB2_2
-	li	a1, 22
-	beqz	a2, .LBB2_3
+	lui	a1, 1048573
+	bnez	a3, .LBB1_2
+	addi	a3, a1, -629
+	li	a4, 2
+	beq	a2, a4, .LBB1_3
+	j	.LBB1_4
+.LBB1_2:
+	addi	a3, a1, -627
+	li	a4, 2
+	bne	a2, a4, .LBB1_4
+.LBB1_3:
+	addi	a3, a1, -625
+.LBB1_4:
+	slli	a3, a3, 5
+	add	a0, a0, a3
+	ret
+
+func0000000000000004:
+	andi	a2, a2, 1
+	sext.w	a1, a1
+	bnez	a2, .LBB2_2
+	li	a2, 22
+	beqz	a1, .LBB2_3
 	j	.LBB2_4
 .LBB2_2:
-	li	a1, 71
-	bnez	a2, .LBB2_4
+	li	a2, 71
+	bnez	a1, .LBB2_4
 .LBB2_3:
-	li	a1, 73
+	li	a2, 73
 .LBB2_4:
-	slli	a1, a1, 3
-	add	a0, a0, a1
+	slli	a2, a2, 3
+	add	a0, a0, a2
 	ret
 

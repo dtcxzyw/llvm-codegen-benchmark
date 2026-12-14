@@ -43,10 +43,9 @@ func0000000000000321:
 	ret
 
 func00000000000000a6:
-	mov	w8, #-2147483648
+	cmp	wzr, w2
 	sub	w9, w1, #14
-	cmp	w2, w8
-	csel	w8, w2, w0, eq
+	csel	w8, w2, w0, vs
 	cmp	w8, w9
 	cset	w0, lt
 	ret

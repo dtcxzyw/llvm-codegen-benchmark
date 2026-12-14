@@ -72,40 +72,38 @@ func0000000000000044:
 	ret
 
 func0000000000000052:
-	fmv.d.x	fa4, zero
-	fmv.d	fa5, fa0
-	fle.d	a1, fa0, fa4
+	fmv.d.x	fa5, zero
+	fle.d	a1, fa0, fa5
 	lui	a0, %hi(.promoted_doubles.func0000000000000052)
 	addi	a0, a0, %lo(.promoted_doubles.func0000000000000052)
-	fld	fa0, 8(a0)
+	fld	fa5, 8(a0)
 	bnez	a1, .LBB4_3
-	flt.d	a0, fa5, fa0
+	flt.d	a0, fa0, fa5
 	beqz	a0, .LBB4_4
 .LBB4_2:
+	fmv.d	fa0, fa5
 	ret
 .LBB4_3:
-	fld	fa5, 0(a0)
-	flt.d	a0, fa5, fa0
+	fld	fa0, 0(a0)
+	flt.d	a0, fa0, fa5
 	bnez	a0, .LBB4_2
 .LBB4_4:
-	fmv.d	fa0, fa5
 	ret
 
 func00000000000000ea:
-	fmv.d	fa5, fa0
 	feq.d	a0, fa0, fa0
-	fmv.d.x	fa0, zero
+	fmv.d.x	fa5, zero
 	beqz	a0, .LBB5_3
-	fle.d	a0, fa5, fa0
+	fle.d	a0, fa0, fa5
 	beqz	a0, .LBB5_4
 .LBB5_2:
+	fmv.d	fa0, fa5
 	ret
 .LBB5_3:
-	fmv.d	fa5, fa0
-	fle.d	a0, fa0, fa0
+	fmv.d	fa0, fa5
+	fle.d	a0, fa5, fa5
 	bnez	a0, .LBB5_2
 .LBB5_4:
-	fmv.d	fa0, fa5
 	ret
 
 .promoted_doubles.func0000000000000052:

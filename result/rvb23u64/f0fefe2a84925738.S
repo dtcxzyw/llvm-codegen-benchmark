@@ -1,20 +1,20 @@
 func0000000000000024:
-	fmv.d.x	fa4, zero
-	flt.d	a0, fa0, fa4
-	fli.d	fa5, -1.0
+	fmv.d.x	fa5, zero
+	flt.d	a0, fa0, fa5
+	fli.d	fa4, -1.0
 	beqz	a0, .LBB0_3
-	flt.d	a0, fa4, fa0
+	flt.d	a0, fa5, fa0
 	fli.d	fa0, 1.0
 	beqz	a0, .LBB0_4
 .LBB0_2:
 	ret
 .LBB0_3:
-	fmv.d	fa5, fa4
-	flt.d	a0, fa4, fa0
+	fmv.d	fa4, fa5
+	flt.d	a0, fa5, fa0
 	fli.d	fa0, 1.0
 	bnez	a0, .LBB0_2
 .LBB0_4:
-	fmv.d	fa0, fa5
+	fmv.d	fa0, fa4
 	ret
 
 func0000000000000028:

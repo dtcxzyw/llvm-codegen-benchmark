@@ -1,30 +1,30 @@
 func0000000000000032:
-	fabs.s	fa4, fa2
-	fabs.s	fa5, fa1
-	flt.s	a0, fa4, fa5
+	fabs.s	fa5, fa2
+	fabs.s	fa4, fa1
+	flt.s	a0, fa5, fa4
 	bnez	a0, .LBB0_2
-	fmv.s	fa5, fa4
+	fmv.s	fa4, fa5
 .LBB0_2:
-	fdiv.s	fa0, fa0, fa5
+	fdiv.s	fa0, fa0, fa4
 	ret
 
 func0000000000000012:
-	fabs.s	fa4, fa2
-	fabs.s	fa5, fa1
-	flt.s	a0, fa4, fa5
+	fabs.s	fa5, fa2
+	fabs.s	fa4, fa1
+	flt.s	a0, fa5, fa4
 	bnez	a0, .LBB1_2
-	fmv.s	fa5, fa4
+	fmv.s	fa4, fa5
 .LBB1_2:
-	fdiv.s	fa0, fa0, fa5
+	fdiv.s	fa0, fa0, fa4
 	ret
 
 func0000000000000034:
-	fabs.s	fa4, fa2
-	fabs.s	fa5, fa1
-	flt.s	a0, fa4, fa5
+	fabs.s	fa5, fa2
+	fabs.s	fa4, fa1
+	flt.s	a0, fa5, fa4
 	bnez	a0, .LBB2_2
-	fmv.s	fa5, fa4
+	fmv.s	fa4, fa5
 .LBB2_2:
-	fdiv.s	fa0, fa0, fa5
+	fdiv.s	fa0, fa0, fa4
 	ret
 

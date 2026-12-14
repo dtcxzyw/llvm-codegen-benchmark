@@ -20,12 +20,12 @@ func0000000000000146:
 	ret
 
 func000000000000000a:
-	mul	a3, a0, a2
-	sext.w	a2, a0
-	subw	a0, a1, a3
-	blt	a0, a2, .LBB2_2
-	mv	a0, a2
+	mul	a2, a0, a2
+	sext.w	a0, a0
+	subw	a1, a1, a2
+	blt	a1, a0, .LBB2_2
+	mv	a1, a0
 .LBB2_2:
-	sgtz	a0, a0
+	sgtz	a0, a1
 	ret
 

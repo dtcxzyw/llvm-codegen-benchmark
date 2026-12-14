@@ -115,21 +115,21 @@ func0000000000000428:
 	ret
 
 func000000000000042a:
-	sext.w	a2, a1
+	sext.w	a1, a1
 	li	a3, 2
-	lui	a1, 8
-	bne	a2, a3, .LBB7_3
+	lui	a2, 8
+	bne	a1, a3, .LBB7_3
 	sext.w	a0, a0
-	beqz	a2, .LBB7_4
+	beqz	a1, .LBB7_4
 .LBB7_2:
-	slt	a0, a1, a0
+	slt	a0, a2, a0
 	ret
 .LBB7_3:
-	lui	a1, 16
+	lui	a2, 16
 	sext.w	a0, a0
-	bnez	a2, .LBB7_2
+	bnez	a1, .LBB7_2
 .LBB7_4:
-	lui	a1, 2048
-	slt	a0, a1, a0
+	lui	a2, 2048
+	slt	a0, a2, a0
 	ret
 

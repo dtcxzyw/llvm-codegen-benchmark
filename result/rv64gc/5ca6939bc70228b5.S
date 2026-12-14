@@ -11,20 +11,20 @@ func0000000000000002:
 	ret
 
 func0000000000000003:
-	sext.w	a3, a2
-	andi	a2, a0, 1
-	beqz	a3, .LBB1_2
-	lui	a0, 524288
-	addi	a0, a0, 10
-	bnez	a2, .LBB1_3
+	sext.w	a2, a2
+	andi	a0, a0, 1
+	beqz	a2, .LBB1_2
+	lui	a2, 524288
+	addi	a2, a2, 10
+	bnez	a0, .LBB1_3
 	j	.LBB1_4
 .LBB1_2:
-	lui	a0, 786432
-	addi	a0, a0, 10
-	beqz	a2, .LBB1_4
+	lui	a2, 786432
+	addi	a2, a2, 10
+	beqz	a0, .LBB1_4
 .LBB1_3:
 	li	a1, 260
 .LBB1_4:
-	or	a0, a0, a1
+	or	a0, a2, a1
 	ret
 

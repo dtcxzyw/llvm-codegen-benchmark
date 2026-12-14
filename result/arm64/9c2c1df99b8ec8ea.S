@@ -1,9 +1,8 @@
 func0000000000000021:
 	and	x8, x1, x2
 	cmp	w0, #0
-	mov	x9, #-9223372036854775808
-	ccmp	x8, x9, #0, eq
-	cset	w0, eq
+	ccmp	xzr, x8, #0, eq
+	cset	w0, vs
 	ret
 
 func000000000000018c:

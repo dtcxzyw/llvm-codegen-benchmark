@@ -1,8 +1,7 @@
 func000000000000000c:
 	lsl	w8, w1, w2
-	mov	w9, #-2147483648
-	cmp	w8, w9
-	cset	w8, ne
+	cmp	wzr, w8
+	cset	w8, vc
 	orr	w8, w8, w0
 	and	w0, w8, #0x1
 	ret

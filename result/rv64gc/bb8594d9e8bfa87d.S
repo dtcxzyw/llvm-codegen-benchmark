@@ -60,21 +60,21 @@ func000000000000000a:
 	ret
 
 func0000000000000004:
-	andi	a3, a1, 1
-	mv	a1, a0
-	bnez	a3, .LBB3_2
-	andi	a0, a2, 1
-	addiw	a0, a0, 10
-	srliw	a1, a1, 14
-	beqz	a1, .LBB3_3
+	andi	a1, a1, 1
+	bnez	a1, .LBB3_2
+	andi	a1, a2, 1
+	addiw	a1, a1, 10
+	srliw	a0, a0, 14
+	beqz	a0, .LBB3_3
 	j	.LBB3_4
 .LBB3_2:
-	li	a0, 12
-	srliw	a1, a1, 14
-	bnez	a1, .LBB3_4
+	li	a1, 12
+	srliw	a0, a0, 14
+	bnez	a0, .LBB3_4
 .LBB3_3:
-	li	a0, 13
+	li	a1, 13
 .LBB3_4:
+	mv	a0, a1
 	ret
 
 func0000000000000006:

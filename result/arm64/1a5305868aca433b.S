@@ -11,9 +11,8 @@ func00000000000000c0:
 	ret
 
 func00000000000000c1:
-	mov	w8, #-2147483648
-	cmp	w0, w8
-	cset	w8, ne
+	cmp	wzr, w0
+	cset	w8, vc
 	sub	w0, w0, w8
 	ret
 

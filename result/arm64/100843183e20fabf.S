@@ -12,10 +12,9 @@ func000000000000000a:
 
 func0000000000000001:
 	cmp	w0, w1
-	mov	w8, #-2147483648
-	csel	w9, w0, w1, gt
-	cmp	w9, w8
-	cset	w0, eq
+	csel	w8, w0, w1, gt
+	cmp	wzr, w8
+	cset	w0, vs
 	ret
 
 func0000000000000006:

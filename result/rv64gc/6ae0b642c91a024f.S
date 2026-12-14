@@ -116,23 +116,23 @@ func0000000000000081:
 	ret
 
 func0000000000000024:
-	sext.w	a3, a2
-	li	a4, 2
-	andi	a2, a1, 1
-	beq	a3, a4, .LBB8_2
-	lui	a1, 48
-	addi	a1, a1, -1
+	sext.w	a2, a2
+	li	a3, 2
+	andi	a1, a1, 1
+	beq	a2, a3, .LBB8_2
+	lui	a2, 48
+	addi	a2, a2, -1
 	sext.w	a0, a0
-	bnez	a2, .LBB8_3
+	bnez	a1, .LBB8_3
 	j	.LBB8_4
 .LBB8_2:
-	lui	a1, 16
-	addi	a1, a1, -1
+	lui	a2, 16
+	addi	a2, a2, -1
 	sext.w	a0, a0
-	beqz	a2, .LBB8_4
+	beqz	a1, .LBB8_4
 .LBB8_3:
-	li	a1, 255
+	li	a2, 255
 .LBB8_4:
-	sltu	a0, a1, a0
+	sltu	a0, a2, a0
 	ret
 

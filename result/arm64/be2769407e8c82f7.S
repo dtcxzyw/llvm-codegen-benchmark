@@ -1,8 +1,7 @@
 func00000000000000e1:
-	mov	x8, #-9223372036854775808
-	cmp	x2, x8
+	cmp	xzr, x2
 	add	x8, x0, #1
-	ccmp	x1, x8, #0, ne
+	ccmp	x1, x8, #0, vc
 	cset	w0, eq
 	ret
 

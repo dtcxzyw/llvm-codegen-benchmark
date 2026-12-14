@@ -26,12 +26,11 @@ func0000000000000102:
 
 func0000000000000302:
 	mov	x8, #4
-	mov	x9, #-9223372036854775808
 	movk	x8, #32768, lsl #48
 	cmp	x0, x8
 	cset	w8, ne
-	cmp	x0, x9
+	cmp	xzr, x0
 	and	w8, w1, w8
-	csinc	w0, w8, wzr, ne
+	csinc	w0, w8, wzr, vc
 	ret
 

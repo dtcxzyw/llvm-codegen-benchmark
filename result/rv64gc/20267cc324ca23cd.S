@@ -29,13 +29,13 @@ func0000000000000024:
 	ret
 
 func0000000000000021:
-	fsub.d	fa4, fa0, fa1
-	fmv.d.x	fa5, zero
-	flt.d	a0, fa4, fa5
+	fsub.d	fa5, fa0, fa1
+	fmv.d.x	fa4, zero
+	flt.d	a0, fa5, fa4
 	bnez	a0, .LBB3_2
-	fmv.d	fa5, fa4
+	fmv.d	fa4, fa5
 .LBB3_2:
-	feq.d	a0, fa5, fa5
+	feq.d	a0, fa4, fa4
 	xori	a0, a0, 1
 	ret
 

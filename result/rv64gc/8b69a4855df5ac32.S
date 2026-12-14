@@ -60,20 +60,20 @@ func0000000000000008:
 	ret
 
 func0000000000000024:
-	andi	a3, a2, 1
-	andi	a2, a1, 1
-	bnez	a3, .LBB4_2
-	lui	a1, 1048392
-	bnez	a2, .LBB4_3
+	andi	a2, a2, 1
+	andi	a1, a1, 1
+	bnez	a2, .LBB4_2
+	lui	a2, 1048392
+	bnez	a1, .LBB4_3
 	j	.LBB4_4
 .LBB4_2:
-	li	a1, -29
-	slli	a1, a1, 7
-	beqz	a2, .LBB4_4
+	li	a2, -29
+	slli	a2, a2, 7
+	beqz	a1, .LBB4_4
 .LBB4_3:
-	li	a1, -16
+	li	a2, -16
 .LBB4_4:
-	addw	a0, a0, a1
+	addw	a0, a0, a2
 	sltiu	a0, a0, 65
 	ret
 

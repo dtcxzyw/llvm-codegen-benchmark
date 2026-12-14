@@ -17,12 +17,12 @@ func0000000000000024:
 	lui	a1, 276464
 	fmv.w.x	fa4, a0
 	fmv.w.x	fa5, a1
-	fmadd.s	fa3, fa0, fa5, fa4
-	fmv.w.x	fa4, zero
-	flt.s	a0, fa3, fa4
+	fmadd.s	fa4, fa0, fa5, fa4
+	fmv.w.x	fa3, zero
+	flt.s	a0, fa4, fa3
 	bnez	a0, .LBB1_2
-	fmv.s	fa4, fa3
+	fmv.s	fa3, fa4
 .LBB1_2:
-	flt.s	a0, fa5, fa4
+	flt.s	a0, fa5, fa3
 	ret
 

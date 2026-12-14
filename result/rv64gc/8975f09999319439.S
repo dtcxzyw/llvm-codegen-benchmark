@@ -1,12 +1,12 @@
 func0000000000000024:
-	mv	a2, a0
-	addiw	a1, a1, -1
+	addiw	a2, a1, -1
 	li	a3, 6
-	lui	a0, 16
-	bgeu	a1, a3, .LBB0_2
-	addi	a0, a0, 256
-	addw	a0, a0, a2
+	lui	a1, 16
+	bgeu	a2, a3, .LBB0_2
+	addi	a1, a1, 256
+	addw	a1, a1, a0
 .LBB0_2:
+	mv	a0, a1
 	ret
 
 func00000000000000e4:

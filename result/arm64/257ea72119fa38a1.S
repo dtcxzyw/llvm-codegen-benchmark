@@ -6,9 +6,8 @@ func0000000000000302:
 	ret
 
 func0000000000000058:
-	mov	x8, #-9223372036854775808
-	cmp	x1, x8
-	ccmp	w2, #0, #4, eq
+	cmp	xzr, x1
+	ccmp	w2, #0, #4, vs
 	cset	w8, eq
 	and	w0, w0, w8
 	ret

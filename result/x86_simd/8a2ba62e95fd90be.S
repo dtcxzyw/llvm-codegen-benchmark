@@ -57,11 +57,11 @@ func0000000000000048:
 	retq
 
 .LCPI5_0:
-	.quad	20
+	.long	20
 	.prefalign	4, .Lfunc_end5, nop
 func0000000000000210:
+	vpminud	.LCPI5_0(%rip){1to4}, %xmm1, %xmm1
 	vpmovzxdq	%xmm1, %ymm1
-	vpminuq	.LCPI5_0(%rip){1to4}, %ymm1, %ymm1
 	vpcmpltuq	%ymm0, %ymm1, %k0
 	vpmovm2d	%k0, %xmm0
 	vzeroupper
@@ -101,11 +101,11 @@ func0000000000000208:
 	retq
 
 .LCPI9_0:
-	.quad	20
+	.long	20
 	.prefalign	4, .Lfunc_end9, nop
 func0000000000000108:
+	vpmaxud	.LCPI9_0(%rip){1to4}, %xmm1, %xmm1
 	vpmovzxdq	%xmm1, %ymm1
-	vpmaxuq	.LCPI9_0(%rip){1to4}, %ymm1, %ymm1
 	vpcmpnleuq	%ymm0, %ymm1, %k0
 	vpmovm2d	%k0, %xmm0
 	vzeroupper

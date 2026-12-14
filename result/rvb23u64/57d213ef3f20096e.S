@@ -1,11 +1,11 @@
 func0000000000000012:
-	fabs.s	fa4, fa1
-	fabs.s	fa5, fa0
-	flt.s	a0, fa4, fa5
+	fabs.s	fa5, fa1
+	fabs.s	fa4, fa0
+	flt.s	a0, fa5, fa4
 	bnez	a0, .LBB0_2
-	fmv.s	fa5, fa4
+	fmv.s	fa4, fa5
 .LBB0_2:
-	fadd.s	fa0, fa5, fa5
+	fadd.s	fa0, fa4, fa4
 	ret
 
 func0000000000000034:

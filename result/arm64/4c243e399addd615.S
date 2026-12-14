@@ -30,9 +30,8 @@ func0000000000000001:
 
 func0000000000000061:
 	mul	x8, x1, x2
-	mov	x9, #-9223372036854775808
-	cmp	x8, x9
+	cmp	xzr, x8
 	mov	x8, #9223372036854775807
-	csel	x0, x8, x0, eq
+	csel	x0, x8, x0, vs
 	ret
 

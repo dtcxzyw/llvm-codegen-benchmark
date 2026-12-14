@@ -3,9 +3,9 @@
 func0000000000000000:
 	shrl	$16, %edi
 	andl	$16383, %edi
-	cmpq	$257, %rdi
+	cmpl	$257, %edi
 	movl	$256, %eax
-	cmovaeq	%rdi, %rax
+	cmovael	%edi, %eax
 	retq
 
 	.prefalign	4, .Lfunc_end1, nop

@@ -23,13 +23,13 @@ func000000000000044a:
 	ret
 
 func000000000000020a:
-	srli	a3, a2, 32
-	sext.w	a2, a1
-	addiw	a1, a3, -1
+	srli	a2, a2, 32
+	sext.w	a1, a1
+	addiw	a2, a2, -1
 	sext.w	a0, a0
-	blt	a1, a2, .LBB2_2
-	mv	a1, a2
+	blt	a2, a1, .LBB2_2
+	mv	a2, a1
 .LBB2_2:
-	slt	a0, a1, a0
+	slt	a0, a2, a0
 	ret
 

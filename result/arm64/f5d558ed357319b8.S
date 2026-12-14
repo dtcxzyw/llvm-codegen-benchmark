@@ -9,9 +9,8 @@ func0000000000000f18:
 func000000000000042c:
 	add	x8, x1, x2
 	cmp	x0, #0
-	mov	x9, #-9223372036854775808
-	ccmp	x8, x9, #4, eq
-	cset	w0, eq
+	ccmp	xzr, x8, #1, eq
+	cset	w0, vs
 	ret
 
 func0000000000000c24:

@@ -26,21 +26,21 @@ func0000000000000024:
 func0000000000000042:
 	lui	a0, %hi(.promoted_doubles.func0000000000000042)
 	addi	a0, a0, %lo(.promoted_doubles.func0000000000000042)
-	fld	fa4, 0(a0)
-	fld	fa5, 8(a0)
-	flt.d	a0, fa4, fa1
+	fld	fa5, 0(a0)
+	fld	fa4, 8(a0)
+	flt.d	a0, fa5, fa1
 	beqz	a0, .LBB1_3
-	flt.d	a0, fa4, fa5
+	flt.d	a0, fa5, fa4
 	beqz	a0, .LBB1_4
 .LBB1_2:
-	fmul.d	fa0, fa0, fa5
+	fmul.d	fa0, fa0, fa4
 	ret
 .LBB1_3:
-	fmv.d	fa4, fa1
-	flt.d	a0, fa1, fa5
+	fmv.d	fa5, fa1
+	flt.d	a0, fa1, fa4
 	bnez	a0, .LBB1_2
 .LBB1_4:
-	fmul.d	fa0, fa0, fa4
+	fmul.d	fa0, fa0, fa5
 	ret
 
 func00000000000000ca:

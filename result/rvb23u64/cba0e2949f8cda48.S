@@ -6,8 +6,7 @@ func0000000000000002:
 	srl	a2, a2, a0
 	sll	a1, a1, a4
 	or	a1, a1, a2
-	addi	a2, a0, -64
-	srli	a2, a2, 63
+	sltiu	a2, a0, 64
 	srl	a3, a3, a0
 	czero.eqz	a0, a1, a2
 	czero.nez	a1, a3, a2

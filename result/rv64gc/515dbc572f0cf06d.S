@@ -5,13 +5,13 @@ func00000000000002e1:
 	ld	a3, %lo(.LCPI0_0)(a3)
 	sub	a1, a1, a2
 	srli	a1, a1, 5
-	srli	a0, a0, 5
-	mul	a1, a1, a3
-	mul	a0, a0, a3
-	bltu	a0, a1, .LBB0_2
-	mv	a0, a1
+	srli	a2, a0, 5
+	mul	a0, a1, a3
+	mul	a1, a2, a3
+	bltu	a1, a0, .LBB0_2
+	mv	a1, a0
 .LBB0_2:
-	seqz	a0, a0
+	seqz	a0, a1
 	ret
 
 .LCPI1_0:
@@ -25,15 +25,15 @@ func0000000000000001:
 	addi	a2, a2, -819
 	slli	a4, a2, 32
 	add	a2, a2, a4
-	mulhu	a0, a0, a2
+	mulhu	a2, a0, a2
 	sub	a1, a1, a3
 	srli	a1, a1, 1
-	add	a1, a1, a3
-	srli	a1, a1, 2
+	add	a0, a1, a3
 	srli	a0, a0, 2
-	bltu	a0, a1, .LBB1_2
-	mv	a0, a1
+	srli	a1, a2, 2
+	bltu	a1, a0, .LBB1_2
+	mv	a1, a0
 .LBB1_2:
-	seqz	a0, a0
+	seqz	a0, a1
 	ret
 

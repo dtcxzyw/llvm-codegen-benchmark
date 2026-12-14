@@ -50,15 +50,15 @@ func0000000000000044:
 	ret
 
 func0000000000000045:
-	fdiv.s	fa4, fa0, fa1
+	fdiv.s	fa5, fa0, fa1
 	lui	a0, 260096
-	fmv.w.x	fa5, a0
-	flt.s	a0, fa5, fa4
+	fmv.w.x	fa4, a0
+	flt.s	a0, fa4, fa5
 	bnez	a0, .LBB4_2
-	fmv.s	fa5, fa4
+	fmv.s	fa4, fa5
 .LBB4_2:
-	fmv.w.x	fa4, zero
-	fle.s	a0, fa5, fa4
+	fmv.w.x	fa5, zero
+	fle.s	a0, fa4, fa5
 	xori	a0, a0, 1
 	ret
 
@@ -81,15 +81,15 @@ func0000000000000083:
 	ret
 
 func0000000000000048:
-	fdiv.s	fa4, fa0, fa1
+	fdiv.s	fa5, fa0, fa1
 	lui	a0, 260096
 	addi	a0, a0, -1
-	fmv.w.x	fa5, a0
-	flt.s	a0, fa5, fa4
+	fmv.w.x	fa4, a0
+	flt.s	a0, fa4, fa5
 	bnez	a0, .LBB7_2
-	fmv.s	fa5, fa4
+	fmv.s	fa4, fa5
 .LBB7_2:
-	fmv.w.x	fa4, zero
-	feq.s	a0, fa5, fa4
+	fmv.w.x	fa5, zero
+	feq.s	a0, fa4, fa5
 	ret
 

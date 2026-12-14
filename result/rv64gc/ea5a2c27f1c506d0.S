@@ -13,20 +13,20 @@ func0000000000000000:
 
 func000000000000000f:
 	andi	a3, a2, 1
-	andi	a2, a0, 1
-	lui	a0, 1
+	andi	a0, a0, 1
+	lui	a2, 1
 	bnez	a3, .LBB1_2
-	addi	a0, a0, 384
-	bnez	a2, .LBB1_3
+	addi	a2, a2, 384
+	bnez	a0, .LBB1_3
 	j	.LBB1_4
 .LBB1_2:
-	addi	a0, a0, 334
-	beqz	a2, .LBB1_4
+	addi	a2, a2, 334
+	beqz	a0, .LBB1_4
 .LBB1_3:
-	li	a0, 17
-	slli	a0, a0, 8
+	li	a2, 17
+	slli	a2, a2, 8
 .LBB1_4:
-	addw	a0, a0, a1
+	addw	a0, a2, a1
 	ret
 
 func000000000000000d:

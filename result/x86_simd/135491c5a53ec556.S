@@ -19,11 +19,11 @@ func00000000000004cc:
 	retq
 
 .LCPI2_0:
-	.quad	4
+	.long	4
 	.prefalign	4, .Lfunc_end2, nop
 func0000000000000294:
+	vpminud	.LCPI2_0(%rip){1to4}, %xmm1, %xmm1
 	vpmovzxdq	%xmm1, %ymm1
-	vpminuq	.LCPI2_0(%rip){1to4}, %ymm1, %ymm1
 	vpcmpnleuq	%ymm0, %ymm1, %k0
 	vpmovm2d	%k0, %xmm0
 	vzeroupper

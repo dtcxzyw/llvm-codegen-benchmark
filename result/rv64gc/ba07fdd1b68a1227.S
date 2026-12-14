@@ -1,14 +1,14 @@
 func0000000000000002:
-	sext.w	a3, a2
-	sext.w	a2, a1
+	sext.w	a2, a2
+	sext.w	a3, a1
 	sext.w	a1, a0
-	bge	a2, a3, .LBB0_3
-	addiw	a0, a2, -2
+	bge	a3, a2, .LBB0_3
+	addiw	a0, a3, -2
 	bge	a0, a1, .LBB0_4
 .LBB0_2:
 	ret
 .LBB0_3:
-	addiw	a0, a3, -2
+	addiw	a0, a2, -2
 	blt	a0, a1, .LBB0_2
 .LBB0_4:
 	mv	a0, a1

@@ -43,9 +43,8 @@ func000000000000002a:
 	ret
 
 func0000000000000028:
-	mov	w8, #-2147483648
-	cmp	w2, w8
-	cset	w8, eq
+	cmp	wzr, w2
+	cset	w8, vs
 	cmp	w0, #15
 	bic	w8, w8, w1
 	csinc	w0, w8, wzr, ls

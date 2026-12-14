@@ -13,8 +13,7 @@ func000000000000018c:
 	orr	w9, w0, #0x800000
 	sub	w8, w8, #94
 	lsl	w8, w9, w8
-	mov	w9, #-2147483648
-	cmp	w8, w9
-	cset	w0, ne
+	cmp	wzr, w8
+	cset	w0, vc
 	ret
 

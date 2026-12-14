@@ -50,9 +50,8 @@ func000000000000016c:
 
 func00000000000001a1:
 	orr	x8, x1, x2
-	mov	x9, #-9223372036854775808
 	orr	x8, x8, x0, lsl #32
-	cmp	x8, x9
-	cset	w0, eq
+	cmp	xzr, x8
+	cset	w0, vs
 	ret
 

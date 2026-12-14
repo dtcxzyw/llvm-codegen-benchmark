@@ -61,10 +61,9 @@ func0000000000000404:
 
 func0000000000000001:
 	add	w8, w0, w1
-	mov	w9, #-2147483648
 	sub	w8, w8, w2
-	cmp	w8, w9
-	cset	w0, eq
+	cmp	wzr, w8
+	cset	w0, vs
 	ret
 
 func00000000000006aa:

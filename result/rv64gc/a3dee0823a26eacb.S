@@ -28,25 +28,25 @@ func0000000000001884:
 	lui	a1, 784384
 	sext.w	a0, a0
 	bltu	a1, a0, .LBB2_2
-	subw	a0, a1, a0
-	sltiu	a0, a0, 3
+	subw	a1, a1, a0
+	sltiu	a0, a1, 3
 	ret
 .LBB2_2:
 	lui	a1, 264192
-	addw	a0, a0, a1
-	sltiu	a0, a0, 3
+	addw	a1, a1, a0
+	sltiu	a0, a1, 3
 	ret
 
 func0000000000000884:
 	lui	a1, 784384
 	sext.w	a0, a0
 	bltu	a1, a0, .LBB3_2
-	subw	a0, a1, a0
-	sltiu	a0, a0, 3
+	subw	a1, a1, a0
+	sltiu	a0, a1, 3
 	ret
 .LBB3_2:
 	lui	a1, 264192
-	addw	a0, a0, a1
-	sltiu	a0, a0, 3
+	addw	a1, a1, a0
+	sltiu	a0, a1, 3
 	ret
 

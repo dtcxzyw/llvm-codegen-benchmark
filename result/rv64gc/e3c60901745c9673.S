@@ -18,13 +18,13 @@ func0000000000000024:
 	addi	a0, a0, %lo(.promoted_doubles.func0000000000000024)
 	fld	fa4, 0(a0)
 	fld	fa5, 8(a0)
-	fmul.d	fa3, fa0, fa4
-	fmv.d.x	fa4, zero
-	flt.d	a0, fa3, fa4
+	fmul.d	fa4, fa0, fa4
+	fmv.d.x	fa3, zero
+	flt.d	a0, fa4, fa3
 	bnez	a0, .LBB1_2
-	fmv.d	fa4, fa3
+	fmv.d	fa3, fa4
 .LBB1_2:
-	flt.d	a0, fa5, fa4
+	flt.d	a0, fa5, fa3
 	ret
 
 func0000000000000042:

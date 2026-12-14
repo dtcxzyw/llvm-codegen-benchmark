@@ -2,9 +2,8 @@ func00000000000000a1:
 	mov	w8, #1000
 	sub	x9, x1, x2
 	madd	x8, x9, x8, x0
-	mov	x9, #-9223372036854775808
-	cmp	x8, x9
-	cset	w0, eq
+	cmp	xzr, x8
+	cset	w0, vs
 	ret
 
 func0000000000000004:

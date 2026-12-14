@@ -7,11 +7,11 @@ func0000000000000000:
 	slli	a0, a0, 3
 	sub	sp, sp, a0
 	andi	sp, sp, -64
+	addi	a0, sp, 304
+	vs4r.v	v12, (a0)
 	csrr	a0, vlenb
 	sh2add	a0, a0, sp
 	addi	a0, a0, 304
-	vs4r.v	v12, (a0)
-	addi	a0, sp, 304
 	vs4r.v	v8, (a0)
 	addi	a0, sp, 64
 	vsetivli	zero, 16, e32, m4, ta, ma
@@ -50,102 +50,102 @@ func0000000000000000:
 	flw	fa1, 160(sp)
 	call	fmodf
 	fsw	fa0, 224(sp)
-	addi	a0, sp, 304
-	vl4r.v	v8, (a0)
-	vsetivli	zero, 1, e32, m1, ta, ma
-	vfmv.f.s	fa0, v8
 	csrr	a0, vlenb
 	sh2add	a0, a0, sp
 	addi	a0, a0, 304
+	vl4r.v	v8, (a0)
+	vsetivli	zero, 1, e32, m1, ta, ma
+	vfmv.f.s	fa0, v8
+	addi	a0, sp, 304
 	vl4r.v	v8, (a0)
 	vfmv.f.s	fa1, v8
 	call	fmodf
 	fsw	fa0, 192(sp)
-	addi	a0, sp, 304
+	csrr	a0, vlenb
+	sh2add	a0, a0, sp
+	addi	a0, a0, 304
 	vl4r.v	v8, (a0)
 	vsetivli	zero, 1, e32, m1, ta, ma
 	vslidedown.vi	v8, v8, 3
 	vfmv.f.s	fa0, v8
-	csrr	a0, vlenb
-	sh2add	a0, a0, sp
-	addi	a0, a0, 304
+	addi	a0, sp, 304
 	vl4r.v	v8, (a0)
 	vslidedown.vi	v8, v8, 3
 	vfmv.f.s	fa1, v8
 	call	fmodf
 	fsw	fa0, 204(sp)
-	addi	a0, sp, 304
+	csrr	a0, vlenb
+	sh2add	a0, a0, sp
+	addi	a0, a0, 304
 	vl4r.v	v8, (a0)
 	vsetivli	zero, 1, e32, m1, ta, ma
 	vslidedown.vi	v8, v8, 2
 	vfmv.f.s	fa0, v8
-	csrr	a0, vlenb
-	sh2add	a0, a0, sp
-	addi	a0, a0, 304
+	addi	a0, sp, 304
 	vl4r.v	v8, (a0)
 	vslidedown.vi	v8, v8, 2
 	vfmv.f.s	fa1, v8
 	call	fmodf
 	fsw	fa0, 200(sp)
-	addi	a0, sp, 304
+	csrr	a0, vlenb
+	sh2add	a0, a0, sp
+	addi	a0, a0, 304
 	vl4r.v	v8, (a0)
 	vsetivli	zero, 1, e32, m1, ta, ma
 	vslidedown.vi	v8, v8, 1
 	vfmv.f.s	fa0, v8
-	csrr	a0, vlenb
-	sh2add	a0, a0, sp
-	addi	a0, a0, 304
+	addi	a0, sp, 304
 	vl4r.v	v8, (a0)
 	vslidedown.vi	v8, v8, 1
 	vfmv.f.s	fa1, v8
 	call	fmodf
 	fsw	fa0, 196(sp)
-	addi	a0, sp, 304
-	vl4r.v	v8, (a0)
-	vsetivli	zero, 1, e32, m2, ta, ma
-	vslidedown.vi	v8, v8, 7
 	csrr	a0, vlenb
 	sh2add	a0, a0, sp
 	addi	a0, a0, 304
+	vl4r.v	v8, (a0)
+	vsetivli	zero, 1, e32, m2, ta, ma
+	vslidedown.vi	v8, v8, 7
+	addi	a0, sp, 304
 	vl4r.v	v12, (a0)
 	vslidedown.vi	v10, v12, 7
 	vfmv.f.s	fa0, v8
 	vfmv.f.s	fa1, v10
 	call	fmodf
 	fsw	fa0, 220(sp)
-	addi	a0, sp, 304
-	vl4r.v	v8, (a0)
-	vsetivli	zero, 1, e32, m2, ta, ma
-	vslidedown.vi	v8, v8, 6
 	csrr	a0, vlenb
 	sh2add	a0, a0, sp
 	addi	a0, a0, 304
+	vl4r.v	v8, (a0)
+	vsetivli	zero, 1, e32, m2, ta, ma
+	vslidedown.vi	v8, v8, 6
+	addi	a0, sp, 304
 	vl4r.v	v12, (a0)
 	vslidedown.vi	v10, v12, 6
 	vfmv.f.s	fa0, v8
 	vfmv.f.s	fa1, v10
 	call	fmodf
 	fsw	fa0, 216(sp)
-	addi	a0, sp, 304
-	vl4r.v	v8, (a0)
-	vsetivli	zero, 1, e32, m2, ta, ma
-	vslidedown.vi	v8, v8, 5
 	csrr	a0, vlenb
 	sh2add	a0, a0, sp
 	addi	a0, a0, 304
+	vl4r.v	v8, (a0)
+	vsetivli	zero, 1, e32, m2, ta, ma
+	vslidedown.vi	v8, v8, 5
+	addi	a0, sp, 304
 	vl4r.v	v12, (a0)
 	vslidedown.vi	v10, v12, 5
 	vfmv.f.s	fa0, v8
 	vfmv.f.s	fa1, v10
 	call	fmodf
 	fsw	fa0, 212(sp)
-	addi	a0, sp, 304
-	vl4r.v	v8, (a0)
-	vsetivli	zero, 1, e32, m2, ta, ma
-	vslidedown.vi	v8, v8, 4
 	csrr	a0, vlenb
 	sh2add	a0, a0, sp
 	addi	a0, a0, 304
+	vl4r.v	v8, (a0)
+	vsetivli	zero, 1, e32, m2, ta, ma
+	vslidedown.vi	v8, v8, 4
+	addi	a0, sp, 304
 	vl4r.v	v12, (a0)
 	vslidedown.vi	v10, v12, 4
 	vfmv.f.s	fa0, v8

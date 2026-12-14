@@ -33,57 +33,57 @@ func0000000000000006:
 	ret
 
 func0000000000000004:
-	andi	a2, a1, 1
-	mv	a1, a0
-	bnez	a2, .LBB3_2
-	li	a0, 12
-	srli	a1, a1, 16
-	beqz	a1, .LBB3_3
+	andi	a1, a1, 1
+	bnez	a1, .LBB3_2
+	li	a1, 12
+	srli	a0, a0, 16
+	beqz	a0, .LBB3_3
 	j	.LBB3_4
 .LBB3_2:
-	li	a0, 8
-	srli	a1, a1, 16
-	bnez	a1, .LBB3_4
+	li	a1, 8
+	srli	a0, a0, 16
+	bnez	a0, .LBB3_4
 .LBB3_3:
-	li	a0, 6
+	li	a1, 6
 .LBB3_4:
+	mv	a0, a1
 	ret
 
 func0000000000000014:
-	andi	a2, a1, 1
-	mv	a1, a0
-	bnez	a2, .LBB4_2
-	li	a0, 203
-	slli	a0, a0, 49
-	srli	a1, a1, 31
-	beqz	a1, .LBB4_3
+	andi	a1, a1, 1
+	bnez	a1, .LBB4_2
+	li	a1, 203
+	slli	a1, a1, 49
+	srli	a0, a0, 31
+	beqz	a0, .LBB4_3
 	j	.LBB4_4
 .LBB4_2:
-	li	a0, 235
-	slli	a0, a0, 49
-	srli	a1, a1, 31
-	bnez	a1, .LBB4_4
+	li	a1, 235
+	slli	a1, a1, 49
+	srli	a0, a0, 31
+	bnez	a0, .LBB4_4
 .LBB4_3:
-	li	a0, 251
-	slli	a0, a0, 49
+	li	a1, 251
+	slli	a1, a1, 49
 .LBB4_4:
+	mv	a0, a1
 	ret
 
 func0000000000000008:
-	andi	a2, a1, 1
-	mv	a1, a0
-	bnez	a2, .LBB5_2
-	li	a0, 10
-	srli	a1, a1, 30
-	bnez	a1, .LBB5_3
+	andi	a1, a1, 1
+	bnez	a1, .LBB5_2
+	li	a1, 10
+	srli	a0, a0, 30
+	bnez	a0, .LBB5_3
 	j	.LBB5_4
 .LBB5_2:
-	li	a0, 20
-	srli	a1, a1, 30
-	beqz	a1, .LBB5_4
+	li	a1, 20
+	srli	a0, a0, 30
+	beqz	a0, .LBB5_4
 .LBB5_3:
-	li	a0, 30
+	li	a1, 30
 .LBB5_4:
+	mv	a0, a1
 	ret
 
 func000000000000000a:

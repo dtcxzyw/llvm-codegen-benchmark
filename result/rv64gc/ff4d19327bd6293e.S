@@ -29,13 +29,13 @@ func0000000000000028:
 func0000000000000022:
 	lui	a0, 276464
 	fmv.w.x	fa5, a0
-	fmul.s	fa3, fa0, fa5
-	fmv.w.x	fa4, zero
-	flt.s	a0, fa3, fa4
+	fmul.s	fa4, fa0, fa5
+	fmv.w.x	fa3, zero
+	flt.s	a0, fa4, fa3
 	bnez	a0, .LBB2_2
-	fmv.s	fa4, fa3
+	fmv.s	fa3, fa4
 .LBB2_2:
-	flt.s	a0, fa4, fa5
+	flt.s	a0, fa3, fa5
 	ret
 
 func0000000000000024:

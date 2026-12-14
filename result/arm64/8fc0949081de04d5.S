@@ -15,11 +15,10 @@ func0000000000000028:
 	ret
 
 func0000000000000021:
-	fcvtzs	x9, d0
-	mov	x8, #-9223372036854775808
-	add	x9, x0, x9
-	cmp	x9, x8
-	cset	w0, eq
+	fcvtzs	x8, d0
+	add	x8, x0, x8
+	cmp	xzr, x8
+	cset	w0, vs
 	ret
 
 func000000000000000a:

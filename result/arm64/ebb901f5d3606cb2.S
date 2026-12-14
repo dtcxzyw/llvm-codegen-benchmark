@@ -47,9 +47,8 @@ func00000000000000c3:
 	ret
 
 func0000000000000060:
-	mov	w8, #-2147483648
-	cmp	w1, w8
-	cset	w8, ne
+	cmp	wzr, w1
+	cset	w8, vc
 	sub	w0, w0, w8
 	ret
 

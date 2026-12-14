@@ -4,8 +4,7 @@ func0000000000000006:
 	sll	a3, a3, a4
 	srl	a5, a6, a5
 	or	a3, a3, a5
-	addi	a5, a4, -64
-	srli	a5, a5, 63
+	sltiu	a5, a4, 64
 	sll	a2, a2, a4
 	czero.eqz	a3, a3, a5
 	czero.nez	a4, a2, a5
@@ -21,8 +20,7 @@ func0000000000000000:
 	sll	a3, a3, a4
 	srl	a5, a6, a5
 	or	a3, a3, a5
-	addi	a5, a4, -64
-	srli	a5, a5, 63
+	sltiu	a5, a4, 64
 	sll	a2, a2, a4
 	czero.eqz	a3, a3, a5
 	czero.nez	a4, a2, a5
@@ -38,8 +36,7 @@ func0000000000000004:
 	sll	a3, a3, a4
 	srl	a5, a6, a5
 	or	a3, a3, a5
-	addi	a5, a4, -64
-	srli	a5, a5, 63
+	sltiu	a5, a4, 64
 	sll	a2, a2, a4
 	czero.eqz	a3, a3, a5
 	czero.nez	a4, a2, a5

@@ -8,20 +8,20 @@ func0000000000000001:
 	ret
 
 func0000000000000004:
-	andi	a2, a1, 1
-	mv	a1, a0
-	bnez	a2, .LBB1_2
-	li	a0, 24
-	srli	a1, a1, 16
-	beqz	a1, .LBB1_3
+	andi	a1, a1, 1
+	bnez	a1, .LBB1_2
+	li	a1, 24
+	srli	a0, a0, 16
+	beqz	a0, .LBB1_3
 	j	.LBB1_4
 .LBB1_2:
-	li	a0, 16
-	srli	a1, a1, 16
-	bnez	a1, .LBB1_4
+	li	a1, 16
+	srli	a0, a0, 16
+	bnez	a0, .LBB1_4
 .LBB1_3:
-	li	a0, 8
+	li	a1, 8
 .LBB1_4:
+	mv	a0, a1
 	ret
 
 func000000000000000a:
@@ -37,19 +37,19 @@ func000000000000000a:
 	ret
 
 func0000000000000008:
-	andi	a2, a1, 1
-	mv	a1, a0
-	bnez	a2, .LBB3_2
-	li	a0, 2
-	srli	a1, a1, 32
-	bnez	a1, .LBB3_3
+	andi	a1, a1, 1
+	bnez	a1, .LBB3_2
+	li	a1, 2
+	srli	a0, a0, 32
+	bnez	a0, .LBB3_3
 	j	.LBB3_4
 .LBB3_2:
-	li	a0, 4
-	srli	a1, a1, 32
-	beqz	a1, .LBB3_4
+	li	a1, 4
+	srli	a0, a0, 32
+	beqz	a0, .LBB3_4
 .LBB3_3:
-	li	a0, 8
+	li	a1, 8
 .LBB3_4:
+	mv	a0, a1
 	ret
 

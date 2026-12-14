@@ -51,11 +51,11 @@ func0000000000000017:
 	ret
 
 func0000000000000013:
-	addi	a3, a1, -1
+	addi	a2, a1, -1
 	li	a1, 64
-	li	a2, 64
-	beqz	a3, .LBB1_2
-	srli	a2, a3, 1
+	li	a3, 64
+	beqz	a2, .LBB1_2
+	srli	a3, a2, 1
 	or	a2, a2, a3
 	srli	a3, a2, 2
 	or	a2, a2, a3
@@ -94,11 +94,11 @@ func0000000000000013:
 	slli	a5, a3, 32
 	and	a2, a2, a4
 	add	a3, a3, a5
-	mul	a2, a2, a3
-	srli	a2, a2, 56
+	mul	a3, a2, a3
+	srli	a3, a3, 56
 .LBB1_2:
 	andi	a0, a0, 1
-	sub	a1, a1, a2
+	sub	a1, a1, a3
 	addi	a0, a0, -1
 	and	a0, a0, a1
 	ret

@@ -31,8 +31,8 @@ func0000000000000005:
 func0000000000000006:
 	leal	1(%rdi), %eax
 	andl	$2147483647, %eax
-	cmpq	$1, %rax
-	adcq	$0, %rax
+	cmpl	$1, %eax
+	adcl	$0, %eax
 	retq
 
 	.prefalign	4, .Lfunc_end4, nop

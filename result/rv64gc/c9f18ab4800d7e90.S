@@ -1,27 +1,27 @@
 func0000000000000294:
-	lui	a4, 1
-	sext.w	a3, a2
-	addi	a2, a4, 1
-	bltu	a3, a2, .LBB0_2
-	li	a2, 1
-	slli	a2, a2, 11
-	addi	a4, a4, -2047
+	lui	a3, 1
+	sext.w	a2, a2
+	addi	a4, a3, 1
+	bltu	a2, a4, .LBB0_2
+	li	a4, 1
+	slli	a4, a4, 11
+	addi	a3, a3, -2047
 	andi	a0, a0, 1
-	bltu	a3, a4, .LBB0_3
+	bltu	a2, a3, .LBB0_3
 	j	.LBB0_4
 .LBB0_2:
-	li	a2, 1024
-	addi	a4, a4, -2047
+	li	a4, 1024
+	addi	a3, a3, -2047
 	andi	a0, a0, 1
-	bgeu	a3, a4, .LBB0_4
+	bgeu	a2, a3, .LBB0_4
 .LBB0_3:
-	li	a2, 384
+	li	a4, 384
 .LBB0_4:
 	beqz	a0, .LBB0_6
 	mv	a0, a1
 	ret
 .LBB0_6:
-	mv	a0, a2
+	mv	a0, a4
 	ret
 
 func0000000000000021:
@@ -45,28 +45,28 @@ func0000000000000021:
 	ret
 
 func000000000000014a:
-	sext.w	a3, a2
-	li	a2, 6
-	lui	a4, 3
-	blt	a2, a3, .LBB2_2
-	lui	a2, 1
-	addi	a2, a2, -1450
+	sext.w	a2, a2
+	li	a4, 6
+	lui	a3, 3
+	blt	a4, a2, .LBB2_2
+	lui	a4, 1
+	addi	a4, a4, -1450
 	li	a5, 8
 	andi	a0, a0, 1
-	blt	a5, a3, .LBB2_3
+	blt	a5, a2, .LBB2_3
 	j	.LBB2_4
 .LBB2_2:
-	addi	a2, a4, 1542
+	addi	a4, a3, 1542
 	li	a5, 8
 	andi	a0, a0, 1
-	bge	a5, a3, .LBB2_4
+	bge	a5, a2, .LBB2_4
 .LBB2_3:
-	addi	a2, a4, 1530
+	addi	a4, a3, 1530
 .LBB2_4:
 	beqz	a0, .LBB2_6
 	mv	a0, a1
 	ret
 .LBB2_6:
-	mv	a0, a2
+	mv	a0, a4
 	ret
 

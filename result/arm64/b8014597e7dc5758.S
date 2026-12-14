@@ -16,9 +16,9 @@ func00000000000000c1:
 	mov	w8, #1769996288
 	cmp	w2, w8
 	mov	w8, #-2147483648
-	csel	w9, w1, w8, le
-	cmp	w0, w8
-	csel	w0, w0, w9, eq
+	csel	w8, w1, w8, le
+	cmp	wzr, w0
+	csel	w0, w0, w8, vs
 	ret
 
 func0000000000000081:

@@ -87,42 +87,42 @@ func000000000000000a:
 	ret
 
 func0000000000000018:
-	andi	a3, a2, 1
-	andi	a2, a1, 1
-	bnez	a3, .LBB6_2
-	lui	a1, 48
-	addi	a1, a1, -1
+	andi	a2, a2, 1
+	andi	a1, a1, 1
+	bnez	a2, .LBB6_2
+	lui	a2, 48
+	addi	a2, a2, -1
 	sext.w	a0, a0
-	bnez	a2, .LBB6_3
+	bnez	a1, .LBB6_3
 	j	.LBB6_4
 .LBB6_2:
-	lui	a1, 16
-	addi	a1, a1, -1
+	lui	a2, 16
+	addi	a2, a2, -1
 	sext.w	a0, a0
-	beqz	a2, .LBB6_4
+	beqz	a1, .LBB6_4
 .LBB6_3:
-	li	a1, 255
+	li	a2, 255
 .LBB6_4:
-	sltu	a0, a1, a0
+	sltu	a0, a2, a0
 	ret
 
 func0000000000000008:
-	andi	a3, a2, 1
-	andi	a2, a1, 1
-	bnez	a3, .LBB7_2
-	lui	a1, 48
-	addi	a1, a1, -1
+	andi	a2, a2, 1
+	andi	a1, a1, 1
+	bnez	a2, .LBB7_2
+	lui	a2, 48
+	addi	a2, a2, -1
 	sext.w	a0, a0
-	bnez	a2, .LBB7_3
+	bnez	a1, .LBB7_3
 	j	.LBB7_4
 .LBB7_2:
-	lui	a1, 16
-	addi	a1, a1, -1
+	lui	a2, 16
+	addi	a2, a2, -1
 	sext.w	a0, a0
-	beqz	a2, .LBB7_4
+	beqz	a1, .LBB7_4
 .LBB7_3:
-	li	a1, 255
+	li	a2, 255
 .LBB7_4:
-	sltu	a0, a1, a0
+	sltu	a0, a2, a0
 	ret
 

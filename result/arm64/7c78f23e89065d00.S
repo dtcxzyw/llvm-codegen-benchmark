@@ -12,12 +12,11 @@ func000000000000000a:
 func0000000000000001:
 	tst	w2, #0x1
 	mov	w8, #2147483647
-	mov	w9, #-2147483648
 	cinv	w8, w8, eq
 	tst	w0, #0x1
 	csel	w8, w8, w1, ne
-	cmp	w8, w9
-	cset	w0, eq
+	cmp	wzr, w8
+	cset	w0, vs
 	ret
 
 func0000000000000006:

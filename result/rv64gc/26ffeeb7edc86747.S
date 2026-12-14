@@ -113,13 +113,13 @@ func0000000000000004:
 	ret
 
 func00000000000000c6:
-	sext.w	a3, a1
-	addiw	a1, a2, 112
+	sext.w	a1, a1
+	addiw	a2, a2, 112
 	sext.w	a0, a0
-	blt	a1, a3, .LBB11_2
-	mv	a1, a3
+	blt	a2, a1, .LBB11_2
+	mv	a2, a1
 .LBB11_2:
-	slt	a0, a0, a1
+	slt	a0, a0, a2
 	ret
 
 func000000000000004b:

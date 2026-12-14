@@ -11,44 +11,44 @@ func0000000000000042:
 	ret
 
 func000000000000004b:
-	fdiv.s	fa4, fa0, fa1
+	fdiv.s	fa5, fa0, fa1
 	lui	a1, 276464
-	fmv.w.x	fa5, a1
-	flt.s	a1, fa5, fa4
-	bnez	a1, .LBB1_2
-	fmv.s	fa5, fa4
-.LBB1_2:
-	fli.s	fa4, -1.0
+	fmv.w.x	fa4, a1
 	flt.s	a1, fa4, fa5
+	bnez	a1, .LBB1_2
+	fmv.s	fa4, fa5
+.LBB1_2:
+	fli.s	fa5, -1.0
+	flt.s	a1, fa5, fa4
 	xori	a1, a1, 1
 	andn	a0, a1, a0
 	ret
 
 func000000000000004d:
-	fdiv.s	fa4, fa0, fa1
+	fdiv.s	fa5, fa0, fa1
 	lui	a1, 276464
-	fmv.w.x	fa5, a1
-	flt.s	a1, fa5, fa4
+	fmv.w.x	fa4, a1
+	flt.s	a1, fa4, fa5
 	bnez	a1, .LBB2_2
-	fmv.s	fa5, fa4
+	fmv.s	fa4, fa5
 .LBB2_2:
-	fli.s	fa4, 256.0
-	flt.s	a1, fa5, fa4
+	fli.s	fa5, 256.0
+	flt.s	a1, fa4, fa5
 	xori	a1, a1, 1
 	andn	a0, a1, a0
 	ret
 
 func0000000000000044:
-	fdiv.s	fa4, fa0, fa1
+	fdiv.s	fa5, fa0, fa1
 	lui	a1, 292864
 	addi	a1, a1, -256
-	fmv.w.x	fa5, a1
-	flt.s	a1, fa5, fa4
-	bnez	a1, .LBB3_2
-	fmv.s	fa5, fa4
-.LBB3_2:
-	fli.s	fa4, -1.0
+	fmv.w.x	fa4, a1
 	flt.s	a1, fa4, fa5
+	bnez	a1, .LBB3_2
+	fmv.s	fa4, fa5
+.LBB3_2:
+	fli.s	fa5, -1.0
+	flt.s	a1, fa5, fa4
 	or	a0, a0, a1
 	ret
 

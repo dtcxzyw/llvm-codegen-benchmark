@@ -15,12 +15,11 @@ func0000000000000004:
 	ret
 
 func000000000000000c:
-	mv	a2, a0
-	zext.b	a3, a0
-	mv	a0, a1
-	beqz	a3, .LBB2_2
-	mv	a0, a2
+	zext.b	a2, a0
+	beqz	a2, .LBB2_2
+	mv	a1, a0
 .LBB2_2:
+	mv	a0, a1
 	ret
 
 func0000000000000008:

@@ -36,11 +36,10 @@ func0000000000000298:
 	ret
 
 func0000000000000318:
-	mov	w8, #-2147483648
-	and	w9, w1, #0xff
-	cmp	w0, w8
 	mov	w8, #128
-	ccmp	w9, w8, #0, eq
+	and	w9, w1, #0xff
+	cmp	wzr, w0
+	ccmp	w9, w8, #0, vs
 	cset	w0, ne
 	ret
 

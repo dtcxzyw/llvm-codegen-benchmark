@@ -32,11 +32,10 @@ func000000000000002a:
 	ret
 
 func0000000000000021:
-	mov	x8, #-9223372036854775808
 	sub	x9, x0, x1
-	cmp	x9, x8
 	mov	x8, #9223372036854775806
-	csel	x0, x9, x8, eq
+	cmp	xzr, x9
+	csel	x0, x9, x8, vs
 	ret
 
 func0000000000000008:

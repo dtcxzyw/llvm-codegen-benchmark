@@ -39,9 +39,8 @@ func0000000000000021:
 
 func000000000000002c:
 	tst	w2, #0x30000
-	mov	x8, #-9223372036854775808
-	ccmp	x1, x8, #0, ne
-	cset	w8, eq
+	ccmp	xzr, x1, #0, ne
+	cset	w8, vs
 	and	w0, w0, w8
 	ret
 

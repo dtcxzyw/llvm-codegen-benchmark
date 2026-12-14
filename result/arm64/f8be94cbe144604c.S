@@ -16,9 +16,8 @@ func0000000000001b18:
 func0000000000001821:
 	orr	w8, w1, w2, lsl #27
 	cmp	w0, #0
-	mov	w9, #-2147483648
-	ccmp	w8, w9, #4, ne
-	cset	w0, eq
+	ccmp	wzr, w8, #1, ne
+	cset	w0, vs
 	ret
 
 func0000000000001d8c:

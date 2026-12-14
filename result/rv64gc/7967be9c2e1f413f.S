@@ -19,12 +19,12 @@ func0000000000000101:
 	ret
 
 func00000000000000c1:
-	srli	a2, a1, 6
-	sext.w	a1, a0
-	sext.w	a0, a2
-	bltu	a0, a1, .LBB2_2
-	mv	a0, a1
+	srli	a1, a1, 6
+	sext.w	a0, a0
+	sext.w	a1, a1
+	bltu	a1, a0, .LBB2_2
+	mv	a1, a0
 .LBB2_2:
-	seqz	a0, a0
+	seqz	a0, a1
 	ret
 

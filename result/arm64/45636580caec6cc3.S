@@ -7,20 +7,18 @@ func0000000000000210:
 	ret
 
 func0000000000000298:
-	mov	x8, #-9223372036854775808
-	and	x9, x1, #0xffff0000
-	cmp	x0, x8
 	mov	w8, #-2147483648
-	ccmp	x9, x8, #0, eq
+	and	x9, x1, #0xffff0000
+	cmp	xzr, x0
+	ccmp	x9, x8, #0, vs
 	cset	w0, ne
 	ret
 
 func0000000000000318:
-	mov	x8, #-9223372036854775808
-	and	x9, x1, #0xffff
-	cmp	x0, x8
 	mov	w8, #32768
-	ccmp	x9, x8, #0, eq
+	and	x9, x1, #0xffff
+	cmp	xzr, x0
+	ccmp	x9, x8, #0, vs
 	cset	w0, ne
 	ret
 

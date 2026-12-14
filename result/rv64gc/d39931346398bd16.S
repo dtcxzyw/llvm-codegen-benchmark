@@ -20,24 +20,24 @@ func00000000000000a4:
 	ret
 
 func00000000000000d4:
-	srli	a3, a2, 6
-	sext.w	a2, a1
-	sext.w	a1, a3
+	srli	a2, a2, 6
+	sext.w	a1, a1
+	sext.w	a2, a2
 	sext.w	a0, a0
-	bltu	a1, a2, .LBB2_2
-	mv	a1, a2
+	bltu	a2, a1, .LBB2_2
+	mv	a2, a1
 .LBB2_2:
-	sltu	a0, a1, a0
+	sltu	a0, a2, a0
 	ret
 
 func00000000000000c4:
-	srli	a3, a2, 6
-	sext.w	a2, a1
-	sext.w	a1, a3
+	srli	a2, a2, 6
+	sext.w	a1, a1
+	sext.w	a2, a2
 	sext.w	a0, a0
-	bltu	a1, a2, .LBB3_2
-	mv	a1, a2
+	bltu	a2, a1, .LBB3_2
+	mv	a2, a1
 .LBB3_2:
-	sltu	a0, a1, a0
+	sltu	a0, a2, a0
 	ret
 

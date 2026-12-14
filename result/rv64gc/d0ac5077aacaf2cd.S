@@ -44,13 +44,13 @@ func0000000000000026:
 	ret
 
 func000000000000002a:
-	mv	a1, a0
-	lui	a0, 244
-	sext.w	a2, a1
-	addi	a0, a0, 576
-	blt	a0, a2, .LBB5_2
-	slliw	a0, a1, 1
+	lui	a1, 244
+	sext.w	a2, a0
+	addi	a1, a1, 576
+	blt	a1, a2, .LBB5_2
+	slliw	a1, a0, 1
 .LBB5_2:
+	mv	a0, a1
 	ret
 
 func0000000000000006:

@@ -1,12 +1,12 @@
 func0000000000000013:
 	li	a3, 64
-	slli	a1, a1, 32
-	sub	a2, a3, a2
-	srli	a1, a1, 32
-	bltu	a1, a2, .LBB0_2
-	mv	a1, a2
+	slli	a4, a1, 32
+	sub	a1, a3, a2
+	srli	a2, a4, 32
+	bltu	a2, a1, .LBB0_2
+	mv	a2, a1
 .LBB0_2:
-	add	a0, a0, a1
+	add	a0, a0, a2
 	ret
 
 func000000000000001b:

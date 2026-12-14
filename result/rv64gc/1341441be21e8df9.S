@@ -15,19 +15,19 @@ func0000000000000003:
 	ret
 
 func0000000000000000:
-	andi	a3, a2, 1
+	andi	a2, a2, 1
 	andi	a0, a0, 1
-	andi	a2, a1, 1
-	bnez	a3, .LBB1_2
-	li	a1, 1
+	andi	a1, a1, 1
+	bnez	a2, .LBB1_2
+	li	a2, 1
 	j	.LBB1_3
 .LBB1_2:
-	lui	a1, 921600
-	addi	a1, a1, -1
-.LBB1_3:
+	lui	a2, 921600
 	addi	a2, a2, -1
+.LBB1_3:
+	addi	a1, a1, -1
 	lui	a3, 524288
-	and	a2, a2, a3
+	and	a1, a1, a3
 	addi	a0, a0, -1
 	lui	a3, 786432
 	or	a1, a1, a2

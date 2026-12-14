@@ -97,10 +97,9 @@ func0000000000000104:
 
 func0000000000000181:
 	orr	w8, w0, w1
-	mov	w9, #-2147483648
 	orr	w8, w8, w2, lsl #27
-	cmp	w8, w9
-	cset	w0, eq
+	cmp	wzr, w8
+	cset	w0, vs
 	ret
 
 func0000000000000061:

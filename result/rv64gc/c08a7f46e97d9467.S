@@ -32,13 +32,13 @@ func000000000000000a:
 
 func0000000000000006:
 	srliw	a2, a1, 31
-	add	a2, a2, a1
-	sext.w	a1, a0
-	sraiw	a0, a2, 1
-	blt	a1, a0, .LBB2_2
-	mv	a0, a1
+	add	a1, a1, a2
+	sext.w	a0, a0
+	sraiw	a1, a1, 1
+	blt	a0, a1, .LBB2_2
+	mv	a1, a0
 .LBB2_2:
-	srli	a0, a0, 63
+	srli	a0, a1, 63
 	ret
 
 func000000000000002c:

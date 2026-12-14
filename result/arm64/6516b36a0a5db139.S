@@ -27,10 +27,9 @@ func00000000000000ca:
 	ret
 
 func0000000000000021:
-	mov	x8, #-9223372036854775808
-	orr	x9, x1, x2
-	cmp	x0, x8
-	ccmp	x9, #0, #0, eq
+	orr	x8, x1, x2
+	cmp	xzr, x0
+	ccmp	x8, #0, #0, vs
 	cset	w0, eq
 	ret
 

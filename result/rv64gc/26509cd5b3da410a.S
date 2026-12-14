@@ -20,11 +20,11 @@ func00000000000000d1:
 	sext.w	a3, a1
 	li	a1, 127
 	bgeu	a1, a3, .LBB2_2
-	slli	a2, a1, 56
-	or	a0, a0, a2
+	slli	a1, a1, 56
+	or	a0, a0, a1
 	ret
 .LBB2_2:
-	slli	a2, a2, 56
-	or	a0, a0, a2
+	slli	a1, a2, 56
+	or	a0, a0, a1
 	ret
 

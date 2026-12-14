@@ -11,9 +11,8 @@ func0000000000000023:
 	ret
 
 func000000000000018a:
-	mov	x8, #-9223372036854775808
-	sub	x9, x0, x1
-	cmp	x2, x8
-	cinc	x0, x9, ne
+	sub	x8, x0, x1
+	cmp	xzr, x2
+	cinc	x0, x8, vc
 	ret
 

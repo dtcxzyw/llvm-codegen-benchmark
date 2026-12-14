@@ -7,9 +7,8 @@ func0000000000000202:
 	ret
 
 func0000000000000182:
-	mov	w8, #-2147483648
-	cmp	w1, w8
-	ccmp	w2, w1, #8, ne
+	cmp	wzr, w1
+	ccmp	w2, w1, #8, vc
 	cset	w8, lt
 	orr	w8, w0, w8
 	and	w0, w8, #0x1

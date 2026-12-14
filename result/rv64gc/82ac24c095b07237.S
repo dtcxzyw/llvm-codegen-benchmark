@@ -1,78 +1,78 @@
 func00000000000000ac:
 	lui	a0, 227328
-	fmv.w.x	fa5, a0
-	fmul.s	fa4, fa2, fa5
-	fmul.s	fa5, fa1, fa5
-	fle.s	a0, fa5, fa4
+	fmv.w.x	fa4, a0
+	fmul.s	fa5, fa2, fa4
+	fmul.s	fa4, fa1, fa4
+	fle.s	a0, fa4, fa5
 	bnez	a0, .LBB0_2
-	fmv.s	fa5, fa4
+	fmv.s	fa4, fa5
 .LBB0_2:
-	fle.s	a0, fa5, fa0
+	fle.s	a0, fa4, fa0
 	ret
 
 func00000000000000ca:
 	lui	a0, 227328
-	fmv.w.x	fa5, a0
-	fmul.s	fa4, fa2, fa5
-	fmul.s	fa5, fa1, fa5
-	fle.s	a0, fa4, fa5
+	fmv.w.x	fa4, a0
+	fmul.s	fa5, fa2, fa4
+	fmul.s	fa4, fa1, fa4
+	fle.s	a0, fa5, fa4
 	bnez	a0, .LBB1_2
-	fmv.s	fa5, fa4
+	fmv.s	fa4, fa5
 .LBB1_2:
-	fle.s	a0, fa0, fa5
+	fle.s	a0, fa0, fa4
 	ret
 
 func0000000000000022:
 	lui	a0, 243720
 	addi	a0, a0, 129
-	fmv.w.x	fa5, a0
-	fmul.s	fa4, fa2, fa5
-	fmul.s	fa5, fa1, fa5
-	flt.s	a0, fa5, fa4
+	fmv.w.x	fa4, a0
+	fmul.s	fa5, fa2, fa4
+	fmul.s	fa4, fa1, fa4
+	flt.s	a0, fa4, fa5
 	bnez	a0, .LBB2_2
-	fmv.s	fa5, fa4
+	fmv.s	fa4, fa5
 .LBB2_2:
-	flt.s	a0, fa0, fa5
+	flt.s	a0, fa0, fa4
 	ret
 
 func0000000000000045:
 	lui	a0, 49152
 	fmv.w.x	fa5, a0
 	lui	a0, 219648
-	fmv.w.x	fa3, a0
-	fmul.s	fa4, fa2, fa5
-	fmul.s	fa5, fa1, fa3
-	flt.s	a0, fa4, fa5
+	fmv.w.x	fa4, a0
+	fmul.s	fa5, fa2, fa5
+	fmul.s	fa4, fa1, fa4
+	flt.s	a0, fa5, fa4
 	bnez	a0, .LBB3_2
-	fmv.s	fa5, fa4
+	fmv.s	fa4, fa5
 .LBB3_2:
-	fle.s	a0, fa0, fa5
+	fle.s	a0, fa0, fa4
 	xori	a0, a0, 1
 	ret
 
 func0000000000000024:
 	lui	a0, 260096
 	addi	a0, a0, 3
-	fmv.w.x	fa5, a0
-	fmul.s	fa4, fa2, fa5
-	fmul.s	fa5, fa1, fa5
-	flt.s	a0, fa5, fa4
+	fmv.w.x	fa4, a0
+	fmul.s	fa5, fa2, fa4
+	fmul.s	fa4, fa1, fa4
+	flt.s	a0, fa4, fa5
 	bnez	a0, .LBB4_2
-	fmv.s	fa5, fa4
+	fmv.s	fa4, fa5
 .LBB4_2:
-	flt.s	a0, fa5, fa0
+	flt.s	a0, fa4, fa0
 	ret
 
 func0000000000000025:
 	lui	a0, 258048
-	fmv.w.x	fa5, a0
-	fmul.s	fa4, fa2, fa5
-	fmul.s	fa5, fa1, fa5
-	flt.s	a0, fa4, fa5
+	fmv.w.x	fa4, a0
+	fmul.s	fa5, fa2, fa4
+	fmul.s	fa4, fa1, fa4
+	flt.s	a0, fa5, fa4
 	bnez	a0, .LBB5_2
-	fmv.s	fa5, fa4
+	fmv.s	fa4, fa5
 .LBB5_2:
-	fle.s	a0, fa0, fa5
+	fle.s	a0, fa0, fa4
 	xori	a0, a0, 1
 	ret
 

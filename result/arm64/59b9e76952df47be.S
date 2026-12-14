@@ -1,8 +1,7 @@
 func00000000000004e1:
-	mov	w8, #-2147483648
-	sub	w9, w0, #1
-	cmp	w0, w8
-	ccmp	w9, w1, #4, ne
+	sub	w8, w0, #1
+	cmp	wzr, w0
+	ccmp	w8, w1, #4, vc
 	cset	w0, le
 	ret
 

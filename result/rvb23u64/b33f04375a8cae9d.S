@@ -1,9 +1,8 @@
 func0000000000000000:
-	addi	a3, a2, -64
+	sltiu	a3, a2, 64
 	srai	a4, a1, 63
-	srli	a3, a3, 63
-	sra	a5, a1, a2
 	czero.nez	a4, a4, a3
+	sra	a5, a1, a2
 	not	a6, a2
 	slli	a1, a1, 1
 	srl	a0, a0, a2

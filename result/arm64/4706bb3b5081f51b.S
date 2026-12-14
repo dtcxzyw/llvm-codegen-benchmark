@@ -7,10 +7,9 @@ func00000000000000a5:
 	ret
 
 func0000000000000009:
-	mov	x8, #-9223372036854775808
+	cmp	xzr, x2
 	mov	w9, w0
-	cmp	x2, x8
-	csel	x8, xzr, x1, eq
+	csel	x8, xzr, x1, vs
 	sub	x0, x9, x8
 	ret
 

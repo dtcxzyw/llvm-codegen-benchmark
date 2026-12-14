@@ -71,9 +71,8 @@ func0000000000000042:
 func0000000000001312:
 	add	x8, x2, #1
 	cmp	x8, x0
-	mov	x8, #-9223372036854775808
-	ccmp	x1, x8, #0, lo
-	cset	w0, ne
+	ccmp	xzr, x1, #0, lo
+	cset	w0, vc
 	ret
 
 func0000000000000210:

@@ -1,18 +1,16 @@
 func0000000000000161:
 	mov	w8, #568
-	mov	x9, #-9223372036854775808
+	cmp	xzr, x0
 	madd	x8, x2, x8, x1
-	cmp	x0, x9
 	add	x8, x8, #360
-	csel	x0, xzr, x8, eq
+	csel	x0, xzr, x8, vs
 	ret
 
 func0000000000000101:
 	add	x8, x1, x2, lsl #5
-	mov	x9, #-9223372036854775808
-	cmp	x0, x9
+	cmp	xzr, x0
 	sub	x8, x8, #32
-	csel	x0, xzr, x8, eq
+	csel	x0, xzr, x8, vs
 	ret
 
 func0000000000000001:

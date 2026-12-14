@@ -35,7 +35,7 @@ func0000000000000001:
 	mov	w9, #-2147483648
 	csel	w8, w9, w8, ne
 	orr	w8, w8, w0
-	cmp	w8, w9
-	cset	w0, eq
+	cmp	wzr, w8
+	cset	w0, vs
 	ret
 

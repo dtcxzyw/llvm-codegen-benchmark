@@ -1,10 +1,10 @@
 func00000000000000c4:
-	sext.w	a2, a1
-	sext.w	a1, a0
-	blt	a1, a2, .LBB0_2
-	mv	a1, a2
+	sext.w	a1, a1
+	sext.w	a2, a0
+	blt	a2, a1, .LBB0_2
+	mv	a2, a1
 .LBB0_2:
-	srliw	a1, a1, 16
+	srliw	a1, a2, 16
 	srliw	a0, a0, 31
 	seqz	a1, a1
 	or	a0, a0, a1
@@ -23,14 +23,14 @@ func00000000000000c8:
 	ret
 
 func00000000000000ca:
-	sext.w	a2, a1
+	sext.w	a1, a1
 	sext.w	a0, a0
-	mv	a1, a0
-	blt	a0, a2, .LBB2_2
-	mv	a1, a2
+	mv	a2, a0
+	blt	a0, a1, .LBB2_2
+	mv	a2, a1
 .LBB2_2:
 	slti	a0, a0, 2
-	sgtz	a1, a1
+	sgtz	a1, a2
 	or	a0, a0, a1
 	ret
 

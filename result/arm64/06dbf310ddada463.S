@@ -10,11 +10,10 @@ func00000000000000c3:
 func00000000000000c7:
 	lsr	x8, x0, #3
 	mov	x9, #-6148914691236517206
+	cmp	xzr, x1
 	movk	x9, #43691
 	mul	x8, x8, x9
-	mov	x9, #-9223372036854775808
-	cmp	x1, x9
-	cinc	x0, x8, ne
+	cinc	x0, x8, vc
 	ret
 
 func0000000000000183:

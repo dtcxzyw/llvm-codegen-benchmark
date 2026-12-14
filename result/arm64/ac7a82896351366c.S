@@ -22,16 +22,14 @@ func0000000000000042:
 func000000000000004c:
 	add	x8, x2, #2
 	cmp	x0, x8
-	mov	x8, #-9223372036854775808
-	ccmp	x1, x8, #4, ge
-	cset	w0, eq
+	ccmp	xzr, x1, #1, ge
+	cset	w0, vs
 	ret
 
 func0000000000000182:
-	mov	x8, #-9223372036854775808
-	add	x9, x2, #7
-	cmp	x0, x8
-	ccmp	x1, x9, #8, ne
+	add	x8, x2, #7
+	cmp	xzr, x0
+	ccmp	x1, x8, #8, vc
 	cset	w0, lt
 	ret
 

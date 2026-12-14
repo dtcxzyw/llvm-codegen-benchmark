@@ -1,25 +1,25 @@
 func0000000000000008:
-	fmv.d.x	fa4, zero
-	fmv.d	fa5, fa0
-	feq.d	a0, fa0, fa4
+	fmv.d.x	fa5, zero
+	feq.d	a0, fa0, fa5
 	li	a1, 1023
 	slli	a1, a1, 52
-	fmv.d.x	fa0, a1
+	fmv.d.x	fa5, a1
 	bnez	a0, .LBB0_2
-	fdiv.d	fa0, fa0, fa5
+	fdiv.d	fa5, fa5, fa0
 .LBB0_2:
+	fmv.d	fa0, fa5
 	ret
 
 func000000000000000a:
-	fmv.d.x	fa4, zero
-	fmv.d	fa5, fa0
-	fle.d	a0, fa0, fa4
+	fmv.d.x	fa5, zero
+	fle.d	a0, fa0, fa5
 	li	a1, 1023
 	slli	a1, a1, 52
-	fmv.d.x	fa0, a1
+	fmv.d.x	fa5, a1
 	bnez	a0, .LBB1_2
-	fdiv.d	fa0, fa0, fa5
+	fdiv.d	fa5, fa5, fa0
 .LBB1_2:
+	fmv.d	fa0, fa5
 	ret
 
 .LCPI2_0:

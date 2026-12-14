@@ -12,9 +12,8 @@ func000000000000008c:
 	fmov	w9, s0
 	mov	w8, #8388608
 	bfxil	w8, w9, #0, #23
-	mov	w9, #-2147483648
 	lsl	w8, w8, w0
-	cmp	w8, w9
-	cset	w0, ne
+	cmp	wzr, w8
+	cset	w0, vc
 	ret
 

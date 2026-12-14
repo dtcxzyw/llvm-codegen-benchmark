@@ -21,10 +21,11 @@ func0000000000000026:
 	ret
 
 func0000000000000028:
+	cmp	wzr, w0
 	mov	w8, #-2147483648
+	cset	w9, vs
 	cmp	w0, w8
-	cset	w8, eq
-	and	w8, w8, w1
+	and	w8, w9, w1
 	csinc	w0, w8, wzr, ls
 	ret
 

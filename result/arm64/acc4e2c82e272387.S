@@ -9,11 +9,10 @@ func000000000000023f:
 
 func000000000000006f:
 	mov	w8, #48
-	mov	x9, #-9223372036854775808
-	madd	x8, x1, x8, x0
-	cmp	x2, x9
+	cmp	xzr, x2
 	mov	w9, #8
-	csel	x9, x9, xzr, eq
+	madd	x8, x1, x8, x0
+	csel	x9, x9, xzr, vs
 	add	x8, x8, x9
 	add	x0, x8, #16
 	ret

@@ -22,10 +22,9 @@ func00000000000001f8:
 	ret
 
 func00000000000001c1:
-	ubfiz	w9, w1, #27, #1
-	mov	w8, #-2147483648
-	orr	w9, w9, w0
-	cmp	w9, w8
-	cset	w0, eq
+	ubfiz	w8, w1, #27, #1
+	orr	w8, w8, w0
+	cmp	wzr, w8
+	cset	w0, vs
 	ret
 

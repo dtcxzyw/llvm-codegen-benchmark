@@ -10,12 +10,11 @@ func0000000000004082:
 
 func0000000000001082:
 	and	w8, w1, #0xff
-	and	w9, w0, #0xff
+	mov	w9, #128
 	cmp	w8, #128
-	mov	w8, #-2147483648
-	ccmp	w2, w8, #4, ne
-	mov	w8, #128
-	ccmp	w9, w8, #4, ne
+	and	w8, w0, #0xff
+	ccmp	wzr, w2, #1, ne
+	ccmp	w8, w9, #4, vc
 	cset	w0, eq
 	ret
 
