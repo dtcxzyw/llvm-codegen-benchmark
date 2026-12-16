@@ -6,10 +6,11 @@ func0000000000000302:
 	ret
 
 func0000000000000318:
+	lui	a2, 1
 	sext.w	a0, a0
-	srli	a1, a1, 12
+	and	a1, a1, a2
+	minu	a0, a1, a0
 	snez	a0, a0
-	and	a0, a0, a1
 	ret
 
 func0000000000000058:

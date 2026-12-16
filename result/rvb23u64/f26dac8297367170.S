@@ -15,10 +15,10 @@ func000000000000002c:
 	ret
 
 func000000000000018c:
-	andi	a1, a1, 48
 	sext.w	a0, a0
-	snez	a1, a1
-	czero.eqz	a0, a1, a0
+	andi	a1, a1, 48
+	minu	a0, a0, a1
+	snez	a0, a0
 	ret
 
 func0000000000000181:

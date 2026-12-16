@@ -1,7 +1,6 @@
 func0000000000000021:
-	seqz	a1, a1
+	minu	a0, a1, a0
 	seqz	a0, a0
-	or	a0, a0, a1
 	ret
 
 func0000000000000034:
@@ -26,8 +25,8 @@ func0000000000000101:
 
 func0000000000000028:
 	srli	a0, a0, 16
+	minu	a0, a1, a0
 	snez	a0, a0
-	czero.eqz	a0, a0, a1
 	ret
 
 func00000000000000c1:

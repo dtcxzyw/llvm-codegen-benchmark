@@ -20,9 +20,10 @@ func0000000000000181:
 	ret
 
 func000000000000010c:
-	sraiw	a1, a1, 1
-	snez	a1, a1
-	czero.eqz	a0, a1, a0
+	srliw	a1, a1, 1
+	slli	a1, a1, 1
+	minu	a0, a0, a1
+	snez	a0, a0
 	ret
 
 func000000000000018c:

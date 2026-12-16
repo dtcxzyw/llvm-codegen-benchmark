@@ -6,8 +6,9 @@ func000000000000002c:
 	ret
 
 func000000000000018c:
-	srli	a1, a1, 10
-	bexti	a0, a0, 3
-	and	a0, a0, a1
+	andi	a1, a1, 1024
+	andi	a0, a0, 8
+	minu	a0, a0, a1
+	snez	a0, a0
 	ret
 

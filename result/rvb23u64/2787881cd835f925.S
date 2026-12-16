@@ -1,8 +1,9 @@
 func000000000000018c:
+	lui	a2, 8
 	andi	a1, a1, 3
-	snez	a1, a1
-	srli	a0, a0, 15
-	and	a0, a0, a1
+	and	a0, a0, a2
+	minu	a0, a0, a1
+	snez	a0, a0
 	ret
 
 func000000000000002c:

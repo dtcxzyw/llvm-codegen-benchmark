@@ -10,9 +10,8 @@ func0000000000000021:
 	slli	a1, a1, 53
 	sext.w	a0, a0
 	srli	a1, a1, 61
+	minu	a0, a1, a0
 	seqz	a0, a0
-	seqz	a1, a1
-	or	a0, a0, a1
 	ret
 
 func0000000000000004:
@@ -33,8 +32,7 @@ func0000000000000061:
 	slli	a1, a1, 48
 	sext.w	a0, a0
 	srli	a1, a1, 56
+	minu	a0, a1, a0
 	seqz	a0, a0
-	seqz	a1, a1
-	or	a0, a0, a1
 	ret
 

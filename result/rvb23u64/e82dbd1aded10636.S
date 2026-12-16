@@ -229,9 +229,8 @@ func000000000000022c:
 	ret
 
 func0000000000000231:
-	seqz	a1, a1
+	minu	a0, a0, a1
 	seqz	a0, a0
-	or	a0, a0, a1
 	ret
 
 func0000000000000098:

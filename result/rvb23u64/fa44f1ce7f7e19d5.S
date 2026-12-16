@@ -23,14 +23,12 @@ func0000000000000084:
 	ret
 
 func00000000000000a1:
+	sext.w	a2, a2
 	sext.w	a1, a1
 	sext.w	a0, a0
-	sext.w	a2, a2
-	seqz	a2, a2
-	seqz	a1, a1
-	or	a1, a1, a2
+	minu	a1, a1, a2
+	minu	a0, a1, a0
 	seqz	a0, a0
-	or	a0, a0, a1
 	ret
 
 func00000000000000a6:
@@ -102,14 +100,12 @@ func00000000000000a8:
 	ret
 
 func00000000000001e1:
+	sext.w	a2, a2
 	sext.w	a1, a1
 	sext.w	a0, a0
-	sext.w	a2, a2
-	seqz	a2, a2
-	seqz	a1, a1
-	or	a1, a1, a2
+	minu	a1, a1, a2
+	minu	a0, a1, a0
 	seqz	a0, a0
-	or	a0, a0, a1
 	ret
 
 func00000000000001f8:
@@ -131,9 +127,8 @@ func0000000000000024:
 func0000000000000021:
 	mulw	a1, a1, a2
 	sext.w	a0, a0
+	minu	a0, a1, a0
 	seqz	a0, a0
-	seqz	a1, a1
-	or	a0, a0, a1
 	ret
 
 func00000000000001a6:
@@ -143,14 +138,12 @@ func00000000000001a6:
 	ret
 
 func00000000000001a1:
+	sext.w	a2, a2
 	sext.w	a1, a1
 	sext.w	a0, a0
-	sext.w	a2, a2
-	seqz	a2, a2
-	seqz	a1, a1
-	or	a1, a1, a2
+	minu	a1, a1, a2
+	minu	a0, a0, a1
 	seqz	a0, a0
-	or	a0, a0, a1
 	ret
 
 func0000000000000026:

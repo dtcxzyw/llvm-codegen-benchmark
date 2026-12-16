@@ -44,9 +44,10 @@ func0000000000000148:
 	ret
 
 func000000000000010c:
-	sraiw	a1, a1, 1
+	srliw	a1, a1, 1
 	zext.b	a0, a0
-	snez	a1, a1
-	czero.eqz	a0, a1, a0
+	slli	a1, a1, 1
+	minu	a0, a0, a1
+	snez	a0, a0
 	ret
 

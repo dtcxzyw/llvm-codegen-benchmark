@@ -37,17 +37,15 @@ func0000000000000001:
 	ret
 
 func0000000000000041:
-	sext.w	a1, a1
+	zext.w	a1, a1
+	minu	a0, a0, a1
 	seqz	a0, a0
-	seqz	a1, a1
-	or	a0, a0, a1
 	ret
 
 func0000000000000061:
-	sext.w	a1, a1
+	zext.w	a1, a1
+	minu	a0, a0, a1
 	seqz	a0, a0
-	seqz	a1, a1
-	or	a0, a0, a1
 	ret
 
 func00000000000000a8:
@@ -130,16 +128,15 @@ func000000000000000a:
 	ret
 
 func000000000000006c:
-	sext.w	a1, a1
-	snez	a1, a1
-	czero.eqz	a0, a1, a0
+	zext.w	a1, a1
+	minu	a0, a0, a1
+	snez	a0, a0
 	ret
 
 func00000000000000a1:
 	sext.w	a1, a1
+	minu	a0, a0, a1
 	seqz	a0, a0
-	seqz	a1, a1
-	or	a0, a0, a1
 	ret
 
 func00000000000000a6:
@@ -149,10 +146,9 @@ func00000000000000a6:
 	ret
 
 func0000000000000021:
-	sext.w	a1, a1
+	zext.w	a1, a1
+	minu	a0, a0, a1
 	seqz	a0, a0
-	seqz	a1, a1
-	or	a0, a0, a1
 	ret
 
 func00000000000000f4:
@@ -211,15 +207,14 @@ func0000000000000074:
 
 func00000000000000ec:
 	sext.w	a1, a1
-	snez	a1, a1
-	czero.eqz	a0, a1, a0
+	minu	a0, a0, a1
+	snez	a0, a0
 	ret
 
 func0000000000000071:
-	sext.w	a1, a1
+	zext.w	a1, a1
+	minu	a0, a0, a1
 	seqz	a0, a0
-	seqz	a1, a1
-	or	a0, a0, a1
 	ret
 
 func0000000000000006:

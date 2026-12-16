@@ -1,9 +1,8 @@
 func00000000000001a1:
 	sext.w	a1, a1
 	srai	a0, a0, 32
-	seqz	a1, a1
+	minu	a0, a0, a1
 	seqz	a0, a0
-	or	a0, a0, a1
 	ret
 
 func00000000000001a8:
@@ -27,8 +26,7 @@ func00000000000000a1:
 	slli	a1, a1, 27
 	srai	a1, a1, 32
 	srai	a0, a0, 32
+	minu	a0, a0, a1
 	seqz	a0, a0
-	seqz	a1, a1
-	or	a0, a0, a1
 	ret
 

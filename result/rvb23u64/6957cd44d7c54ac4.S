@@ -7,10 +7,10 @@ func000000000000002c:
 	ret
 
 func0000000000000021:
-	not	a1, a1
-	bexti	a1, a1, 11
+	bseti	a2, zero, 11
+	and	a1, a1, a2
+	minu	a0, a1, a0
 	seqz	a0, a0
-	or	a0, a0, a1
 	ret
 
 func000000000000018c:

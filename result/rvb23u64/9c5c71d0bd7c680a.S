@@ -7,8 +7,8 @@ func0000000000000181:
 
 func000000000000018c:
 	sext.w	a1, a1
-	snez	a1, a1
-	czero.eqz	a0, a1, a0
-	neg	a0, a0
+	minu	a0, a0, a1
+	seqz	a0, a0
+	addi	a0, a0, -1
 	ret
 

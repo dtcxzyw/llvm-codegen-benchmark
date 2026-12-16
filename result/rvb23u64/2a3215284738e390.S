@@ -14,11 +14,12 @@ func000000000000002c:
 	ret
 
 func0000000000000021:
-	not	a1, a1
-	sraiw	a0, a0, 31
-	bexti	a1, a1, 20
+	lui	a2, 256
+	srliw	a0, a0, 31
+	and	a1, a1, a2
+	slli	a0, a0, 31
+	minu	a0, a0, a1
 	seqz	a0, a0
-	or	a0, a0, a1
 	ret
 
 func0000000000000281:

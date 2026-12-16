@@ -40,9 +40,10 @@ func000000000000002a:
 	ret
 
 func000000000000002c:
-	sext.w	a1, a0
-	srli	a0, a0, 32
-	snez	a1, a1
-	and	a0, a0, a1
+	bseti	a1, zero, 32
+	and	a1, a1, a0
+	sext.w	a0, a0
+	minu	a0, a1, a0
+	snez	a0, a0
 	ret
 

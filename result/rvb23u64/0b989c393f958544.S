@@ -24,10 +24,8 @@ func0000000000000288:
 
 func00000000000002a1:
 	srai	a2, a2, 32
-	seqz	a1, a1
+	mul	a1, a1, a2
+	minu	a0, a1, a0
 	seqz	a0, a0
-	seqz	a2, a2
-	or	a0, a0, a1
-	or	a0, a0, a2
 	ret
 

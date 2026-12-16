@@ -13,9 +13,9 @@ func0000000000000184:
 
 func000000000000018c:
 	sext.w	a0, a0
-	srli	a1, a1, 10
+	andi	a1, a1, 1024
+	minu	a0, a0, a1
 	snez	a0, a0
-	and	a0, a0, a1
 	ret
 
 func0000000000000021:

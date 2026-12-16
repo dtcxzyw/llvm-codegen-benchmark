@@ -2,27 +2,27 @@ func0000000000000088:
 	fclass.d	a0, fa1
 	fclass.d	a1, fa0
 	andi	a0, a0, 129
-	snez	a0, a0
 	andi	a1, a1, 129
-	czero.eqz	a0, a0, a1
+	minu	a0, a1, a0
+	snez	a0, a0
 	ret
 
 func0000000000000077:
 	fclass.d	a0, fa1
 	fclass.d	a1, fa0
 	andi	a0, a0, 894
-	snez	a0, a0
 	andi	a1, a1, 894
-	czero.eqz	a0, a0, a1
+	minu	a0, a1, a0
+	snez	a0, a0
 	ret
 
 func0000000000000066:
 	fclass.d	a0, fa1
 	fclass.d	a1, fa0
 	andi	a0, a0, 126
-	snez	a0, a0
 	andi	a1, a1, 126
-	czero.eqz	a0, a0, a1
+	minu	a0, a1, a0
+	snez	a0, a0
 	ret
 
 func0000000000000188:

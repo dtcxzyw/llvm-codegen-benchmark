@@ -40,8 +40,8 @@ func0000000000000184:
 func000000000000018c:
 	sext.w	a1, a1
 	zext.b	a0, a0
-	snez	a1, a1
-	czero.eqz	a0, a1, a0
+	minu	a0, a0, a1
+	snez	a0, a0
 	ret
 
 func00000000000000c1:

@@ -38,9 +38,11 @@ func0000000000000181:
 	ret
 
 func0000000000000198:
-	srli	a1, a1, 17
-	bexti	a0, a0, 7
-	and	a0, a0, a1
+	lui	a2, 32
+	and	a1, a1, a2
+	andi	a0, a0, 128
+	minu	a0, a0, a1
+	snez	a0, a0
 	ret
 
 func0000000000000281:

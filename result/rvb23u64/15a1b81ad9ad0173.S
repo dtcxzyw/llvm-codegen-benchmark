@@ -1,10 +1,9 @@
 func0000000000000021:
 	lui	a2, 132
+	zext.h	a0, a0
 	and	a1, a1, a2
-	slli	a0, a0, 48
-	seqz	a1, a1
+	minu	a0, a0, a1
 	seqz	a0, a0
-	or	a0, a0, a1
 	ret
 
 func0000000000000184:

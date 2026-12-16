@@ -1,7 +1,8 @@
 func000000000000098c:
-	srl	a1, a1, a2
+	bset	a2, zero, a2
+	and	a1, a1, a2
+	minu	a0, a0, a1
 	snez	a0, a0
-	and	a0, a0, a1
 	ret
 
 func0000000000000981:

@@ -23,14 +23,12 @@ func00000000000001f8:
 	ret
 
 func00000000000000a1:
-	zext.b	a2, a2
-	sext.w	a0, a0
 	sext.w	a1, a1
-	seqz	a1, a1
+	sext.w	a0, a0
+	zext.b	a2, a2
+	minu	a0, a0, a1
+	minu	a0, a0, a2
 	seqz	a0, a0
-	or	a0, a0, a1
-	seqz	a1, a2
-	or	a0, a0, a1
 	ret
 
 func000000000000028a:

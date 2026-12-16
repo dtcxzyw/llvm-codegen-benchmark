@@ -1,11 +1,11 @@
 func0000000000000042:
-	sext.w	a0, a0
 	zext.b	a1, a1
-	seqz	a1, a1
-	seqz	a0, a0
+	sext.w	a0, a0
+	minu	a0, a0, a1
+	lui	a1, 262144
+	czero.eqz	a0, a1, a0
+	lui	a1, 524288
 	or	a0, a0, a1
-	not	a0, a0
-	slli	a0, a0, 30
 	ret
 
 func0000000000000318:
@@ -50,10 +50,8 @@ func0000000000000058:
 func0000000000000048:
 	zext.b	a1, a1
 	srliw	a0, a0, 16
-	seqz	a1, a1
-	seqz	a0, a0
-	or	a0, a0, a1
-	li	a1, 2
-	sub	a0, a1, a0
+	minu	a0, a0, a1
+	snez	a0, a0
+	addi	a0, a0, 1
 	ret
 

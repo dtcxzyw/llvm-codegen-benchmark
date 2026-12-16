@@ -169,10 +169,11 @@ func0000000000000034:
 	ret
 
 func000000000000030c:
+	lui	a2, 1
+	and	a1, a1, a2
 	srliw	a0, a0, 15
-	srli	a1, a1, 12
+	minu	a0, a1, a0
 	snez	a0, a0
-	and	a0, a0, a1
 	ret
 
 func0000000000000301:

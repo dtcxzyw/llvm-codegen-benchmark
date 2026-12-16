@@ -5,8 +5,8 @@ func000000000000002c:
 	ret
 
 func000000000000018c:
-	snez	a1, a1
-	czero.eqz	a0, a1, a0
+	minu	a0, a0, a1
+	snez	a0, a0
 	ret
 
 func0000000000000021:
@@ -220,8 +220,8 @@ func0000000000000028:
 	ret
 
 func000000000000039c:
-	snez	a1, a1
-	czero.eqz	a0, a1, a0
+	minu	a0, a0, a1
+	snez	a0, a0
 	ret
 
 func00000000000000cc:

@@ -40,9 +40,9 @@ func0000000000000024:
 	ret
 
 func0000000000000188:
-	snez	a1, a1
 	srli	a0, a0, 32
-	czero.eqz	a0, a1, a0
+	minu	a0, a0, a1
+	snez	a0, a0
 	slli	a0, a0, 25
 	ret
 

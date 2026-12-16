@@ -1,8 +1,8 @@
 func000000000000018c:
 	zext.b	a0, a0
 	andi	a1, a1, 7
+	minu	a0, a1, a0
 	snez	a0, a0
-	czero.eqz	a0, a0, a1
 	ret
 
 func000000000000014c:

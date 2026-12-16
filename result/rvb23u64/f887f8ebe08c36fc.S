@@ -6,10 +6,9 @@ func0000000000000181:
 	ret
 
 func000000000000018c:
-	srli	a1, a1, 2
-	snez	a0, a0
+	andi	a1, a1, 4
 	lui	a2, 8192
-	and	a0, a0, a1
+	minu	a0, a0, a1
 	addi	a1, a2, -493
 	czero.eqz	a0, a1, a0
 	addi	a0, a0, 513

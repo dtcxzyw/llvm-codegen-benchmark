@@ -21,9 +21,8 @@ func0000000000000021:
 	lui	a2, 57344
 	and	a1, a1, a2
 	andi	a0, a0, 7
-	seqz	a1, a1
+	minu	a0, a0, a1
 	seqz	a0, a0
-	or	a0, a0, a1
 	ret
 
 func0000000000000034:
@@ -32,9 +31,8 @@ func0000000000000034:
 	addiw	a2, a2, -8
 	bclri	a1, a1, 63
 	and	a0, a0, a2
-	seqz	a1, a1
+	minu	a0, a0, a1
 	seqz	a0, a0
-	or	a0, a0, a1
 	ret
 
 func000000000000018c:

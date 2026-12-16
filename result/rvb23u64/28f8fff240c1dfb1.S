@@ -1,8 +1,9 @@
 func000000000000018c:
+	lui	a2, 2048
 	sext.w	a0, a0
-	srli	a1, a1, 23
+	and	a1, a1, a2
+	minu	a0, a1, a0
 	snez	a0, a0
-	and	a0, a0, a1
 	ret
 
 func000000000000010c:

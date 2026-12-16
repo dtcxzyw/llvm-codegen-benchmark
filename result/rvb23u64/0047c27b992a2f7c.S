@@ -1,21 +1,20 @@
 func000000000000318c:
-	snez	a2, a2
-	czero.eqz	a1, a2, a1
-	czero.eqz	a0, a1, a0
+	minu	a1, a1, a2
+	minu	a0, a1, a0
+	snez	a0, a0
 	ret
 
 func000000000000308c:
 	srli	a1, a1, 32
-	snez	a0, a0
-	czero.eqz	a0, a0, a2
-	czero.nez	a0, a0, a1
+	seqz	a1, a1
+	minu	a0, a2, a0
+	czero.eqz	a0, a1, a0
 	ret
 
 func000000000000298c:
 	sgtz	a2, a2
-	snez	a0, a0
-	czero.eqz	a0, a0, a1
-	and	a0, a0, a2
+	minu	a0, a1, a0
+	czero.eqz	a0, a2, a0
 	ret
 
 func0000000000000581:

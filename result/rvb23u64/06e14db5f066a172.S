@@ -1,9 +1,8 @@
 func000000000000108c:
 	sext.w	a2, a2
 	sext.w	a0, a0
-	seqz	a2, a2
+	minu	a1, a1, a2
 	seqz	a1, a1
-	or	a1, a1, a2
 	slti	a0, a0, 1
 	or	a0, a0, a1
 	ret
@@ -11,11 +10,9 @@ func000000000000108c:
 func0000000000001082:
 	sext.w	a2, a2
 	sext.w	a0, a0
-	seqz	a2, a2
-	seqz	a1, a1
-	or	a1, a1, a2
+	minu	a1, a1, a2
+	minu	a0, a0, a1
 	seqz	a0, a0
-	or	a0, a0, a1
 	ret
 
 func00000000000040a0:
@@ -72,21 +69,19 @@ func000000000000120c:
 
 func0000000000001098:
 	sext.w	a2, a2
+	minu	a1, a1, a2
 	seqz	a1, a1
 	srliw	a0, a0, 31
-	seqz	a2, a2
 	or	a0, a0, a1
-	or	a0, a0, a2
 	ret
 
 func0000000000004084:
 	sext.w	a2, a2
 	sext.w	a0, a0
-	seqz	a1, a1
+	minu	a0, a1, a0
+	sltiu	a1, a2, -3
 	seqz	a0, a0
-	sltiu	a2, a2, -3
 	or	a0, a0, a1
-	or	a0, a0, a2
 	ret
 
 func000000000000c090:
@@ -133,11 +128,9 @@ func0000000000001088:
 func0000000000001084:
 	sext.w	a2, a2
 	sext.w	a0, a0
-	seqz	a2, a2
-	seqz	a1, a1
-	or	a1, a1, a2
+	minu	a1, a1, a2
+	minu	a0, a1, a0
 	seqz	a0, a0
-	or	a0, a0, a1
 	ret
 
 func0000000000004602:
@@ -172,11 +165,10 @@ func0000000000008082:
 	sext.w	a2, a2
 	sext.w	a0, a0
 	sltiu	a2, a2, 17
-	seqz	a1, a1
+	minu	a0, a1, a0
+	xori	a1, a2, 1
 	seqz	a0, a0
-	xori	a2, a2, 1
 	or	a0, a0, a1
-	or	a0, a0, a2
 	ret
 
 func000000000000608c:
@@ -221,12 +213,11 @@ func0000000000001420:
 	ret
 
 func0000000000001602:
-	seqz	a2, a2
-	sext.w	a0, a0
 	addiw	a1, a1, -67
-	seqz	a0, a0
+	sext.w	a0, a0
+	minu	a0, a2, a0
 	snez	a1, a1
-	or	a0, a0, a2
+	seqz	a0, a0
 	or	a0, a0, a1
 	ret
 

@@ -29,8 +29,8 @@ func0000000000000181:
 	ret
 
 func000000000000018c:
-	snez	a0, a0
-	and	a0, a0, a1
+	andi	a1, a1, 1
+	minu	a0, a1, a0
 	ret
 
 func000000000000002c:

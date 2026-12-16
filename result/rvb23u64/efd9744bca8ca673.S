@@ -23,10 +23,11 @@ func0000000000000184:
 	ret
 
 func000000000000018c:
-	slli	a0, a0, 48
-	srli	a1, a1, 11
+	bseti	a2, zero, 11
+	zext.h	a0, a0
+	and	a1, a1, a2
+	minu	a0, a0, a1
 	snez	a0, a0
-	and	a0, a0, a1
 	ret
 
 func000000000000002c:

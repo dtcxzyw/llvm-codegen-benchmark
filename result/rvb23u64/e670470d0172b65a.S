@@ -70,10 +70,10 @@ func0000000000002108:
 func000000000000318c:
 	zext.b	a2, a2
 	zext.b	a1, a1
-	snez	a2, a2
 	zext.b	a0, a0
-	czero.eqz	a1, a2, a1
-	czero.eqz	a0, a1, a0
+	minu	a1, a1, a2
+	minu	a0, a0, a1
+	snez	a0, a0
 	ret
 
 func000000000000042a:

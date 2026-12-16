@@ -30,10 +30,10 @@ func0000000000000058:
 	ret
 
 func0000000000000042:
-	not	a2, a2
+	bseti	a3, zero, 33
+	and	a2, a2, a3
+	minu	a1, a1, a2
 	seqz	a1, a1
-	bexti	a2, a2, 33
 	or	a0, a0, a1
-	or	a0, a0, a2
 	ret
 

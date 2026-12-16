@@ -7,8 +7,8 @@ func0000000000000042:
 func0000000000000318:
 	sext.w	a1, a1
 	sext.w	a0, a0
-	snez	a1, a1
-	czero.eqz	a0, a1, a0
+	minu	a0, a0, a1
+	snez	a0, a0
 	ret
 
 func0000000000000058:
@@ -54,9 +54,9 @@ func0000000000000054:
 
 func0000000000000210:
 	srliw	a1, a1, 16
-	snez	a1, a1
 	srliw	a0, a0, 16
-	czero.eqz	a0, a1, a0
+	minu	a0, a0, a1
+	snez	a0, a0
 	ret
 
 func0000000000000282:

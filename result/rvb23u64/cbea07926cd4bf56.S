@@ -1,8 +1,7 @@
 func000000000000c084:
-	seqz	a1, a1
-	seqz	a0, a0
 	snez	a2, a2
-	or	a0, a0, a1
+	minu	a0, a1, a0
+	seqz	a0, a0
 	or	a0, a0, a2
 	ret
 
@@ -31,9 +30,8 @@ func0000000000004210:
 	ret
 
 func0000000000001098:
-	seqz	a2, a2
+	minu	a1, a1, a2
 	seqz	a1, a1
-	or	a1, a1, a2
 	snez	a0, a0
 	or	a0, a0, a1
 	ret
@@ -78,20 +76,17 @@ func0000000000008408:
 	ret
 
 func0000000000001090:
-	seqz	a2, a2
-	seqz	a1, a1
+	minu	a1, a1, a2
 	srli	a0, a0, 3
-	or	a1, a1, a2
+	seqz	a1, a1
 	sltiu	a0, a0, 625
 	or	a0, a0, a1
 	ret
 
 func0000000000001084:
-	seqz	a2, a2
-	seqz	a1, a1
-	or	a1, a1, a2
+	minu	a1, a1, a2
+	minu	a0, a1, a0
 	seqz	a0, a0
-	or	a0, a0, a1
 	ret
 
 func0000000000004208:
@@ -101,11 +96,9 @@ func0000000000004208:
 	ret
 
 func0000000000001082:
-	seqz	a2, a2
-	seqz	a1, a1
-	or	a1, a1, a2
+	minu	a1, a1, a2
+	minu	a0, a0, a1
 	seqz	a0, a0
-	or	a0, a0, a1
 	ret
 
 func0000000000008420:
@@ -168,12 +161,11 @@ func0000000000001602:
 	ret
 
 func000000000000108c:
-	seqz	a2, a2
 	lui	a3, 24
+	minu	a1, a1, a2
+	addi	a2, a3, 1697
 	seqz	a1, a1
-	addi	a3, a3, 1697
-	or	a1, a1, a2
-	slt	a0, a0, a3
+	slt	a0, a0, a2
 	or	a0, a0, a1
 	ret
 

@@ -16,9 +16,10 @@ func0000000000000101:
 	ret
 
 func000000000000010c:
-	sraiw	a1, a1, 1
-	snez	a1, a1
-	sext.w	a0, a0
-	czero.eqz	a0, a1, a0
+	srliw	a1, a1, 1
+	slli	a1, a1, 1
+	zext.w	a0, a0
+	minu	a0, a0, a1
+	snez	a0, a0
 	ret
 

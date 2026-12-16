@@ -20,18 +20,17 @@ func000000000000002c:
 	ret
 
 func000000000000018c:
-	snez	a1, a1
 	lui	a2, 8192
-	czero.eqz	a0, a1, a0
+	minu	a0, a0, a1
 	addi	a1, a2, -493
 	czero.eqz	a0, a1, a0
 	addi	a0, a0, 513
 	ret
 
 func0000000000000198:
-	snez	a1, a1
 	srli	a0, a0, 32
-	czero.eqz	a0, a1, a0
+	minu	a0, a0, a1
+	snez	a0, a0
 	slli	a0, a0, 3
 	ret
 

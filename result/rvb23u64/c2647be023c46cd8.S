@@ -33,9 +33,8 @@ func000000000000008c:
 
 func0000000000000021:
 	andi	a1, a1, 31
-	seqz	a1, a1
+	minu	a0, a1, a0
 	seqz	a0, a0
-	or	a0, a0, a1
 	ret
 
 func000000000000010c:
@@ -69,17 +68,16 @@ func0000000000000034:
 	lui	a2, 524288
 	addiw	a2, a2, -8
 	and	a1, a1, a2
-	seqz	a1, a1
+	minu	a0, a1, a0
 	seqz	a0, a0
-	or	a0, a0, a1
 	ret
 
 func0000000000000281:
-	not	a1, a1
+	lui	a2, 1
+	and	a1, a1, a2
 	srli	a0, a0, 15
-	bexti	a1, a1, 12
+	minu	a0, a1, a0
 	seqz	a0, a0
-	or	a0, a0, a1
 	ret
 
 func00000000000000cc:

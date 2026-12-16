@@ -37,9 +37,10 @@ func000000000000018a:
 	ret
 
 func000000000000018c:
+	lui	a2, 512
 	sext.w	a0, a0
-	srli	a1, a1, 21
+	and	a1, a1, a2
+	minu	a0, a0, a1
 	snez	a0, a0
-	and	a0, a0, a1
 	ret
 

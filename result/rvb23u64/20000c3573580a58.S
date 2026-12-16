@@ -1,10 +1,10 @@
 func000000000000058c:
 	zext.b	a2, a2
 	sext.w	a0, a0
-	snez	a0, a0
 	addi	a2, a2, -3
-	czero.eqz	a0, a0, a1
-	czero.nez	a0, a0, a2
+	seqz	a2, a2
+	minu	a0, a1, a0
+	czero.eqz	a0, a2, a0
 	ret
 
 func000000000000102a:

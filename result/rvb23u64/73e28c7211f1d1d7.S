@@ -17,9 +17,9 @@ func0000000000000021:
 
 func000000000000018c:
 	zext.b	a0, a0
-	srli	a1, a1, 6
+	andi	a1, a1, 64
+	minu	a0, a1, a0
 	snez	a0, a0
-	and	a0, a0, a1
 	ret
 
 func000000000000002c:

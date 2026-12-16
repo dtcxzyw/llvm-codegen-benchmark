@@ -7,10 +7,10 @@ func0000000000000021:
 	ret
 
 func000000000000018c:
-	slli	a0, a0, 48
-	srli	a1, a1, 4
+	zext.h	a0, a0
+	andi	a1, a1, 16
+	minu	a0, a0, a1
 	snez	a0, a0
-	and	a0, a0, a1
 	ret
 
 func0000000000000181:

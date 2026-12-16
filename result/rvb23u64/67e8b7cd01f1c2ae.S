@@ -47,9 +47,8 @@ func0000000000000021:
 	srli	a2, a1, 63
 	srai	a1, a1, 2
 	add	a1, a1, a2
-	seqz	a1, a1
+	minu	a0, a0, a1
 	seqz	a0, a0
-	or	a0, a0, a1
 	ret
 
 func00000000000000a8:
@@ -71,8 +70,7 @@ func00000000000000a1:
 	srai	a1, a1, 3
 	add	a2, a2, a3
 	mul	a1, a1, a2
-	seqz	a1, a1
+	minu	a0, a0, a1
 	seqz	a0, a0
-	or	a0, a0, a1
 	ret
 

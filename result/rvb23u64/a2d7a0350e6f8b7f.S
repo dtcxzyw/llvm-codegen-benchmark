@@ -60,9 +60,8 @@ func00000000000000cc:
 
 func0000000000000021:
 	zext.b	a0, a0
-	seqz	a1, a1
+	minu	a0, a0, a1
 	seqz	a0, a0
-	or	a0, a0, a1
 	ret
 
 func000000000000010c:
@@ -101,9 +100,8 @@ func0000000000000181:
 func0000000000000081:
 	zext.b	a0, a0
 	srli	a1, a1, 31
-	seqz	a1, a1
+	minu	a0, a0, a1
 	seqz	a0, a0
-	or	a0, a0, a1
 	ret
 
 func0000000000000024:

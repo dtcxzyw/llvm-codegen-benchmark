@@ -6,26 +6,24 @@ func000000000000004a:
 	ret
 
 func0000000000000061:
-	zext.h	a0, a0
 	zext.h	a1, a1
-	seqz	a1, a1
+	zext.h	a0, a0
+	minu	a0, a0, a1
 	seqz	a0, a0
-	or	a0, a0, a1
 	ret
 
 func0000000000000041:
-	zext.h	a0, a0
 	zext.h	a1, a1
-	seqz	a1, a1
+	zext.h	a0, a0
+	minu	a0, a0, a1
 	seqz	a0, a0
-	or	a0, a0, a1
 	ret
 
 func000000000000006c:
 	zext.h	a1, a1
 	zext.h	a0, a0
-	snez	a1, a1
-	czero.eqz	a0, a1, a0
+	minu	a0, a0, a1
+	snez	a0, a0
 	ret
 
 func0000000000000078:
@@ -46,8 +44,8 @@ func0000000000000044:
 func000000000000004c:
 	zext.h	a1, a1
 	zext.h	a0, a0
-	snez	a1, a1
-	czero.eqz	a0, a1, a0
+	minu	a0, a0, a1
+	snez	a0, a0
 	ret
 
 func0000000000000046:

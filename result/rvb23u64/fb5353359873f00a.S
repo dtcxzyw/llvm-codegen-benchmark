@@ -10,10 +10,10 @@ func0000000000004042:
 
 func0000000000006310:
 	sext.w	a0, a0
+	minu	a1, a0, a1
+	sltiu	a0, a0, 2
 	snez	a1, a1
-	sltiu	a2, a0, 2
-	czero.eqz	a0, a1, a0
-	xori	a1, a2, 1
+	xori	a0, a0, 1
 	or	a0, a0, a1
 	ret
 

@@ -9,25 +9,22 @@ func000000000000318c:
 	ret
 
 func0000000000000421:
+	zext.b	a2, a2
 	zext.b	a1, a1
 	zext.b	a0, a0
-	zext.b	a2, a2
-	seqz	a2, a2
-	seqz	a1, a1
-	or	a1, a1, a2
+	minu	a1, a1, a2
+	minu	a0, a1, a0
 	seqz	a0, a0
-	or	a0, a0, a1
 	ret
 
 func0000000000003021:
 	zext.b	a1, a1
 	zext.b	a0, a0
 	zext.b	a2, a2
-	seqz	a1, a1
+	minu	a0, a1, a0
+	snez	a1, a2
 	seqz	a0, a0
-	snez	a2, a2
 	or	a0, a0, a1
-	or	a0, a0, a2
 	ret
 
 func00000000000010c4:
@@ -41,13 +38,12 @@ func00000000000010c4:
 	ret
 
 func0000000000000581:
-	zext.b	a1, a1
-	zext.b	a0, a0
 	zext.b	a2, a2
-	seqz	a2, a2
-	seqz	a0, a0
+	zext.b	a0, a0
+	zext.b	a1, a1
+	minu	a0, a2, a0
 	snez	a1, a1
-	or	a0, a0, a2
+	seqz	a0, a0
 	or	a0, a0, a1
 	ret
 

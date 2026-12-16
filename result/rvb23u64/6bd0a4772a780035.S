@@ -25,10 +25,10 @@ func000000000000002c:
 	ret
 
 func000000000000010c:
-	srli	a1, a1, 32
 	sext.w	a0, a0
-	snez	a1, a1
-	czero.eqz	a0, a1, a0
+	srli	a1, a1, 32
+	minu	a0, a0, a1
+	snez	a0, a0
 	xori	a0, a0, 5
 	ret
 

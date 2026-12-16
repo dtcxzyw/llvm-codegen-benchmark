@@ -1,8 +1,8 @@
 func0000000000000188:
-	slli	a2, a2, 48
-	snez	a2, a2
+	zext.h	a2, a2
 	srli	a1, a1, 56
-	czero.eqz	a1, a2, a1
+	minu	a1, a1, a2
+	snez	a1, a1
 	and	a0, a0, a1
 	ret
 
@@ -18,8 +18,8 @@ func0000000000000181:
 
 func000000000000018c:
 	andi	a2, a2, -7
+	minu	a1, a2, a1
 	snez	a1, a1
-	czero.eqz	a1, a1, a2
 	and	a0, a0, a1
 	ret
 

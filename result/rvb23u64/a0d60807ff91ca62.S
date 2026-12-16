@@ -13,9 +13,8 @@ func0000000000000181:
 
 func00000000000001f1:
 	slli	a1, a1, 2
+	minu	a0, a1, a0
 	seqz	a0, a0
-	seqz	a1, a1
-	or	a0, a0, a1
 	ret
 
 func00000000000001f8:
@@ -99,9 +98,8 @@ func00000000000000a6:
 
 func00000000000001e1:
 	slli	a1, a1, 2
+	minu	a0, a1, a0
 	seqz	a0, a0
-	seqz	a1, a1
-	or	a0, a0, a1
 	ret
 
 func000000000000008a:

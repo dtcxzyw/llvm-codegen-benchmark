@@ -16,9 +16,8 @@ func0000000000000188:
 func00000000000001a1:
 	srai	a1, a1, 32
 	srai	a0, a0, 32
-	seqz	a1, a1
+	minu	a0, a0, a1
 	seqz	a0, a0
-	or	a0, a0, a1
 	ret
 
 func00000000000001a8:
@@ -40,16 +39,14 @@ func00000000000000a8:
 func00000000000000a1:
 	srai	a1, a1, 32
 	srai	a0, a0, 32
-	seqz	a1, a1
+	minu	a0, a0, a1
 	seqz	a0, a0
-	or	a0, a0, a1
 	ret
 
 func0000000000000121:
 	srai	a1, a1, 32
 	srai	a0, a0, 32
-	seqz	a1, a1
+	minu	a0, a0, a1
 	seqz	a0, a0
-	or	a0, a0, a1
 	ret
 

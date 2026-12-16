@@ -119,10 +119,11 @@ func000000000000094a:
 	ret
 
 func0000000000000108:
-	sraiw	a1, a1, 24
-	snez	a1, a1
+	srliw	a1, a1, 24
+	slli	a1, a1, 24
 	srliw	a0, a0, 24
-	czero.eqz	a0, a1, a0
+	minu	a0, a0, a1
+	snez	a0, a0
 	ret
 
 func0000000000000181:
@@ -252,10 +253,10 @@ func000000000000028c:
 	ret
 
 func000000000000018c:
-	sext.w	a1, a1
 	sext.w	a0, a0
-	snez	a1, a1
-	czero.eqz	a0, a1, a0
+	sext.w	a1, a1
+	minu	a0, a0, a1
+	snez	a0, a0
 	ret
 
 func0000000000000106:

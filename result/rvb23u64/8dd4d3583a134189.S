@@ -1,6 +1,6 @@
 func0000000000006302:
-	snez	a2, a2
-	czero.eqz	a1, a2, a1
+	minu	a1, a1, a2
+	snez	a1, a1
 	seqz	a0, a0
 	or	a0, a0, a1
 	ret
@@ -73,9 +73,8 @@ func0000000000000842:
 	binvi	a2, a2, 56
 	xori	a1, a1, 767
 	or	a1, a1, a2
-	seqz	a1, a1
+	minu	a0, a1, a0
 	seqz	a0, a0
-	or	a0, a0, a1
 	ret
 
 func0000000000000b08:

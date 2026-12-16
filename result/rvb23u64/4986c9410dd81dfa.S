@@ -5,11 +5,12 @@ func0000000000000181:
 	ret
 
 func0000000000000021:
-	not	a1, a1
-	not	a0, a0
-	bexti	a1, a1, 23
-	bexti	a0, a0, 15
-	or	a0, a0, a1
+	lui	a2, 2048
+	lui	a3, 8
+	and	a1, a1, a2
+	and	a0, a0, a3
+	minu	a0, a0, a1
+	seqz	a0, a0
 	ret
 
 func000000000000018c:
@@ -39,11 +40,10 @@ func0000000000000318:
 func0000000000000034:
 	lui	a2, 16
 	addi	a2, a2, -16
-	slli	a1, a1, 48
+	zext.h	a1, a1
 	and	a0, a0, a2
-	seqz	a1, a1
+	minu	a0, a0, a1
 	seqz	a0, a0
-	or	a0, a0, a1
 	ret
 
 func000000000000028c:

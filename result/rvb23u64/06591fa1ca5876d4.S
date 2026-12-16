@@ -4,9 +4,9 @@ func000000000000002c:
 	ret
 
 func000000000000018c:
-	srli	a1, a1, 4
+	andi	a1, a1, 16
+	minu	a0, a1, a0
 	snez	a0, a0
-	and	a0, a0, a1
 	ret
 
 func0000000000000181:

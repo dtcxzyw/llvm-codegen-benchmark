@@ -39,9 +39,8 @@ func000000000000050c:
 func0000000000000048:
 	sub	a2, a2, a1
 	srli	a2, a2, 21
-	seqz	a1, a2
+	minu	a0, a2, a0
 	seqz	a0, a0
-	or	a0, a0, a1
 	ret
 
 func0000000000000208:

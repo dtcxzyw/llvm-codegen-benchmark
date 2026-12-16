@@ -8,11 +8,9 @@ func0000000000006046:
 	ret
 
 func0000000000000844:
-	seqz	a2, a2
+	minu	a1, a1, a2
 	sext.w	a0, a0
-	seqz	a1, a1
-	or	a1, a1, a2
 	sltiu	a0, a0, 120
-	and	a0, a0, a1
+	czero.nez	a0, a0, a1
 	ret
 

@@ -45,15 +45,14 @@ func000000000000054c:
 	ret
 
 func0000000000003184:
-	sext.w	a1, a1
-	sext.w	a0, a0
 	sext.w	a2, a2
+	sext.w	a0, a0
 	lui	a3, 4
-	snez	a2, a2
+	sext.w	a1, a1
 	addi	a3, a3, 1
-	czero.eqz	a1, a2, a1
+	minu	a1, a1, a2
 	sltu	a0, a0, a3
-	and	a0, a0, a1
+	czero.eqz	a0, a0, a1
 	ret
 
 func0000000000003154:
@@ -140,10 +139,10 @@ func000000000000282a:
 func0000000000003181:
 	sext.w	a2, a2
 	sext.w	a1, a1
-	snez	a2, a2
-	czero.eqz	a1, a2, a1
 	addiw	a0, a0, 1
-	czero.nez	a0, a1, a0
+	minu	a1, a1, a2
+	seqz	a0, a0
+	czero.eqz	a0, a0, a1
 	ret
 
 func00000000000010ca:
@@ -241,10 +240,10 @@ func0000000000003034:
 
 func000000000000318a:
 	sext.w	a2, a2
-	sext.w	a0, a0
 	sext.w	a1, a1
-	snez	a2, a2
-	czero.eqz	a1, a2, a1
+	sext.w	a0, a0
+	minu	a1, a1, a2
+	snez	a1, a1
 	slti	a0, a0, 24
 	andn	a0, a1, a0
 	ret

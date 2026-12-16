@@ -1,7 +1,7 @@
 func000000000000018c:
-	srli	a1, a1, 8
+	andi	a1, a1, 256
+	minu	a0, a0, a1
 	snez	a0, a0
-	and	a0, a0, a1
 	ret
 
 func0000000000000181:

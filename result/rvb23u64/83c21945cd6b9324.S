@@ -1,13 +1,13 @@
 func0000000000000021:
-	not	a1, a1
-	bexti	a1, a1, 36
+	bseti	a2, zero, 36
+	and	a1, a1, a2
+	minu	a0, a1, a0
 	seqz	a0, a0
-	or	a0, a0, a1
 	ret
 
 func000000000000002c:
-	srli	a1, a1, 2
+	andi	a1, a1, 4
+	minu	a0, a1, a0
 	snez	a0, a0
-	and	a0, a0, a1
 	ret
 

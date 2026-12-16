@@ -23,10 +23,11 @@ func0000000000000301:
 	ret
 
 func000000000000018c:
+	lui	a2, 16384
 	sext.w	a0, a0
-	srli	a1, a1, 26
+	and	a1, a1, a2
+	minu	a0, a1, a0
 	snez	a0, a0
-	and	a0, a0, a1
 	ret
 
 func0000000000000281:
@@ -50,8 +51,8 @@ func0000000000000098:
 func0000000000000198:
 	sext.w	a0, a0
 	andi	a1, a1, 28
+	minu	a0, a1, a0
 	snez	a0, a0
-	czero.eqz	a0, a0, a1
 	ret
 
 func0000000000000194:

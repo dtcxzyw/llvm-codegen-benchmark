@@ -1,8 +1,7 @@
 func0000000000003184:
-	snez	a2, a0
-	czero.eqz	a2, a2, a1
+	minu	a2, a1, a0
 	sltu	a0, a0, a1
-	and	a0, a0, a2
+	czero.eqz	a0, a0, a2
 	ret
 
 func0000000000003188:

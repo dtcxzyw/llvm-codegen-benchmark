@@ -5,11 +5,10 @@ func0000000000000004:
 	ret
 
 func0000000000000061:
+	zext.h	a1, a1
 	sext.w	a0, a0
-	slli	a1, a1, 48
-	seqz	a1, a1
+	minu	a0, a0, a1
 	seqz	a0, a0
-	or	a0, a0, a1
 	ret
 
 func0000000000000001:
@@ -25,18 +24,17 @@ func000000000000004a:
 	ret
 
 func0000000000000041:
+	zext.h	a1, a1
 	sext.w	a0, a0
-	slli	a1, a1, 48
-	seqz	a1, a1
+	minu	a0, a0, a1
 	seqz	a0, a0
-	or	a0, a0, a1
 	ret
 
 func000000000000006c:
-	slli	a1, a1, 48
+	zext.h	a1, a1
 	sext.w	a0, a0
-	snez	a1, a1
-	czero.eqz	a0, a1, a0
+	minu	a0, a0, a1
+	snez	a0, a0
 	ret
 
 func00000000000000f4:
@@ -80,10 +78,10 @@ func000000000000008a:
 	ret
 
 func000000000000004c:
-	slli	a1, a1, 48
+	zext.h	a1, a1
 	sext.w	a0, a0
-	snez	a1, a1
-	czero.eqz	a0, a1, a0
+	minu	a0, a0, a1
+	snez	a0, a0
 	ret
 
 func000000000000000a:

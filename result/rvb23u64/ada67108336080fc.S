@@ -61,10 +61,10 @@ func000000000000002c:
 	ret
 
 func0000000000000d8c:
-	slli	a1, a1, 48
 	sext.w	a0, a0
-	snez	a1, a1
-	czero.eqz	a0, a1, a0
+	zext.h	a1, a1
+	minu	a0, a0, a1
+	snez	a0, a0
 	ret
 
 func0000000000000281:
@@ -114,10 +114,10 @@ func0000000000000c8c:
 	ret
 
 func000000000000098c:
-	andi	a1, a1, 1535
 	sext.w	a0, a0
-	snez	a1, a1
-	czero.eqz	a0, a1, a0
+	andi	a1, a1, 1535
+	minu	a0, a0, a1
+	snez	a0, a0
 	ret
 
 func0000000000000984:

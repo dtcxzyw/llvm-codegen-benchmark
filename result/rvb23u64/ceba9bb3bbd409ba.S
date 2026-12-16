@@ -42,9 +42,8 @@ func0000000000000028:
 
 func000000000000018c:
 	sext.w	a1, a1
-	srli	a2, a2, 1
-	snez	a1, a1
-	and	a1, a1, a2
+	andi	a2, a2, 2
+	minu	a1, a2, a1
 	czero.nez	a0, a0, a1
 	ret
 

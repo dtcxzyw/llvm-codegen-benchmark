@@ -1,8 +1,8 @@
 func0000000000000821:
 	slli	a1, a1, 40
-	seqz	a1, a1
+	srli	a1, a1, 40
+	minu	a0, a0, a1
 	seqz	a0, a0
-	or	a0, a0, a1
 	ret
 
 func0000000000000d8c:

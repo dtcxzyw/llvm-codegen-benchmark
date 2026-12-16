@@ -59,16 +59,16 @@ func0000000000001021:
 	ret
 
 func0000000000003184:
-	snez	a2, a2
-	czero.eqz	a1, a2, a1
+	minu	a1, a1, a2
 	srli	a0, a0, 32
-	czero.nez	a0, a1, a0
+	seqz	a0, a0
+	czero.eqz	a0, a0, a1
 	ret
 
 func0000000000003181:
-	snez	a2, a2
-	czero.eqz	a1, a2, a1
-	czero.nez	a0, a1, a0
+	minu	a1, a1, a2
+	seqz	a0, a0
+	czero.eqz	a0, a0, a1
 	ret
 
 func0000000000000594:
@@ -86,9 +86,9 @@ func000000000000048c:
 
 func000000000000058c:
 	addi	a2, a2, -2
-	snez	a0, a0
-	czero.eqz	a0, a0, a1
-	czero.nez	a0, a0, a2
+	seqz	a2, a2
+	minu	a0, a1, a0
+	czero.eqz	a0, a2, a0
 	ret
 
 func0000000000000494:

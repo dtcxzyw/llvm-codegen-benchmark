@@ -26,9 +26,8 @@ func000000000000018c:
 func0000000000000021:
 	sext.w	a1, a1
 	andi	a2, a2, 16
-	seqz	a2, a2
+	minu	a1, a2, a1
 	seqz	a1, a1
-	or	a1, a1, a2
 	or	a0, a0, a1
 	ret
 
@@ -67,13 +66,12 @@ func0000000000000141:
 
 func0000000000000034:
 	lui	a3, 16
-	sext.w	a1, a1
 	addi	a3, a3, -16
+	sext.w	a1, a1
 	and	a2, a2, a3
+	minu	a1, a2, a1
 	seqz	a1, a1
-	seqz	a2, a2
 	or	a0, a0, a1
-	or	a0, a0, a2
 	ret
 
 func000000000000008c:
