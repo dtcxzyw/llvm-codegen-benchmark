@@ -24,9 +24,7 @@ func0000000000000061:
 	li	a0, 35
 	ret
 .LBB2_2:
-	li	a0, -1
-	slli	a0, a0, 32
-	add	a0, a0, a1
-	srai	a0, a0, 32
+	srai	a0, a1, 32
+	addi	a0, a0, -1
 	ret
 

@@ -1,11 +1,10 @@
 	.att_syntax
 	.prefalign	4, .Lfunc_end0, nop
 func00000000000001e6:
-	movabsq	$-4294967296, %rax
-	addq	%rsi, %rax
-	sarq	$32, %rax
+	sarq	$32, %rsi
+	decq	%rsi
 	incq	%rdi
-	cmpq	%rax, %rdi
+	cmpq	%rsi, %rdi
 	setl	%al
 	retq
 
@@ -61,11 +60,10 @@ func00000000000000e6:
 
 	.prefalign	4, .Lfunc_end6, nop
 func00000000000001a1:
-	movabsq	$-4294967296, %rax
-	addq	%rsi, %rax
-	sarq	$32, %rax
+	sarq	$32, %rsi
+	decq	%rsi
 	incq	%rdi
-	cmpq	%rax, %rdi
+	cmpq	%rsi, %rdi
 	sete	%al
 	retq
 

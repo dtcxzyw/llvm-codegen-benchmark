@@ -32,9 +32,8 @@ func0000000000000061:
 
 func000000000000002b:
 	add	x8, x0, x1
-	lsl	x8, x8, #3
-	sub	x8, x8, #8
-	asr	x0, x8, #3
+	sbfx	x8, x8, #0, #61
+	sub	x0, x8, #1
 	ret
 
 func0000000000000000:

@@ -44,13 +44,12 @@ func0000000000000000:
 	retq
 
 .LCPI4_0:
-	.quad	8
-.LCPI4_1:
 	.quad	1
 	.prefalign	4, .Lfunc_end4, nop
 func000000000000000e:
-	vpaddq	.LCPI4_0(%rip){1to4}, %ymm0, %ymm0
 	vpsrlq	$3, %ymm0, %ymm0
-	vpmaxuq	.LCPI4_1(%rip){1to4}, %ymm0, %ymm0
+	vpcmpeqd	%ymm1, %ymm1, %ymm1
+	vpsubq	%ymm1, %ymm0, %ymm0
+	vpmaxuq	.LCPI4_0(%rip){1to4}, %ymm0, %ymm0
 	retq
 

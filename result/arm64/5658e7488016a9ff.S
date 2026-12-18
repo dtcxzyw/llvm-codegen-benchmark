@@ -35,9 +35,10 @@ func0000000000000054:
 
 func00000000000000c8:
 	mov	w8, w1
-	add	x8, x8, #64
-	cmp	x0, x8, lsr #6
-	cset	w0, lo
+	lsr	x8, x8, #6
+	add	x8, x8, #1
+	cmp	x8, x0
+	cset	w0, hi
 	ret
 
 func0000000000000148:
@@ -49,16 +50,18 @@ func0000000000000148:
 
 func00000000000000c5:
 	mov	w8, w1
-	add	x8, x8, #32
-	cmp	x0, x8, lsr #5
-	cset	w0, hs
+	lsr	x8, x8, #5
+	add	x8, x8, #1
+	cmp	x8, x0
+	cset	w0, ls
 	ret
 
 func00000000000000c4:
 	mov	w8, w1
-	add	x8, x8, #32
-	cmp	x0, x8, lsr #5
-	cset	w0, hi
+	lsr	x8, x8, #5
+	add	x8, x8, #1
+	cmp	x8, x0
+	cset	w0, lo
 	ret
 
 func0000000000000154:

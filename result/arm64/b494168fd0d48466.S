@@ -18,11 +18,8 @@ func0000000000000060:
 	ret
 
 func0000000000000073:
-	mov	x8, #17179803648
-	movk	x8, #53244
-	add	x8, x0, x8
-	lsr	x8, x8, #2
-	add	w0, w8, #1
+	mov	w8, #-3072
+	add	x0, x8, x0, lsr #2
 	ret
 
 func0000000000000018:

@@ -28,9 +28,8 @@ func000000000000000a:
 	ret
 
 func000000000000000b:
-	lsl	x8, x0, #3
-	sub	x8, x8, #8
-	asr	x0, x8, #3
+	sbfx	x8, x0, #0, #61
+	sub	x0, x8, #1
 	ret
 
 func0000000000000005:

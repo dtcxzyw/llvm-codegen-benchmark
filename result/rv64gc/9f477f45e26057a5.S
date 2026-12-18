@@ -1,9 +1,7 @@
 func00000000000001d2:
-	li	a3, -3
-	slli	a3, a3, 32
-	add	a2, a2, a3
-	sltiu	a1, a1, 4
 	srai	a2, a2, 32
+	sltiu	a1, a1, 4
+	addi	a2, a2, -3
 	addi	a1, a1, -1
 	and	a1, a1, a2
 	slli	a1, a1, 3
@@ -17,10 +15,8 @@ func0000000000000186:
 	add	a0, a0, a1
 	ret
 .LBB1_2:
-	li	a1, -1
-	slli	a1, a1, 32
-	add	a1, a1, a2
-	srai	a1, a1, 32
+	srai	a1, a2, 32
+	addi	a1, a1, -1
 	slli	a1, a1, 2
 	add	a0, a0, a1
 	ret

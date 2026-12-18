@@ -22,9 +22,8 @@ func0000000000000050:
 
 func0000000000000078:
 	mul	a0, a0, a1
-	lui	a1, 8
-	add	a0, a0, a1
 	srli	a0, a0, 15
+	addi	a0, a0, 1
 	ret
 
 func0000000000000052:

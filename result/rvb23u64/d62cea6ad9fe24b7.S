@@ -1,8 +1,7 @@
 func0000000000000037:
-	addi	a1, a1, 8
 	srliw	a1, a1, 3
 	andi	a0, a0, 1
-	addi	a1, a1, -7
+	addi	a1, a1, -6
 	czero.nez	a0, a1, a0
 	addi	a0, a0, 8
 	ret

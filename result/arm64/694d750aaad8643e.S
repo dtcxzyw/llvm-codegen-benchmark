@@ -1,9 +1,9 @@
 func000000000000001d:
-	add	x8, x0, #80
+	lsr	x8, x0, #4
 	mov	x9, #-3689348814741910324
-	lsr	x8, x8, #4
+	mov	x10, #1
 	movk	x9, #52429
-	mul	x8, x8, x9
+	madd	x8, x8, x9, x10
 	clz	x0, x8
 	ret
 

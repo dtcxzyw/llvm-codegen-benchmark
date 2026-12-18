@@ -11,9 +11,8 @@ func0000000000000005:
 func000000000000006d:
 	vsetivli	zero, 4, e64, m2, ta, ma
 	vsll.vi	v8, v8, 3
-	vadd.vi	v8, v8, -8
 	vsra.vi	v8, v8, 3
-	vadd.vi	v8, v8, -5
+	vadd.vi	v8, v8, -6
 	ret
 
 func000000000000002d:

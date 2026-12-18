@@ -9,9 +9,8 @@ func000000000000001a:
 	ret
 
 func000000000000001b:
-	slli.uw	a0, a0, 3
-	addi	a0, a0, -8
-	srai	a0, a0, 3
+	zext.w	a0, a0
+	addi	a0, a0, -1
 	ret
 
 func0000000000000001:

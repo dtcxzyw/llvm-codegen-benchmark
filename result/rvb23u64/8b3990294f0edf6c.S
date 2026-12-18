@@ -57,11 +57,9 @@ func0000000000000014:
 	ret
 
 func000000000000001f:
-	lui	a2, 5
-	add	a0, a0, a1
-	addi	a1, a2, 1792
 	add	a0, a0, a1
 	srliw	a0, a0, 8
+	addi	a0, a0, 87
 	ret
 
 func000000000000001a:

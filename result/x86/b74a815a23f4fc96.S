@@ -41,10 +41,10 @@ func0000000000000001:
 
 	.prefalign	4, .Lfunc_end4, nop
 func00000000000001c1:
-	addq	$8, %rsi
 	shrq	$3, %rsi
-	cmpq	$1, %rsi
-	adcq	$0, %rsi
+	leaq	1(%rsi), %rax
+	cmpq	$1, %rax
+	adcq	$1, %rsi
 	cmpq	%rsi, %rdi
 	sete	%al
 	retq

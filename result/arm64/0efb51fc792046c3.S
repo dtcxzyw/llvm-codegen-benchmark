@@ -17,8 +17,8 @@ func0000000000000005:
 	ret
 
 func000000000000000d:
-	sub	w8, w0, #2
-	asr	w8, w8, #1
-	sbfiz	x0, x8, #3, #32
+	asr	w8, w0, #1
+	sbfiz	x8, x8, #3, #32
+	sub	x0, x8, #8
 	ret
 

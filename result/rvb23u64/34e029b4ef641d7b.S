@@ -9,11 +9,9 @@ func0000000000000001:
 	ret
 
 func0000000000000003:
-	li	a2, -3
-	slli	a2, a2, 32
-	add	a1, a1, a2
-	andi	a0, a0, 1
 	srai	a1, a1, 32
+	andi	a0, a0, 1
+	addi	a1, a1, -3
 	czero.nez	a0, a1, a0
 	ret
 

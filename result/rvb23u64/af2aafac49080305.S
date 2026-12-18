@@ -16,8 +16,7 @@ func0000000000000000:
 	ret
 
 func00000000000000db:
-	addi	a0, a0, 64
 	srli	a0, a0, 6
-	addiw	a0, a0, -1
+	sext.w	a0, a0
 	ret
 

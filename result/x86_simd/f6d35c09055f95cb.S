@@ -1,12 +1,10 @@
 	.att_syntax
-.LCPI0_0:
-	.quad	-4294967296
 	.prefalign	4, .Lfunc_end0, nop
 func00000000000001e6:
 	vpsllq	$32, %ymm1, %ymm1
-	vpaddq	.LCPI0_0(%rip){1to4}, %ymm1, %ymm1
 	vpsraq	$32, %ymm1, %ymm1
 	vpcmpeqd	%ymm2, %ymm2, %ymm2
+	vpaddq	%ymm2, %ymm1, %ymm1
 	vpsubq	%ymm2, %ymm0, %ymm0
 	vpcmpgtq	%ymm0, %ymm1, %k0
 	vpmovm2d	%k0, %xmm0
@@ -84,14 +82,12 @@ func00000000000000e6:
 	vzeroupper
 	retq
 
-.LCPI6_0:
-	.quad	-4294967296
 	.prefalign	4, .Lfunc_end6, nop
 func00000000000001a1:
 	vpsllq	$32, %ymm1, %ymm1
-	vpaddq	.LCPI6_0(%rip){1to4}, %ymm1, %ymm1
 	vpsraq	$32, %ymm1, %ymm1
 	vpcmpeqd	%ymm2, %ymm2, %ymm2
+	vpaddq	%ymm2, %ymm1, %ymm1
 	vpsubq	%ymm2, %ymm0, %ymm0
 	vpcmpeqq	%ymm1, %ymm0, %k0
 	vpmovm2d	%k0, %xmm0

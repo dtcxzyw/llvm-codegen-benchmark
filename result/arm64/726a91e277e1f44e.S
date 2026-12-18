@@ -1,7 +1,7 @@
 func0000000000000006:
 	and	x8, x0, x1
-	add	x8, x8, #64
-	lsr	x0, x8, #6
+	lsr	x8, x8, #6
+	add	x0, x8, #1
 	ret
 
 func0000000000000000:

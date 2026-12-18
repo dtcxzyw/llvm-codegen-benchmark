@@ -16,10 +16,8 @@ func0000000000000028:
 	ret
 
 func0000000000000061:
-	bseti	a2, zero, 32
-	sub	a1, a1, a2
 	srai	a1, a1, 32
-	addi	a1, a1, -35
+	addi	a1, a1, -36
 	czero.eqz	a0, a1, a0
 	addi	a0, a0, 35
 	ret

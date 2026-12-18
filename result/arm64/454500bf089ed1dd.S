@@ -6,10 +6,9 @@ func0000000000000000:
 	ret
 
 func0000000000000006:
-	add	w8, w2, #2
+	lsr	w8, w2, #1
 	tst	w0, #0x1
-	lsr	w8, w8, #1
-	csel	w0, w1, w8, ne
+	csinc	w0, w1, w8, ne
 	ret
 
 func0000000000000007:

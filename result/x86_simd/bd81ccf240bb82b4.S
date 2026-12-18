@@ -85,15 +85,14 @@ func000000000000000b:
 	retq
 
 .LCPI5_0:
-	.quad	32768
-.LCPI5_1:
 	.long	4294967294
 	.prefalign	4, .Lfunc_end5, nop
 func0000000000000018:
-	vpaddq	.LCPI5_0(%rip){1to4}, %ymm0, %ymm0
 	vpsrlq	$15, %ymm0, %ymm0
 	vpmovqd	%ymm0, %xmm0
-	vpandd	.LCPI5_1(%rip){1to4}, %xmm0, %xmm0
+	vpcmpeqd	%xmm1, %xmm1, %xmm1
+	vpsubd	%xmm1, %xmm0, %xmm0
+	vpandd	.LCPI5_0(%rip){1to4}, %xmm0, %xmm0
 	vzeroupper
 	retq
 

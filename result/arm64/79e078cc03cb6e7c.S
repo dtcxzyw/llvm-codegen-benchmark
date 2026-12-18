@@ -1,8 +1,7 @@
 func000000000000000e:
-	mov	x8, #12884901888
+	asr	x8, x2, #32
 	tst	w1, #0x1
-	sub	x8, x2, x8
-	asr	x8, x8, #32
+	sub	x8, x8, #3
 	csel	x8, xzr, x8, ne
 	add	x0, x0, x8, lsl #3
 	ret

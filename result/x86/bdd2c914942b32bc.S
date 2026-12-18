@@ -21,8 +21,8 @@ func00000000000000c1:
 func00000000000000d4:
 	movabsq	$4503599627366400, %rax
 	andq	%rsi, %rax
-	addq	$4096, %rax
 	shrq	$12, %rax
+	incq	%rax
 	cmpq	%rax, %rdi
 	setb	%al
 	retq

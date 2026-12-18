@@ -12,9 +12,6 @@ func0000000000000000:
 	ret
 
 func00000000000000db:
-	mov	w8, #-1
-	add	x9, x0, #64
-	add	x8, x8, x9, lsr #6
-	mov	w0, w8
+	ubfx	x0, x0, #6, #32
 	ret
 

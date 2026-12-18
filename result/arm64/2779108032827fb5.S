@@ -1,7 +1,6 @@
 func000000000000000b:
-	sbfiz	x8, x0, #3, #32
-	sub	x8, x8, #8
-	asr	x0, x8, #3
+	sxtw	x8, w0
+	sub	x0, x8, #1
 	ret
 
 func000000000000000a:

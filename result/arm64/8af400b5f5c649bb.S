@@ -65,9 +65,10 @@ func000000000000000a:
 	ret
 
 func00000000000000d8:
-	add	w8, w1, #8
-	cmp	w0, w8, lsr #3
-	cset	w0, lo
+	lsr	w8, w1, #3
+	add	w8, w8, #1
+	cmp	w8, w0
+	cset	w0, hi
 	ret
 
 func00000000000000c1:
@@ -131,9 +132,10 @@ func0000000000000028:
 	ret
 
 func00000000000000c5:
-	add	w8, w1, #8
-	cmp	w0, w8, lsr #3
-	cset	w0, hs
+	lsr	w8, w1, #3
+	add	w8, w8, #1
+	cmp	w8, w0
+	cset	w0, ls
 	ret
 
 func0000000000000061:

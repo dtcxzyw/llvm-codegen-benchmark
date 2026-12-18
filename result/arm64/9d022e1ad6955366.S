@@ -7,11 +7,11 @@ func0000000000000000:
 	ret
 
 func000000000000000c:
-	add	w9, w0, #8
+	lsr	w9, w0, #3
 	mov	w8, #7
-	lsr	w9, w9, #3
-	cmp	w9, #7
-	csel	w0, w9, w8, lo
+	add	w10, w9, #1
+	cmp	w10, #7
+	csinc	w0, w8, w9, hs
 	ret
 
 func0000000000000006:

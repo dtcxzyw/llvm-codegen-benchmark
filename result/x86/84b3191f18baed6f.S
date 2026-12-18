@@ -21,9 +21,8 @@ func0000000000000028:
 
 	.prefalign	4, .Lfunc_end2, nop
 func0000000000000061:
-	movabsq	$-4294967296, %rcx
-	addq	%rsi, %rcx
-	sarq	$32, %rcx
+	sarq	$32, %rsi
+	leaq	-1(%rsi), %rcx
 	testq	%rdi, %rdi
 	movl	$35, %eax
 	cmovneq	%rcx, %rax

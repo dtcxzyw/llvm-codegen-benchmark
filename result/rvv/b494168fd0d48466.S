@@ -31,13 +31,14 @@ func0000000000000060:
 	ret
 
 func0000000000000073:
+	vsetivli	zero, 4, e64, m2, ta, ma
+	vsrl.vi	v8, v8, 2
 	lui	a0, 1045503
 	slli	a0, a0, 20
-	srli	a0, a0, 30
-	vsetivli	zero, 4, e64, m2, ta, ma
+	srli	a0, a0, 32
 	vadd.vx	v8, v8, a0
 	vsetvli	zero, zero, e32, m1, ta, ma
-	vnsrl.wi	v10, v8, 2
+	vnsrl.wi	v10, v8, 0
 	vadd.vi	v8, v10, 1
 	ret
 

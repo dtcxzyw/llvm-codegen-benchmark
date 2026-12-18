@@ -8,10 +8,9 @@ func000000000000001e:
 
 func000000000000003e:
 	srai	a1, a1, 29
-	addi	a1, a1, -8
 	sh2add	a1, a1, a1
 	add	a0, a0, a1
-	addi	a0, a0, 16
+	addi	a0, a0, -24
 	ret
 
 func0000000000000012:

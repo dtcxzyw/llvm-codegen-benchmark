@@ -89,8 +89,8 @@ func000000000000000a:
 
 	.prefalign	4, .Lfunc_end11, nop
 func00000000000000d8:
-	addl	$8, %esi
 	shrl	$3, %esi
+	incl	%esi
 	cmpl	%edi, %esi
 	seta	%al
 	retq
@@ -177,8 +177,8 @@ func0000000000000028:
 
 	.prefalign	4, .Lfunc_end22, nop
 func00000000000000c5:
-	addl	$8, %esi
 	shrl	$3, %esi
+	incl	%esi
 	cmpl	%edi, %esi
 	setbe	%al
 	retq

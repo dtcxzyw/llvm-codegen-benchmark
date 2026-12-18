@@ -17,10 +17,11 @@ func0000000000000001:
 	ret
 
 func0000000000000004:
-	lui	a1, 16
-	addi	a1, a1, -10
+	lui	a1, 8
+	srli	a0, a0, 1
+	addi	a1, a1, -5
 	add	a0, a0, a1
-	slli	a0, a0, 48
+	slli	a0, a0, 49
 	srli	a0, a0, 49
 	ret
 

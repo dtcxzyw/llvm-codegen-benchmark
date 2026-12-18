@@ -71,10 +71,9 @@ func0000000000000019:
 
 	.prefalign	4, .Lfunc_end10, nop
 func000000000000001f:
-	movabsq	$17179856892, %rax
+	shrq	$2, %rdi
+	movl	$4294964224, %eax
 	addq	%rdi, %rax
-	shrq	$2, %rax
-	incq	%rax
 	retq
 
 	.prefalign	4, .Lfunc_end11, nop

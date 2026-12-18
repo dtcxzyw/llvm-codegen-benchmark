@@ -9,9 +9,9 @@ func0000000000000005:
 
 	.prefalign	4, .Lfunc_end1, nop
 func000000000000000d:
-	leaq	-2(%rdi), %rax
-	sarq	%rax
-	negq	%rax
+	sarq	%rdi
+	movl	$1, %eax
+	subq	%rdi, %rax
 	retq
 
 	.prefalign	4, .Lfunc_end2, nop

@@ -1,9 +1,8 @@
 func000000000000006a:
-	bseti	a0, zero, 32
-	vsetivli	zero, 4, e64, m2, ta, ma
-	vsub.vx	v10, v10, a0
 	li	a0, 32
+	vsetivli	zero, 4, e64, m2, ta, ma
 	vsra.vx	v10, v10, a0
+	vadd.vi	v10, v10, -1
 	vsext.vf2	v12, v8
 	vmslt.vv	v0, v12, v10
 	ret

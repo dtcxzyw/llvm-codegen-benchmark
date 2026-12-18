@@ -22,12 +22,10 @@ func000000000000001b:
 	ret
 
 func000000000000001f:
-	lui	a1, 1045503
-	slli	a1, a1, 20
-	srli	a1, a1, 30
-	add	a0, a0, a1
+	li	a1, -3
 	srli	a0, a0, 2
-	addi	a0, a0, 1
+	slli	a1, a1, 10
+	add.uw	a0, a1, a0
 	zext.w	a0, a0
 	ret
 

@@ -61,12 +61,11 @@ func0000000000000019:
 	ret
 
 func000000000000001f:
-	lui	a1, 1045503
-	slli	a1, a1, 20
-	srli	a1, a1, 30
-	add	a0, a0, a1
+	lui	a1, 1024
+	addi	a1, a1, -3
 	srli	a0, a0, 2
-	addi	a0, a0, 1
+	slli	a1, a1, 10
+	add	a0, a0, a1
 	ret
 
 func000000000000000a:

@@ -1,7 +1,6 @@
 func0000000000000035:
-	add	w8, w0, #1984
-	lsr	w8, w8, #6
-	orr	w0, w8, #0xffffff80
+	lsr	w8, w0, #6
+	sub	w0, w8, #97
 	ret
 
 func0000000000000037:

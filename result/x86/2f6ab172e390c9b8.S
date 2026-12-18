@@ -35,9 +35,10 @@ func0000000000000061:
 
 	.prefalign	4, .Lfunc_end5, nop
 func000000000000002b:
-	addq	%rsi, %rdi
-	leaq	-8(,%rdi,8), %rax
+	leaq	(%rdi,%rsi), %rax
+	shlq	$3, %rax
 	sarq	$3, %rax
+	decq	%rax
 	retq
 
 	.prefalign	4, .Lfunc_end6, nop

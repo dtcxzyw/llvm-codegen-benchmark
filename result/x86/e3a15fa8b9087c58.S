@@ -8,10 +8,8 @@ func000000000000001b:
 
 	.prefalign	4, .Lfunc_end1, nop
 func0000000000000018:
-	movl	%edi, %ecx
-	movabsq	$17179869172, %rax
-	addq	%rcx, %rax
-	shrq	$2, %rax
+	shrl	$2, %edi
+	leal	-3(%rdi), %eax
 	retq
 
 	.prefalign	4, .Lfunc_end2, nop

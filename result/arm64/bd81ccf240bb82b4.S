@@ -34,8 +34,8 @@ func000000000000000b:
 	ret
 
 func0000000000000018:
-	add	x8, x0, #8, lsl #12
-	lsr	x8, x8, #15
+	lsr	x8, x0, #15
+	add	w8, w8, #1
 	and	w0, w8, #0xfffffffe
 	ret
 

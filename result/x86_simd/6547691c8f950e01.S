@@ -28,13 +28,12 @@ func000000000000000a:
 	vpsrld	$3, %ymm0, %ymm0
 	retq
 
-.LCPI3_0:
-	.long	2
 	.prefalign	4, .Lfunc_end3, nop
 func000000000000003e:
 	vpmovzxbd	%xmm1, %ymm1
 	vpaddd	%ymm0, %ymm1, %ymm0
-	vpaddd	.LCPI3_0(%rip){1to8}, %ymm0, %ymm0
 	vpsrld	$1, %ymm0, %ymm0
+	vpcmpeqd	%ymm1, %ymm1, %ymm1
+	vpsubd	%ymm1, %ymm0, %ymm0
 	retq
 

@@ -5,10 +5,9 @@ func000000000000001b:
 	ret
 
 func0000000000000018:
-	bseti	a1, zero, 34
-	addi	a1, a1, -12
-	add.uw	a0, a0, a1
-	srli	a0, a0, 2
+	li	a1, -3
+	srliw	a0, a0, 2
+	add.uw	a0, a1, a0
 	ret
 
 func0000000000000038:

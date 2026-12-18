@@ -10,8 +10,8 @@ func0000000000000006:
 
 	.prefalign	4, .Lfunc_end1, nop
 func0000000000000026:
-	addl	$-2, %edx
 	sarl	%edx
+	decl	%edx
 	imull	%esi, %edx
 	movslq	%edx, %rax
 	leaq	(%rdi,%rax,8), %rax

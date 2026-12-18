@@ -5,10 +5,8 @@ func0000000000000005:
 	ret
 
 func000000000000006d:
-	lsl	x8, x0, #3
-	sub	x8, x8, #8
-	asr	x8, x8, #3
-	sub	x0, x8, #5
+	sbfx	x8, x0, #0, #61
+	sub	x0, x8, #6
 	ret
 
 func000000000000002d:

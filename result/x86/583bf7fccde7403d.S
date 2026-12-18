@@ -90,9 +90,8 @@ func0000000000000009:
 
 	.prefalign	4, .Lfunc_end13, nop
 func0000000000000013:
-	leal	16(%rdi), %eax
-	shrl	$4, %eax
-	incl	%eax
+	shrl	$4, %edi
+	leal	2(%rdi), %eax
 	retq
 
 	.prefalign	4, .Lfunc_end14, nop

@@ -63,10 +63,9 @@ func000000000000002a:
 
 	.prefalign	4, .Lfunc_end7, nop
 func000000000000006a:
-	movabsq	$-4294967296, %rax
-	addq	%rsi, %rax
-	sarq	$32, %rax
-	cmpq	%rdi, %rax
+	sarq	$32, %rsi
+	decq	%rsi
+	cmpq	%rdi, %rsi
 	setg	%al
 	retq
 

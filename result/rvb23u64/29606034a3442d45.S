@@ -39,11 +39,8 @@ func0000000000000081:
 	ret
 
 func0000000000000308:
-	bseti	a1, zero, 34
-	addi	a1, a1, -12
-	add	a0, a0, a1
 	srli	a0, a0, 2
-	sext.w	a0, a0
+	addiw	a0, a0, -3
 	sltiu	a0, a0, 6
 	xori	a0, a0, 1
 	ret

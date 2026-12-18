@@ -1,11 +1,9 @@
 	.att_syntax
 	.prefalign	4, .Lfunc_end0, nop
 func0000000000000308:
-	movl	%edi, %eax
-	movabsq	$17179869172, %rcx
-	addq	%rax, %rcx
-	shrq	$2, %rcx
-	cmpl	$6, %ecx
+	shrl	$2, %edi
+	addl	$-3, %edi
+	cmpl	$6, %edi
 	setae	%al
 	retq
 

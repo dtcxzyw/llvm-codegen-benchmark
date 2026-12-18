@@ -16,10 +16,8 @@ func0000000000000003:
 	ret
 
 func000000000000001c:
-	bseti	a2, zero, 36
-	addi	a2, a2, -336
-	sh2add	a1, a1, a2
-	srli	a1, a1, 4
+	srli	a1, a1, 2
+	addi	a1, a1, -21
 	slli.uw	a1, a1, 4
 	sh2add	a1, a1, a1
 	add	a0, a0, a1

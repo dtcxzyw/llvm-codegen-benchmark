@@ -5,8 +5,8 @@ func0000000000000005:
 	ret
 
 func000000000000000d:
-	sub	x8, x0, #2
-	neg	x0, x8, asr #1
+	mov	w8, #1
+	sub	x0, x8, x0, asr #1
 	ret
 
 func0000000000000001:

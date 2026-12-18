@@ -8,11 +8,9 @@ func0000000000000002:
 	ret
 
 func0000000000000003:
-	li	a0, -2
-	csrwi	vxrm, 2
-	vsetivli	zero, 4, e32, m1, ta, ma
-	vaadd.vx	v10, v8, a0
-	vsetvli	zero, zero, e64, m2, ta, ma
-	vsext.vf2	v8, v10
+	vsetivli	zero, 4, e64, m2, ta, ma
+	vsext.vf2	v10, v8
+	vsra.vi	v8, v10, 1
+	vadd.vi	v8, v8, -1
 	ret
 

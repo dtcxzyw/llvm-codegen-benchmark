@@ -5,10 +5,9 @@ func000000000000001b:
 	ret
 
 func0000000000000018:
-	mov	x8, #17179803648
-	movk	x8, #65524
-	add	x8, x8, w0, uxtw
-	lsr	x0, x8, #2
+	mov	w8, #-3
+	mov	w9, w0
+	add	x0, x8, x9, lsr #2
 	ret
 
 func0000000000000038:

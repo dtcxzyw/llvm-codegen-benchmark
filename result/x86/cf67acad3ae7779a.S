@@ -9,7 +9,7 @@ func0000000000000002:
 	.prefalign	4, .Lfunc_end1, nop
 func0000000000000003:
 	movslq	%edi, %rax
-	addq	$-2, %rax
 	sarq	%rax
+	decq	%rax
 	retq
 

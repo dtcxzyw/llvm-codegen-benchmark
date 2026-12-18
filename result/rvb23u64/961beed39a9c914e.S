@@ -15,9 +15,8 @@ func0000000000000001:
 	ret
 
 func0000000000000007:
-	lui	a1, 1048496
-	add	a0, a0, a1
 	sraiw	a0, a0, 16
+	addi	a0, a0, -5
 	ret
 
 func0000000000000000:

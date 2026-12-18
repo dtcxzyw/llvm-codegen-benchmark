@@ -9,10 +9,9 @@ func0000000000000019:
 
 	.prefalign	4, .Lfunc_end1, nop
 func000000000000001b:
-	movl	%esi, %eax
-	addq	$64, %rax
-	shrq	$6, %rax
-	subq	%rdi, %rax
+	shrl	$6, %esi
+	subq	%rdi, %rsi
+	leaq	1(%rsi), %rax
 	retq
 
 	.prefalign	4, .Lfunc_end2, nop

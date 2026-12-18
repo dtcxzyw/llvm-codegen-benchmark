@@ -24,11 +24,11 @@ func0000000000000001:
 	retq
 
 .LCPI3_0:
-	.long	4294639616
+	.long	4294967291
 	.prefalign	4, .Lfunc_end3, nop
 func0000000000000007:
-	vpaddd	.LCPI3_0(%rip){1to8}, %ymm0, %ymm0
 	vpsrad	$16, %ymm0, %ymm0
+	vpaddd	.LCPI3_0(%rip){1to8}, %ymm0, %ymm0
 	retq
 
 .LCPI4_0:

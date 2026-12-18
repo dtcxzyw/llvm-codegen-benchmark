@@ -84,13 +84,13 @@ func0000000000000261:
 	retq
 
 .LCPI3_0:
-	.long	65522
+	.long	32761
 .LCPI3_1:
 	.long	32767
 	.prefalign	4, .Lfunc_end3, nop
 func0000000000000361:
-	vpaddd	.LCPI3_0(%rip){1to8}, %ymm1, %ymm1
 	vpsrld	$1, %ymm1, %ymm1
+	vpaddd	.LCPI3_0(%rip){1to8}, %ymm1, %ymm1
 	vpandd	.LCPI3_1(%rip){1to8}, %ymm1, %ymm1
 	vpcmpeqd	%ymm2, %ymm2, %ymm2
 	vpsubd	%ymm2, %ymm0, %ymm0

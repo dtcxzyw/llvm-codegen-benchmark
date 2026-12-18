@@ -23,11 +23,9 @@ func0000000000000041:
 
 	.prefalign	4, .Lfunc_end2, nop
 func00000000000003c1:
-	addq	$80, %rsi
 	shrq	$4, %rsi
 	movabsq	$-3689348814741910323, %rax
 	imulq	%rsi, %rax
-	incq	%rdi
 	cmpq	%rax, %rdi
 	sete	%al
 	retq

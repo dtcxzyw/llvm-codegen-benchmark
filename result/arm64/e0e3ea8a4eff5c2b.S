@@ -6,12 +6,11 @@ func0000000000000010:
 	ret
 
 func000000000000003a:
-	mov	x8, #-4294967296
+	asr	x8, x2, #32
 	mov	w9, #40
-	add	x8, x2, x8
-	asr	x8, x8, #32
 	smaddl	x8, w8, w9, x1
-	madd	x0, x0, x9, x8
+	madd	x8, x0, x9, x8
+	sub	x0, x8, #40
 	ret
 
 func0000000000000018:

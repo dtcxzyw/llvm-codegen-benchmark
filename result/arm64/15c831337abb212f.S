@@ -7,9 +7,9 @@ func0000000000000019:
 
 func000000000000001b:
 	mov	w8, w1
-	add	x8, x8, #64
 	lsr	x8, x8, #6
-	sub	x0, x8, x0
+	sub	x8, x8, x0
+	add	x0, x8, #1
 	ret
 
 func0000000000000018:

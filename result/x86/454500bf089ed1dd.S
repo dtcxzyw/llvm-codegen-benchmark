@@ -9,8 +9,8 @@ func0000000000000000:
 
 	.prefalign	4, .Lfunc_end1, nop
 func0000000000000006:
-	leal	2(%rdx), %eax
-	shrl	%eax
+	shrl	%edx
+	leal	1(%rdx), %eax
 	testb	$1, %dil
 	cmovnel	%esi, %eax
 	retq

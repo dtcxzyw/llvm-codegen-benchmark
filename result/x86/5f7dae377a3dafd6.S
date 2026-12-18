@@ -1,11 +1,9 @@
 	.att_syntax
 	.prefalign	4, .Lfunc_end0, nop
 func000000000000007c:
-	movabsq	$17179856892, %rax
-	addq	%rsi, %rax
-	shrq	$2, %rax
-	incl	%eax
-	leaq	(%rdi,%rax,4), %rax
+	shrq	$2, %rsi
+	addl	$-3072, %esi
+	leaq	(%rdi,%rsi,4), %rax
 	retq
 
 	.prefalign	4, .Lfunc_end1, nop

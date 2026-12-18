@@ -24,7 +24,7 @@ func000000000000000a:
 func000000000000003e:
 	zext.b	a1, a1
 	add	a0, a0, a1
-	addi	a0, a0, 2
 	srliw	a0, a0, 1
+	addiw	a0, a0, 1
 	ret
 

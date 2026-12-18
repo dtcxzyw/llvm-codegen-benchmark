@@ -36,10 +36,11 @@ func0000000000000001:
 	ret
 
 func00000000000001c1:
-	add	x8, x1, #8
-	lsr	x8, x8, #3
-	cmp	x8, #1
-	csinc	x8, x8, xzr, hi
+	lsr	x9, x1, #3
+	mov	w8, #1
+	add	x10, x9, #1
+	cmp	x10, #1
+	csinc	x8, x8, x9, ls
 	cmp	x0, x8
 	cset	w0, eq
 	ret

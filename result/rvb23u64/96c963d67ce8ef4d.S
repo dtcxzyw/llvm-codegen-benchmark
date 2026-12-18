@@ -10,9 +10,8 @@ func0000000000000002:
 	ret
 
 func0000000000000003:
-	bseti	a1, zero, 32
-	sub	a0, a0, a1
 	srai	a0, a0, 32
+	addi	a0, a0, -1
 	ret
 
 func0000000000000000:

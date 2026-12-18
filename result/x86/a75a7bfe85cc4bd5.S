@@ -8,8 +8,8 @@ func0000000000000018:
 
 	.prefalign	4, .Lfunc_end1, nop
 func000000000000001d:
-	addq	$8, %rdi
 	shrq	$3, %rdi
+	incq	%rdi
 	lzcntq	%rdi, %rax
 	retq
 

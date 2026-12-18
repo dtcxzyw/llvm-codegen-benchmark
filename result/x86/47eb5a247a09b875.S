@@ -27,10 +27,10 @@ func0000000000000006:
 
 	.prefalign	4, .Lfunc_end3, nop
 func0000000000000007:
-	leaq	80(%rdi), %rcx
-	shrq	$4, %rcx
+	shrq	$4, %rdi
 	movabsq	$-3689348814741910323, %rax
-	imulq	%rcx, %rax
+	imulq	%rdi, %rax
+	incq	%rax
 	retq
 
 	.prefalign	4, .Lfunc_end4, nop

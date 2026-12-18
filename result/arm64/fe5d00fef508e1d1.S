@@ -23,10 +23,10 @@ func0000000000000261:
 	ret
 
 func0000000000000361:
-	mov	w8, #65522
+	mov	w8, #32761
 	add	w9, w0, #1
-	add	w8, w1, w8
-	ubfx	w8, w8, #1, #15
+	add	w8, w8, w1, lsr #1
+	and	w8, w8, #0x7fff
 	cmp	w9, w8
 	cset	w0, eq
 	ret

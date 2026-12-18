@@ -40,10 +40,10 @@ func0000000000000060:
 	ret
 
 func000000000000006f:
-	add	x8, x1, #32
-	lsr	x8, x8, #5
+	lsr	x8, x1, #5
 	sub	x8, x8, x0
-	lsl	x0, x8, #2
+	lsl	x8, x8, #2
+	add	x0, x8, #4
 	ret
 
 func0000000000000024:

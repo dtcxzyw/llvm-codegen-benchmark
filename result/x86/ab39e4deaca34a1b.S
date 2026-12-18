@@ -3,8 +3,8 @@
 func0000000000000026:
 	leaq	-1(%rdx,%rsi), %rax
 	andq	%rdi, %rax
-	addq	$64, %rax
 	shrq	$6, %rax
+	incq	%rax
 	retq
 
 	.prefalign	4, .Lfunc_end1, nop

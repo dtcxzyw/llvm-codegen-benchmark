@@ -42,14 +42,14 @@ func0000000000000001:
 	retq
 
 .LCPI4_0:
-	.quad	1073737728
+	.quad	33554304
 .LCPI4_1:
-	.quad	137438953440
+	.quad	4294967295
 	.prefalign	4, .Lfunc_end4, nop
 func0000000000000007:
+	vpsrlq	$5, %ymm0, %ymm0
 	vpandq	.LCPI4_0(%rip){1to4}, %ymm0, %ymm0
 	vpaddq	.LCPI4_1(%rip){1to4}, %ymm0, %ymm0
-	vpsrlq	$5, %ymm0, %ymm0
 	retq
 
 .LCPI5_0:

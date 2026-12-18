@@ -22,9 +22,8 @@ func000000000000007b:
 	vadd.vv	v8, v8, v10
 	li	a0, 32
 	vsll.vx	v8, v8, a0
-	bseti	a1, zero, 32
-	vsub.vx	v8, v8, a1
 	vsra.vx	v8, v8, a0
+	vadd.vi	v8, v8, -1
 	ret
 
 func0000000000000021:
@@ -52,8 +51,8 @@ func000000000000002b:
 	vsetivli	zero, 4, e64, m2, ta, ma
 	vadd.vv	v8, v8, v10
 	vsll.vi	v8, v8, 3
-	vadd.vi	v8, v8, -8
 	vsra.vi	v8, v8, 3
+	vadd.vi	v8, v8, -1
 	ret
 
 func0000000000000000:

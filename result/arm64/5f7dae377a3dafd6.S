@@ -1,9 +1,6 @@
 func000000000000007c:
-	mov	x8, #17179803648
-	movk	x8, #53244
-	add	x8, x1, x8
-	lsr	x8, x8, #2
-	add	w8, w8, #1
+	mov	w8, #-3072
+	add	x8, x8, x1, lsr #2
 	add	x0, x0, w8, uxtw #2
 	ret
 

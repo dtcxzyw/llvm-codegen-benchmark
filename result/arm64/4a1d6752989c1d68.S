@@ -28,9 +28,10 @@ func0000000000000000:
 	ret
 
 func000000000000000e:
-	add	x8, x0, #8
-	lsr	x8, x8, #3
-	cmp	x8, #1
-	csinc	x0, x8, xzr, hi
+	lsr	x9, x0, #3
+	mov	w8, #1
+	add	x10, x9, #1
+	cmp	x10, #1
+	csinc	x0, x8, x9, ls
 	ret
 

@@ -3,9 +3,8 @@ func0000000000000006:
 	vrsub.vi	v12, v10, 0
 	vadd.vv	v8, v8, v10
 	vand.vv	v8, v8, v12
-	li	a0, 64
-	vadd.vx	v8, v8, a0
 	vsrl.vi	v8, v8, 6
+	vadd.vi	v8, v8, 1
 	ret
 
 func0000000000000000:

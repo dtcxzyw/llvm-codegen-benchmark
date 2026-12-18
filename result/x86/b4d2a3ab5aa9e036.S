@@ -30,9 +30,9 @@ func0000000000000001:
 	.prefalign	4, .Lfunc_end4, nop
 func0000000000000007:
 	andl	$1073737728, %edi
-	movabsq	$137438953440, %rax
+	shrl	$5, %edi
+	movl	$4294967295, %eax
 	addq	%rdi, %rax
-	shrq	$5, %rax
 	retq
 
 	.prefalign	4, .Lfunc_end5, nop

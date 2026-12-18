@@ -1,9 +1,7 @@
 func000000000000000e:
-	li	a3, -3
-	slli	a3, a3, 32
 	andi	a1, a1, 1
-	add	a2, a2, a3
 	srai	a2, a2, 32
+	addi	a2, a2, -3
 	addi	a1, a1, -1
 	and	a1, a1, a2
 	slli	a1, a1, 3

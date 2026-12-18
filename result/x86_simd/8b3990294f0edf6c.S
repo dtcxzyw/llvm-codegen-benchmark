@@ -70,12 +70,12 @@ func0000000000000014:
 	retq
 
 .LCPI8_0:
-	.long	22272
+	.long	87
 	.prefalign	4, .Lfunc_end8, nop
 func000000000000001f:
 	vpaddd	%ymm0, %ymm1, %ymm0
-	vpaddd	.LCPI8_0(%rip){1to8}, %ymm0, %ymm0
 	vpsrld	$8, %ymm0, %ymm0
+	vpaddd	.LCPI8_0(%rip){1to8}, %ymm0, %ymm0
 	retq
 
 .LCPI9_0:

@@ -8,9 +8,8 @@ func0000000000000002:
 
 func000000000000001b:
 	vsetivli	zero, 8, e32, m2, ta, ma
-	vadd.vi	v8, v8, 8
 	vsrl.vi	v8, v8, 3
-	vadd.vi	v8, v8, 1
+	vadd.vi	v8, v8, 2
 	vmerge.vim	v8, v8, 8, v0
 	ret
 

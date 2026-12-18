@@ -8,10 +8,9 @@ func0000000000000001:
 	ret
 
 func0000000000000003:
-	mov	x8, #12884901888
+	asr	x8, x1, #32
 	tst	w0, #0x1
-	sub	x8, x1, x8
-	asr	x8, x8, #32
+	sub	x8, x8, #3
 	csel	x0, xzr, x8, ne
 	ret
 

@@ -4,8 +4,8 @@ func000000000000000b:
 	sarq	$2, %rdi
 	movabsq	$-6148914691236517205, %rax
 	imulq	%rdi, %rax
-	addq	$-2, %rax
 	sarq	%rax
+	decq	%rax
 	retq
 
 	.prefalign	4, .Lfunc_end1, nop
@@ -16,7 +16,8 @@ func0000000000000003:
 	movq	%rdx, %rax
 	shrq	$63, %rax
 	sarq	%rdx
-	leaq	-2(%rdx,%rax), %rax
+	addq	%rdx, %rax
 	sarq	%rax
+	decq	%rax
 	retq
 

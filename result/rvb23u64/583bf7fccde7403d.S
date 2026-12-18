@@ -79,9 +79,8 @@ func0000000000000009:
 	ret
 
 func0000000000000013:
-	addi	a0, a0, 16
 	srliw	a0, a0, 4
-	addi	a0, a0, 1
+	addi	a0, a0, 2
 	ret
 
 func0000000000000011:

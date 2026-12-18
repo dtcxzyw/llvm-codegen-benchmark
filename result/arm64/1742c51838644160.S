@@ -1,7 +1,6 @@
 func000000000000006f:
-	mov	x8, #137438953440
-	add	x8, x1, x8
-	lsr	x8, x8, #5
+	mov	w8, #-1
+	add	x8, x8, x1, lsr #5
 	add	x8, x0, w8, uxtw #3
 	add	x0, x8, #8
 	ret
@@ -15,11 +14,9 @@ func000000000000000f:
 	ret
 
 func000000000000007c:
-	mov	x8, #17179803648
+	mov	w8, #-21
 	mov	w9, #80
-	movk	x8, #65452
-	add	x8, x1, x8
-	ubfx	x8, x8, #2, #32
+	add	x8, x8, x1, lsr #2
 	umaddl	x8, w8, w9, x0
 	add	x0, x8, #600
 	ret

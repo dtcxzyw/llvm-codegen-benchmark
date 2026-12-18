@@ -53,10 +53,9 @@ func0000000000000014:
 	ret
 
 func000000000000001f:
-	mov	w8, #22272
-	add	w9, w1, w0
-	add	w8, w9, w8
-	lsr	w0, w8, #8
+	add	w8, w1, w0
+	lsr	w8, w8, #8
+	add	w0, w8, #87
 	ret
 
 func000000000000001a:

@@ -49,10 +49,9 @@ func0000000000000060:
 
 	.prefalign	4, .Lfunc_end6, nop
 func000000000000006f:
-	leaq	32(%rsi), %rax
-	shrq	$5, %rax
-	subq	%rdi, %rax
-	shlq	$2, %rax
+	shrq	$5, %rsi
+	subq	%rdi, %rsi
+	leaq	4(,%rsi,4), %rax
 	retq
 
 	.prefalign	4, .Lfunc_end7, nop

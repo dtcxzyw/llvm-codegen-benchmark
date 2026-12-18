@@ -1,7 +1,6 @@
 func00000000000001e6:
-	bseti	a2, zero, 32
-	sub	a1, a1, a2
 	srai	a1, a1, 32
+	addi	a1, a1, -1
 	addi	a0, a0, 1
 	slt	a0, a0, a1
 	ret
@@ -49,9 +48,8 @@ func00000000000000e6:
 	ret
 
 func00000000000001a1:
-	bseti	a2, zero, 32
-	sub	a1, a1, a2
 	srai	a1, a1, 32
+	addi	a1, a1, -1
 	addi	a0, a0, 1
 	xor	a0, a0, a1
 	seqz	a0, a0

@@ -23,7 +23,8 @@ func000000000000000a:
 	.prefalign	4, .Lfunc_end3, nop
 func000000000000003e:
 	movzbl	%sil, %eax
-	leal	2(%rax,%rdi), %eax
+	addl	%edi, %eax
 	shrl	%eax
+	incl	%eax
 	retq
 

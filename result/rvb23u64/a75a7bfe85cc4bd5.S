@@ -5,8 +5,8 @@ func0000000000000018:
 	ret
 
 func000000000000001d:
-	addi	a0, a0, 8
 	srli	a0, a0, 3
+	addi	a0, a0, 1
 	clz	a0, a0
 	ret
 

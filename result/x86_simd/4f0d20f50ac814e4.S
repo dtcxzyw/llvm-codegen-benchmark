@@ -33,13 +33,12 @@ func0000000000000000:
 	vpsrad	$5, %ymm0, %ymm0
 	retq
 
-.LCPI4_0:
-	.long	4278190080
 	.prefalign	4, .Lfunc_end4, nop
 func000000000000000b:
 	vpslld	$24, %ymm0, %ymm0
-	vpaddd	.LCPI4_0(%rip){1to8}, %ymm0, %ymm0
 	vpsrad	$24, %ymm0, %ymm0
+	vpcmpeqd	%ymm1, %ymm1, %ymm1
+	vpaddd	%ymm1, %ymm0, %ymm0
 	retq
 
 .LCPI5_0:

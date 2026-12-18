@@ -125,27 +125,12 @@ func0000000000000000:
 	retq
 
 .LCPI5_0:
-	.short	768
-	.short	768
-	.short	768
-	.short	768
-	.short	768
-	.short	768
-	.short	768
-	.short	768
-	.short	768
-	.short	768
-	.short	768
-	.short	768
-	.short	768
-	.short	768
-	.short	768
-	.short	768
+	.zero	16,3
 	.prefalign	4, .Lfunc_end5, nop
 func000000000000001a:
-	vpaddw	.LCPI5_0(%rip), %ymm0, %ymm0
 	vpsrlw	$8, %ymm0, %ymm0
 	vpmovwb	%ymm0, %xmm0
+	vpaddb	.LCPI5_0(%rip), %xmm0, %xmm0
 	vzeroupper
 	retq
 

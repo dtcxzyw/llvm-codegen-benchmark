@@ -16,8 +16,9 @@ func0000000000000005:
 	ret
 
 func000000000000000d:
-	addiw	a0, a0, -2
+	sext.w	a0, a0
 	slli	a0, a0, 2
 	andi	a0, a0, -8
+	addi	a0, a0, -8
 	ret
 

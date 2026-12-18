@@ -1,7 +1,6 @@
 func0000000000000035:
-	addi	a0, a0, 1984
-	srli	a0, a0, 6
-	ori	a0, a0, -128
+	srliw	a0, a0, 6
+	addi	a0, a0, -97
 	ret
 
 func0000000000000037:

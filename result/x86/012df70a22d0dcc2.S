@@ -23,8 +23,8 @@ func0000000000000050:
 	.prefalign	4, .Lfunc_end3, nop
 func0000000000000078:
 	imulq	%rsi, %rdi
-	leaq	32768(%rdi), %rax
-	shrq	$15, %rax
+	shrq	$15, %rdi
+	leal	1(%rdi), %eax
 	retq
 
 	.prefalign	4, .Lfunc_end4, nop

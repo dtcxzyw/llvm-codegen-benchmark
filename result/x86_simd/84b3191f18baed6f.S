@@ -23,14 +23,13 @@ func0000000000000028:
 	retq
 
 .LCPI2_0:
-	.quad	-4294967296
-.LCPI2_1:
 	.quad	35
 	.prefalign	4, .Lfunc_end2, nop
 func0000000000000061:
-	vpaddq	.LCPI2_0(%rip){1to4}, %ymm1, %ymm1
+	vpsraq	$32, %ymm1, %ymm1
+	vpcmpeqd	%ymm2, %ymm2, %ymm2
 	vptestmq	%ymm0, %ymm0, %k1
-	vpbroadcastq	.LCPI2_1(%rip), %ymm0
-	vpsraq	$32, %ymm1, %ymm0 {%k1}
+	vpbroadcastq	.LCPI2_0(%rip), %ymm0
+	vpaddq	%ymm2, %ymm1, %ymm0 {%k1}
 	retq
 

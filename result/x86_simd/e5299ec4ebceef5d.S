@@ -1,10 +1,9 @@
 	.att_syntax
-.LCPI0_0:
-	.quad	-2
 	.prefalign	4, .Lfunc_end0, nop
 func0000000000000061:
-	vpaddq	.LCPI0_0(%rip){1to4}, %ymm1, %ymm1
 	vpsraq	$1, %ymm1, %ymm1
+	vpcmpeqd	%ymm2, %ymm2, %ymm2
+	vpaddq	%ymm2, %ymm1, %ymm1
 	vpcmpeqq	%ymm1, %ymm0, %k0
 	vpmovm2d	%k0, %xmm0
 	vzeroupper
@@ -43,12 +42,11 @@ func0000000000000024:
 	vzeroupper
 	retq
 
-.LCPI4_0:
-	.quad	-4294967296
 	.prefalign	4, .Lfunc_end4, nop
 func0000000000000066:
-	vpaddq	.LCPI4_0(%rip){1to4}, %ymm1, %ymm1
 	vpsraq	$32, %ymm1, %ymm1
+	vpcmpeqd	%ymm2, %ymm2, %ymm2
+	vpaddq	%ymm2, %ymm1, %ymm1
 	vpcmpgtq	%ymm0, %ymm1, %k0
 	vpmovm2d	%k0, %xmm0
 	vzeroupper
@@ -120,12 +118,11 @@ func0000000000000008:
 	vzeroupper
 	retq
 
-.LCPI11_0:
-	.quad	-4294967296
 	.prefalign	4, .Lfunc_end11, nop
 func0000000000000046:
-	vpaddq	.LCPI11_0(%rip){1to4}, %ymm1, %ymm1
 	vpsraq	$32, %ymm1, %ymm1
+	vpcmpeqd	%ymm2, %ymm2, %ymm2
+	vpaddq	%ymm2, %ymm1, %ymm1
 	vpcmpgtq	%ymm0, %ymm1, %k0
 	vpmovm2d	%k0, %xmm0
 	vzeroupper

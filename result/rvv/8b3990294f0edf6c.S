@@ -67,10 +67,9 @@ func0000000000000014:
 func000000000000001f:
 	vsetivli	zero, 8, e32, m2, ta, ma
 	vadd.vv	v8, v10, v8
-	lui	a0, 5
-	addi	a0, a0, 1792
-	vadd.vx	v8, v8, a0
 	vsrl.vi	v8, v8, 8
+	li	a0, 87
+	vadd.vx	v8, v8, a0
 	ret
 
 func000000000000001a:

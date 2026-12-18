@@ -24,11 +24,12 @@ func0000000000000005:
 	ret
 
 func000000000000000d:
-	li	a0, -2
-	csrwi	vxrm, 2
-	vsetivli	zero, 4, e32, m1, ta, ma
-	vaadd.vx	v10, v8, a0
+	vsetivli	zero, 4, e64, m2, ta, ma
+	vmv1r.v	v10, v8
+	vmv.v.i	v8, -8
+	vsetvli	zero, zero, e32, m1, ta, ma
+	vsra.vi	v10, v10, 1
 	li	a0, 8
-	vwmulsu.vx	v8, v10, a0
+	vwmaccus.vx	v8, a0, v10
 	ret
 

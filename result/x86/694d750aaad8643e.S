@@ -1,10 +1,10 @@
 	.att_syntax
 	.prefalign	4, .Lfunc_end0, nop
 func000000000000001d:
-	addq	$80, %rdi
 	shrq	$4, %rdi
 	movabsq	$-3689348814741910323, %rax
 	imulq	%rdi, %rax
+	incq	%rax
 	lzcntq	%rax, %rax
 	retq
 

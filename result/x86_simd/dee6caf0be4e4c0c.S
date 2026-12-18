@@ -93,14 +93,13 @@ func0000000000000014:
 	retq
 
 .LCPI3_0:
-	.quad	80
-.LCPI3_1:
 	.quad	-3689348814741910323
 	.prefalign	4, .Lfunc_end3, nop
 func00000000000000e1:
-	vpaddq	.LCPI3_0(%rip){1to4}, %ymm1, %ymm1
 	vpsrlq	$4, %ymm1, %ymm1
-	vpmullq	.LCPI3_1(%rip){1to4}, %ymm1, %ymm1
+	vpmullq	.LCPI3_0(%rip){1to4}, %ymm1, %ymm1
+	vpcmpeqd	%ymm2, %ymm2, %ymm2
+	vpsubq	%ymm2, %ymm1, %ymm1
 	vpcmpeqq	%ymm1, %ymm0, %k0
 	vpmovm2d	%k0, %xmm0
 	vzeroupper

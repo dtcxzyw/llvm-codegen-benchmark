@@ -1,11 +1,11 @@
 func000000000000000b:
 	sub	x8, x0, x1
 	mov	x9, #-6148914691236517206
-	mov	x10, #-2
 	asr	x8, x8, #2
 	movk	x9, #43691
-	madd	x8, x8, x9, x10
-	asr	x0, x8, #1
+	mul	x8, x8, x9
+	asr	x8, x8, #1
+	sub	x0, x8, #1
 	ret
 
 func0000000000000003:
@@ -15,7 +15,7 @@ func0000000000000003:
 	smulh	x8, x9, x8
 	asr	x9, x8, #1
 	add	x8, x9, x8, lsr #63
-	sub	x8, x8, #2
-	asr	x0, x8, #1
+	asr	x8, x8, #1
+	sub	x0, x8, #1
 	ret
 

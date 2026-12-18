@@ -181,9 +181,10 @@ func0000000000000071:
 	ret
 
 func00000000000000c5:
-	add	x8, x1, #32
-	cmp	x0, x8, lsr #5
-	cset	w0, hs
+	lsr	x8, x1, #5
+	add	x8, x8, #1
+	cmp	x8, x0
+	cset	w0, ls
 	ret
 
 func0000000000000088:

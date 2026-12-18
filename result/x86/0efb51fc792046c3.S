@@ -25,9 +25,8 @@ func0000000000000005:
 
 	.prefalign	4, .Lfunc_end3, nop
 func000000000000000d:
-	addl	$-2, %edi
 	sarl	%edi
 	movslq	%edi, %rax
-	shlq	$3, %rax
+	leaq	-8(,%rax,8), %rax
 	retq
 

@@ -9,8 +9,8 @@ func0000000000000001:
 
 	.prefalign	4, .Lfunc_end1, nop
 func0000000000000009:
-	addl	$-2, %esi
 	sarl	%esi
+	decl	%esi
 	imull	%edi, %esi
 	movslq	%esi, %rax
 	retq

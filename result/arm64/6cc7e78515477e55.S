@@ -26,7 +26,7 @@ func0000000000000000:
 	ret
 
 func000000000000001a:
-	add	w8, w0, #768
-	ubfx	w0, w8, #8, #8
+	ubfx	w8, w0, #8, #8
+	add	w0, w8, #3
 	ret
 

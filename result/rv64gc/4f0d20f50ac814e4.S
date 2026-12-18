@@ -24,10 +24,9 @@ func0000000000000000:
 	ret
 
 func000000000000000b:
-	lui	a1, 1044480
-	slli	a0, a0, 24
-	add	a0, a0, a1
-	sraiw	a0, a0, 24
+	slli	a0, a0, 56
+	srai	a0, a0, 56
+	addi	a0, a0, -1
 	ret
 
 func0000000000000009:

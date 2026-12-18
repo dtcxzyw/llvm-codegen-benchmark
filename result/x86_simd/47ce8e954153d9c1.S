@@ -10,12 +10,11 @@ func0000000000000005:
 	retq
 
 .LCPI1_0:
-	.quad	-2
+	.quad	1
 	.prefalign	4, .Lfunc_end1, nop
 func000000000000000d:
-	vpaddq	.LCPI1_0(%rip){1to4}, %ymm0, %ymm0
 	vpsraq	$1, %ymm0, %ymm0
-	vpxor	%xmm1, %xmm1, %xmm1
+	vpbroadcastq	.LCPI1_0(%rip), %ymm1
 	vpsubq	%ymm0, %ymm1, %ymm0
 	retq
 

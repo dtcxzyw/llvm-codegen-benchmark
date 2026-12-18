@@ -1,6 +1,7 @@
 func0000000000000061:
-	sub	x8, x1, #2
-	cmp	x0, x8, asr #1
+	asr	x8, x1, #1
+	sub	x8, x8, #1
+	cmp	x0, x8
 	cset	w0, eq
 	ret
 
@@ -26,9 +27,9 @@ func0000000000000024:
 	ret
 
 func0000000000000066:
-	mov	x8, #-4294967296
-	add	x8, x1, x8
-	cmp	x0, x8, asr #32
+	asr	x8, x1, #32
+	sub	x8, x8, #1
+	cmp	x0, x8
 	cset	w0, lt
 	ret
 
@@ -75,9 +76,9 @@ func0000000000000008:
 	ret
 
 func0000000000000046:
-	mov	x8, #-4294967296
-	add	x8, x1, x8
-	cmp	x0, x8, asr #32
+	asr	x8, x1, #32
+	sub	x8, x8, #1
+	cmp	x0, x8
 	cset	w0, lt
 	ret
 

@@ -6,10 +6,9 @@ func0000000000000019:
 	ret
 
 func000000000000001b:
-	zext.w	a1, a1
-	addi	a1, a1, 64
-	srli	a1, a1, 6
+	srliw	a1, a1, 6
 	sub	a0, a1, a0
+	addi	a0, a0, 1
 	ret
 
 func0000000000000018:

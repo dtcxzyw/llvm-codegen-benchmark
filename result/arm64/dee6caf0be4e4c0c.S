@@ -26,11 +26,11 @@ func0000000000000014:
 	ret
 
 func00000000000000e1:
-	add	x8, x1, #80
+	lsr	x8, x1, #4
 	mov	x9, #-3689348814741910324
-	lsr	x8, x8, #4
+	mov	x10, #1
 	movk	x9, #52429
-	mul	x8, x8, x9
+	madd	x8, x8, x9, x10
 	cmp	x0, x8
 	cset	w0, eq
 	ret

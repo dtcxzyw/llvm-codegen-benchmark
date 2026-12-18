@@ -32,9 +32,8 @@ func0000000000000066:
 	li	a0, 32
 	vsetivli	zero, 4, e64, m2, ta, ma
 	vsll.vx	v10, v10, a0
-	bseti	a1, zero, 32
-	vsub.vx	v10, v10, a1
 	vsra.vx	v10, v10, a0
+	vadd.vi	v10, v10, -1
 	vmslt.vv	v0, v8, v10
 	ret
 
@@ -93,20 +92,17 @@ func0000000000000061:
 	li	a0, 32
 	vsetivli	zero, 4, e64, m2, ta, ma
 	vsll.vx	v10, v10, a0
-	bseti	a1, zero, 32
-	vsub.vx	v10, v10, a1
 	vsra.vx	v10, v10, a0
+	vadd.vi	v10, v10, -1
 	vmseq.vv	v0, v8, v10
 	ret
 
 func0000000000000146:
 	vsetivli	zero, 4, e64, m2, ta, ma
 	vsll.vi	v10, v10, 30
-	li	a0, -3
-	slli	a0, a0, 32
-	vadd.vx	v10, v10, a0
 	li	a0, 32
 	vsra.vx	v10, v10, a0
+	vadd.vi	v10, v10, -3
 	vmslt.vv	v0, v8, v10
 	ret
 

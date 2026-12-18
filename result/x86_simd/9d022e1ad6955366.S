@@ -11,14 +11,13 @@ func0000000000000000:
 	retq
 
 .LCPI1_0:
-	.long	8
-.LCPI1_1:
 	.long	7
 	.prefalign	4, .Lfunc_end1, nop
 func000000000000000c:
-	vpaddd	.LCPI1_0(%rip){1to8}, %ymm0, %ymm0
 	vpsrld	$3, %ymm0, %ymm0
-	vpminud	.LCPI1_1(%rip){1to8}, %ymm0, %ymm0
+	vpcmpeqd	%ymm1, %ymm1, %ymm1
+	vpsubd	%ymm1, %ymm0, %ymm0
+	vpminud	.LCPI1_0(%rip){1to8}, %ymm0, %ymm0
 	retq
 
 .LCPI2_0:

@@ -16,9 +16,8 @@ func0000000000000009:
 	ret
 
 func000000000000000d:
-	addi	a0, a0, -8
 	srai	a0, a0, 3
-	addi	a0, a0, -5
+	addi	a0, a0, -6
 	ret
 
 func0000000000000001:

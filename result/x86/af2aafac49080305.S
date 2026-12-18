@@ -16,8 +16,7 @@ func0000000000000000:
 
 	.prefalign	4, .Lfunc_end2, nop
 func00000000000000db:
-	leaq	64(%rdi), %rax
-	shrq	$6, %rax
-	decl	%eax
+	shrq	$6, %rdi
+	movl	%edi, %eax
 	retq
 

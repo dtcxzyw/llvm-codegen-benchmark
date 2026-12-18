@@ -38,8 +38,8 @@ func000000000000000b:
 
 	.prefalign	4, .Lfunc_end5, nop
 func0000000000000018:
-	leaq	32768(%rdi), %rax
-	shrq	$15, %rax
+	shrq	$15, %rdi
+	leal	1(%rdi), %eax
 	andl	$-2, %eax
 	retq
 

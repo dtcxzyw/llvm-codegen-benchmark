@@ -1,24 +1,22 @@
 	.att_syntax
 	.prefalign	4, .Lfunc_end0, nop
 func00000000000001d2:
-	movabsq	$-12884901888, %rax
-	addq	%rdx, %rax
-	sarq	$32, %rax
-	xorl	%ecx, %ecx
+	sarq	$32, %rdx
+	addq	$-3, %rdx
+	xorl	%eax, %eax
 	cmpq	$4, %rsi
-	cmovaeq	%rax, %rcx
-	leaq	(%rdi,%rcx,8), %rax
+	cmovaeq	%rdx, %rax
+	leaq	(%rdi,%rax,8), %rax
 	retq
 
 	.prefalign	4, .Lfunc_end1, nop
 func0000000000000186:
-	movabsq	$-4294967296, %rax
-	addq	%rdx, %rax
-	sarq	$32, %rax
+	sarq	$32, %rdx
+	decq	%rdx
 	testq	%rsi, %rsi
-	movl	$35, %ecx
-	cmovneq	%rax, %rcx
-	leaq	(%rdi,%rcx,4), %rax
+	movl	$35, %eax
+	cmovneq	%rdx, %rax
+	leaq	(%rdi,%rax,4), %rax
 	retq
 
 	.prefalign	4, .Lfunc_end2, nop

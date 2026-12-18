@@ -20,9 +20,8 @@ func000000000000001b:
 	li	a0, 32
 	vsetivli	zero, 4, e64, m2, ta, ma
 	vsll.vx	v8, v8, a0
-	bseti	a1, zero, 32
-	vsub.vx	v8, v8, a1
 	vsra.vx	v8, v8, a0
+	vadd.vi	v8, v8, -1
 	ret
 
 func0000000000000000:
@@ -45,8 +44,8 @@ func000000000000000a:
 func000000000000000b:
 	vsetivli	zero, 4, e64, m2, ta, ma
 	vsll.vi	v8, v8, 3
-	vadd.vi	v8, v8, -8
 	vsra.vi	v8, v8, 3
+	vadd.vi	v8, v8, -1
 	ret
 
 func0000000000000005:

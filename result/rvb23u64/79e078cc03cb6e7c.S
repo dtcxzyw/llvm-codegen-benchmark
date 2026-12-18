@@ -1,9 +1,7 @@
 func000000000000000e:
-	li	a3, -3
-	slli	a3, a3, 32
-	add	a2, a2, a3
-	andi	a1, a1, 1
 	srai	a2, a2, 32
+	andi	a1, a1, 1
+	addi	a2, a2, -3
 	czero.nez	a1, a2, a1
 	sh3add	a0, a1, a0
 	ret

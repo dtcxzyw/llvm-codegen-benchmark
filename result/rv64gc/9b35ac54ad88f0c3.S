@@ -27,12 +27,10 @@ func0000000000000041:
 func00000000000003c1:
 	lui	a2, 838861
 	addi	a2, a2, -819
-	addi	a1, a1, 80
 	slli	a3, a2, 32
 	srli	a1, a1, 4
 	add	a2, a2, a3
 	mul	a1, a1, a2
-	addi	a0, a0, 1
 	xor	a0, a0, a1
 	seqz	a0, a0
 	ret

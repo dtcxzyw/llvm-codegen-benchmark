@@ -13,9 +13,9 @@ func00000000000000c1:
 	ret
 
 func00000000000000d4:
-	and	x8, x1, #0xffffffffff000
-	add	x8, x8, #1, lsl #12
-	cmp	x0, x8, lsr #12
+	ubfx	x8, x1, #12, #40
+	add	x8, x8, #1
+	cmp	x0, x8
 	cset	w0, lo
 	ret
 

@@ -21,11 +21,8 @@ func000000000000000f:
 	ret
 
 func000000000000007c:
-	li	a2, 1
-	slli	a2, a2, 34
-	addi	a2, a2, -84
-	add	a1, a1, a2
 	srli	a1, a1, 2
+	addi	a1, a1, -21
 	slli	a1, a1, 32
 	srli	a2, a1, 28
 	srli	a1, a1, 26

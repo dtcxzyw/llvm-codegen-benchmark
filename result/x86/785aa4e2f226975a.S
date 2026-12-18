@@ -15,8 +15,8 @@ func0000000000000001:
 
 	.prefalign	4, .Lfunc_end2, nop
 func0000000000000009:
-	leal	-2(%rsi), %eax
-	sarl	%eax
+	sarl	%esi
+	leal	-1(%rsi), %eax
 	imull	%edi, %eax
 	retq
 

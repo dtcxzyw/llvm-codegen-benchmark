@@ -11,8 +11,8 @@ func0000000000000008:
 	ret
 
 func000000000000000e:
-	addi	a1, a1, -64
 	sraiw	a1, a1, 6
+	addi	a1, a1, -1
 	sh3add	a0, a1, a0
 	ret
 

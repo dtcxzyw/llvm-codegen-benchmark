@@ -14,9 +14,8 @@ func0000000000000007:
 	lui	a0, 32
 	addi	a0, a0, -2
 	vand.vx	v8, v8, a0
-	li	a0, 2
-	csrwi	vxrm, 2
-	vaaddu.vx	v8, v8, a0
+	vsrl.vi	v8, v8, 1
+	vadd.vi	v8, v8, 1
 	ret
 
 func000000000000001b:

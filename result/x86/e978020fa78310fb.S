@@ -1,8 +1,8 @@
 	.att_syntax
 	.prefalign	4, .Lfunc_end0, nop
 func000000000000001a:
-	leal	1984(%rdi), %eax
-	shrl	$6, %eax
+	shrl	$6, %edi
+	leal	31(%rdi), %eax
 	retq
 
 	.prefalign	4, .Lfunc_end1, nop

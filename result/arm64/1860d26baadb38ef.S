@@ -29,9 +29,8 @@ func0000000000000008:
 	ret
 
 func0000000000000018:
-	adds	x8, x0, #2
-	cinc	x9, x1, hs
-	extr	x0, x9, x8, #1
+	extr	x8, x1, x0, #1
+	add	x0, x8, #1
 	ret
 
 func000000000000001a:

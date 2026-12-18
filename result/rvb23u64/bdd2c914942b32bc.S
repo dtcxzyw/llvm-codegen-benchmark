@@ -15,12 +15,9 @@ func00000000000000c1:
 	ret
 
 func00000000000000d4:
-	lui	a2, 1044480
-	srli	a2, a2, 12
-	and	a1, a1, a2
-	lui	a2, 1
-	add	a1, a1, a2
-	srli	a1, a1, 12
+	slli	a1, a1, 12
+	srli	a1, a1, 24
+	addi	a1, a1, 1
 	sltu	a0, a0, a1
 	ret
 

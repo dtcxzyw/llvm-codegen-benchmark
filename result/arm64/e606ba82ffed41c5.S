@@ -5,9 +5,8 @@ func000000000000001e:
 	ret
 
 func0000000000000007:
-	ubfiz	w8, w0, #1, #16
-	add	w8, w8, #2
-	lsr	w0, w8, #1
+	and	w8, w0, #0xffff
+	add	w0, w8, #1
 	ret
 
 func000000000000001b:

@@ -64,10 +64,9 @@ func0000000000000061:
 	ret
 
 func0000000000000146:
-	mov	x8, #281462091808768
-	movk	x8, #65535, lsl #48
-	add	x8, x8, x1, lsl #30
-	cmp	x0, x8, asr #32
+	sbfx	x8, x1, #2, #32
+	sub	x8, x8, #3
+	cmp	x0, x8
 	cset	w0, lt
 	ret
 

@@ -22,14 +22,11 @@ func0000000000000009:
 	retq
 
 .LCPI2_0:
-	.quad	-8
-.LCPI2_1:
-	.quad	-5
+	.quad	-6
 	.prefalign	4, .Lfunc_end2, nop
 func000000000000000d:
-	vpaddq	.LCPI2_0(%rip){1to4}, %ymm0, %ymm0
 	vpsraq	$3, %ymm0, %ymm0
-	vpaddq	.LCPI2_1(%rip){1to4}, %ymm0, %ymm0
+	vpaddq	.LCPI2_0(%rip){1to4}, %ymm0, %ymm0
 	retq
 
 .LCPI3_0:

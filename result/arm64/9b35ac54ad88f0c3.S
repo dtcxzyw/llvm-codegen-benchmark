@@ -19,13 +19,11 @@ func0000000000000041:
 	ret
 
 func00000000000003c1:
-	add	x8, x1, #80
+	lsr	x8, x1, #4
 	mov	x9, #-3689348814741910324
-	lsr	x8, x8, #4
 	movk	x9, #52429
 	mul	x8, x8, x9
-	add	x9, x0, #1
-	cmp	x9, x8
+	cmp	x0, x8
 	cset	w0, eq
 	ret
 

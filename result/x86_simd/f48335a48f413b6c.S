@@ -321,12 +321,11 @@ func0000000000000071:
 	vzeroupper
 	retq
 
-.LCPI30_0:
-	.quad	32
 	.prefalign	4, .Lfunc_end30, nop
 func00000000000000c5:
-	vpaddq	.LCPI30_0(%rip){1to4}, %ymm1, %ymm1
 	vpsrlq	$5, %ymm1, %ymm1
+	vpcmpeqd	%ymm2, %ymm2, %ymm2
+	vpsubq	%ymm2, %ymm1, %ymm1
 	vpcmpleuq	%ymm0, %ymm1, %k0
 	vpmovm2d	%k0, %xmm0
 	vzeroupper

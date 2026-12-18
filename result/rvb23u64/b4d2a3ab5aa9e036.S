@@ -28,11 +28,10 @@ func0000000000000001:
 
 func0000000000000007:
 	lui	a1, 262143
-	bseti	a2, zero, 37
 	and	a0, a0, a1
-	addi	a2, a2, -32
-	add	a0, a0, a2
 	srli	a0, a0, 5
+	li	a1, -1
+	add.uw	a0, a1, a0
 	ret
 
 func0000000000000000:

@@ -23,8 +23,9 @@ func0000000000000009:
 	ret
 
 func000000000000000c:
-	add	w8, w1, #256
-	ubfx	w8, w8, #16, #15
-	orr	w0, w0, w8, lsl #8
+	lsr	w8, w1, #8
+	add	w8, w8, #1
+	and	w8, w8, #0x7fff00
+	orr	w0, w0, w8
 	ret
 

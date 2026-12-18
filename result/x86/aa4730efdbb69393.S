@@ -28,8 +28,8 @@ func0000000000000081:
 
 	.prefalign	4, .Lfunc_end3, nop
 func00000000000000c1:
-	addl	$65522, %esi
 	shrl	%esi
+	addl	$32761, %esi
 	andl	$32767, %esi
 	cmpl	%esi, %edi
 	sete	%al

@@ -16,8 +16,9 @@ func0000000000000014:
 	.prefalign	4, .Lfunc_end2, nop
 func000000000000001f:
 	andl	$55552, %esi
-	leal	22272(%rdi,%rsi), %eax
+	leal	(%rsi,%rdi), %eax
 	shrl	$8, %eax
+	addl	$87, %eax
 	retq
 
 	.prefalign	4, .Lfunc_end3, nop

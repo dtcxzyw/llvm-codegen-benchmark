@@ -11,8 +11,8 @@ func0000000000000006:
 	andi	a3, a0, 1
 	mv	a0, a1
 	bnez	a3, .LBB1_2
-	addi	a2, a2, 2
 	srliw	a0, a2, 1
+	addiw	a0, a0, 1
 .LBB1_2:
 	ret
 

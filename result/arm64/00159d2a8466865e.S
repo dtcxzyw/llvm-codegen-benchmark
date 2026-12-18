@@ -15,9 +15,9 @@ func0000000000000001:
 	ret
 
 func0000000000000004:
-	mov	w8, #65526
-	add	w8, w0, w8
-	ubfx	w0, w8, #1, #15
+	mov	w8, #32763
+	add	w8, w8, w0, lsr #1
+	and	w0, w8, #0x7fff
 	ret
 
 func0000000000000006:

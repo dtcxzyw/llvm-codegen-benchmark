@@ -221,10 +221,9 @@ func0000000000000071:
 	ret
 
 func00000000000000c5:
-	li	a0, 32
 	vsetivli	zero, 4, e64, m2, ta, ma
-	vadd.vx	v10, v10, a0
 	vsrl.vi	v10, v10, 5
+	vadd.vi	v10, v10, 1
 	vmsleu.vv	v0, v10, v8
 	ret
 

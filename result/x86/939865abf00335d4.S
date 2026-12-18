@@ -9,11 +9,9 @@ func000000000000001e:
 
 	.prefalign	4, .Lfunc_end1, nop
 func000000000000003e:
-	movabsq	$-4294967296, %rax
-	addq	%rsi, %rax
-	sarq	$32, %rax
-	leaq	(%rax,%rax,4), %rax
-	leaq	16(%rdi,%rax,8), %rax
+	sarq	$32, %rsi
+	leaq	(%rsi,%rsi,4), %rax
+	leaq	-24(%rdi,%rax,8), %rax
 	retq
 
 	.prefalign	4, .Lfunc_end2, nop

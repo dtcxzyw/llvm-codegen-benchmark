@@ -10,8 +10,8 @@ func0000000000000000:
 
 	.prefalign	4, .Lfunc_end1, nop
 func000000000000000c:
-	leal	8(%rdi), %ecx
-	shrl	$3, %ecx
+	shrl	$3, %edi
+	leal	1(%rdi), %ecx
 	cmpl	$7, %ecx
 	movl	$7, %eax
 	cmovbl	%ecx, %eax

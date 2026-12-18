@@ -16,8 +16,7 @@ func000000000000001a:
 	.prefalign	4, .Lfunc_end2, nop
 func000000000000001b:
 	movl	%edi, %eax
-	leaq	-8(,%rax,8), %rax
-	sarq	$3, %rax
+	decq	%rax
 	retq
 
 	.prefalign	4, .Lfunc_end3, nop

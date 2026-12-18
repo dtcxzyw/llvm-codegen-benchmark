@@ -24,15 +24,14 @@ func000000000000000b:
 	retq
 
 .LCPI2_0:
-	.long	256
-.LCPI2_1:
 	.long	8388352
 	.prefalign	4, .Lfunc_end2, nop
 func000000000000001a:
-	vpaddd	.LCPI2_0(%rip){1to8}, %ymm2, %ymm2
 	vpsrld	$8, %ymm2, %ymm2
+	vpcmpeqd	%ymm3, %ymm3, %ymm3
+	vpsubd	%ymm3, %ymm2, %ymm2
 	vpor	%ymm1, %ymm0, %ymm0
-	vpternlogd	$248, .LCPI2_1(%rip){1to8}, %ymm2, %ymm0
+	vpternlogd	$248, .LCPI2_0(%rip){1to8}, %ymm2, %ymm0
 	retq
 
 .LCPI3_0:

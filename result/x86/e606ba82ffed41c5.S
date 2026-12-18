@@ -10,8 +10,7 @@ func000000000000001e:
 	.prefalign	4, .Lfunc_end1, nop
 func0000000000000007:
 	movzwl	%di, %eax
-	leal	2(%rax,%rax), %eax
-	shrl	%eax
+	incl	%eax
 	retq
 
 	.prefalign	4, .Lfunc_end2, nop

@@ -33,8 +33,9 @@ func0000000000000004:
 	ret
 
 func0000000000000007:
-	addi	a0, a0, 32
-	slli	a0, a0, 43
+	srli	a0, a0, 5
+	addi	a0, a0, 1
+	slli	a0, a0, 48
 	srli	a0, a0, 48
 	ret
 

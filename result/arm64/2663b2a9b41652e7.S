@@ -20,9 +20,10 @@ func0000000000000001:
 	ret
 
 func0000000000000374:
-	add	w8, w1, #4
+	lsr	w8, w1, #2
 	add	w9, w0, #1
-	cmp	w9, w8, lsr #2
+	add	w8, w8, #1
+	cmp	w9, w8
 	cset	w0, lo
 	ret
 

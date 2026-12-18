@@ -115,13 +115,11 @@ func0000000000000033:
 	retq
 
 .LCPI11_0:
-	.long	16
+	.long	2
 	.prefalign	4, .Lfunc_end11, nop
 func0000000000000027:
-	vpaddd	.LCPI11_0(%rip){1to4}, %xmm0, %xmm0
 	vpsrld	$4, %xmm0, %xmm0
-	vpcmpeqd	%xmm1, %xmm1, %xmm1
-	vpsubd	%xmm1, %xmm0, %xmm0
+	vpaddd	.LCPI11_0(%rip){1to4}, %xmm0, %xmm0
 	vpmovzxdq	%xmm0, %ymm0
 	retq
 

@@ -22,8 +22,8 @@ func0000000000000001:
 
 	.prefalign	4, .Lfunc_end3, nop
 func0000000000000004:
-	leal	65526(%rdi), %eax
-	shrl	%eax
+	shrl	%edi
+	leal	32763(%rdi), %eax
 	andl	$32767, %eax
 	retq
 

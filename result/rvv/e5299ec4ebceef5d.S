@@ -1,8 +1,7 @@
 func0000000000000061:
-	li	a0, -2
-	csrwi	vxrm, 2
 	vsetivli	zero, 4, e64, m2, ta, ma
-	vaadd.vx	v10, v10, a0
+	vsra.vi	v10, v10, 1
+	vadd.vi	v10, v10, -1
 	vmseq.vv	v0, v8, v10
 	ret
 
@@ -34,11 +33,10 @@ func0000000000000024:
 	ret
 
 func0000000000000066:
-	bseti	a0, zero, 32
-	vsetivli	zero, 4, e64, m2, ta, ma
-	vsub.vx	v10, v10, a0
 	li	a0, 32
+	vsetivli	zero, 4, e64, m2, ta, ma
 	vsra.vx	v10, v10, a0
+	vadd.vi	v10, v10, -1
 	vmslt.vv	v0, v8, v10
 	ret
 
@@ -99,11 +97,10 @@ func0000000000000008:
 	ret
 
 func0000000000000046:
-	bseti	a0, zero, 32
-	vsetivli	zero, 4, e64, m2, ta, ma
-	vsub.vx	v10, v10, a0
 	li	a0, 32
+	vsetivli	zero, 4, e64, m2, ta, ma
 	vsra.vx	v10, v10, a0
+	vadd.vi	v10, v10, -1
 	vmslt.vv	v0, v8, v10
 	ret
 

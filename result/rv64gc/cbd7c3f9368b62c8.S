@@ -1,7 +1,6 @@
 func000000000000001a:
-	srliw	a0, a0, 10
-	addi	a0, a0, 1984
-	srli	a0, a0, 6
+	srliw	a0, a0, 16
+	addi	a0, a0, 31
 	ret
 
 func0000000000000008:

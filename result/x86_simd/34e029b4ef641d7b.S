@@ -13,13 +13,13 @@ func0000000000000001:
 	retq
 
 .LCPI1_0:
-	.quad	-12884901888
+	.quad	-3
 	.prefalign	4, .Lfunc_end1, nop
 func0000000000000003:
 	vpslld	$31, %xmm0, %xmm0
 	vpmovd2m	%xmm0, %k0
-	vpaddq	.LCPI1_0(%rip){1to4}, %ymm1, %ymm0
+	vpsraq	$32, %ymm1, %ymm0
 	knotw	%k0, %k1
-	vpsraq	$32, %ymm0, %ymm0 {%k1} {z}
+	vpaddq	.LCPI1_0(%rip){1to4}, %ymm0, %ymm0 {%k1} {z}
 	retq
 

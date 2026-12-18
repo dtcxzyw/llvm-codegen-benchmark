@@ -36,8 +36,8 @@ func0000000000000004:
 
 	.prefalign	4, .Lfunc_end5, nop
 func0000000000000007:
-	addl	$32, %edi
 	shrl	$5, %edi
+	incl	%edi
 	movzwl	%di, %eax
 	retq
 

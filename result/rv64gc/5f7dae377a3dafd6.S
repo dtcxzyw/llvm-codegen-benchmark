@@ -1,10 +1,8 @@
 func000000000000007c:
-	lui	a2, 1045503
-	slli	a2, a2, 20
-	srli	a2, a2, 30
-	add	a1, a1, a2
+	li	a2, -3
 	srli	a1, a1, 2
-	addi	a1, a1, 1
+	slli	a2, a2, 10
+	add	a1, a1, a2
 	slli	a1, a1, 32
 	srli	a1, a1, 30
 	add	a0, a0, a1

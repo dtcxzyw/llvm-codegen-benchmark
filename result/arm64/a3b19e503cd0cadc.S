@@ -13,9 +13,8 @@ func0000000000000009:
 	ret
 
 func000000000000000d:
-	sub	x8, x0, #8
-	asr	x8, x8, #3
-	sub	x0, x8, #5
+	asr	x8, x0, #3
+	sub	x0, x8, #6
 	ret
 
 func0000000000000001:

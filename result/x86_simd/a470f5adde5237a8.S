@@ -39,13 +39,11 @@ func000000000000001b:
 	retq
 
 .LCPI3_0:
-	.quad	17179856892
+	.quad	4294964224
 	.prefalign	4, .Lfunc_end3, nop
 func000000000000001f:
-	vpaddq	.LCPI3_0(%rip){1to4}, %ymm0, %ymm0
 	vpsrlq	$2, %ymm0, %ymm0
-	vpcmpeqd	%ymm1, %ymm1, %ymm1
-	vpsubq	%ymm1, %ymm0, %ymm0
+	vpaddq	.LCPI3_0(%rip){1to4}, %ymm0, %ymm0
 	vpxor	%xmm1, %xmm1, %xmm1
 	vpblendd	$170, %ymm1, %ymm0, %ymm0
 	retq

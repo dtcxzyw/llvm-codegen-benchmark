@@ -17,10 +17,9 @@ func0000000000000008:
 
 	.prefalign	4, .Lfunc_end2, nop
 func000000000000000e:
-	addl	$-64, %esi
 	sarl	$6, %esi
 	movslq	%esi, %rax
-	leaq	(%rdi,%rax,8), %rax
+	leaq	-8(%rdi,%rax,8), %rax
 	retq
 
 	.prefalign	4, .Lfunc_end3, nop

@@ -1,8 +1,8 @@
 func0000000000000077:
 	lui	a1, 349525
-	addi	a0, a0, 8
-	srli	a2, a0, 3
-	srli	a0, a0, 4
+	srli	a0, a0, 3
+	addi	a0, a0, 1
+	srli	a2, a0, 1
 	or	a0, a0, a2
 	srli	a2, a0, 2
 	or	a0, a0, a2

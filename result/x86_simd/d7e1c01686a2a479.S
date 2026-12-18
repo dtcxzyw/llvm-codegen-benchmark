@@ -20,14 +20,11 @@ func000000000000001a:
 	vpaddq	.LCPI1_0(%rip){1to4}, %ymm0, %ymm0
 	retq
 
-.LCPI2_0:
-	.quad	-8
 	.prefalign	4, .Lfunc_end2, nop
 func000000000000001b:
 	vpmovzxdq	%xmm0, %ymm0
-	vpsllq	$3, %ymm0, %ymm0
-	vpaddq	.LCPI2_0(%rip){1to4}, %ymm0, %ymm0
-	vpsraq	$3, %ymm0, %ymm0
+	vpcmpeqd	%ymm1, %ymm1, %ymm1
+	vpaddq	%ymm1, %ymm0, %ymm0
 	retq
 
 .LCPI3_0:

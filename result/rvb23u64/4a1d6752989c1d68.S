@@ -30,8 +30,8 @@ func0000000000000000:
 
 func000000000000000e:
 	li	a1, 1
-	addi	a0, a0, 8
 	srli	a0, a0, 3
+	addi	a0, a0, 1
 	maxu	a0, a0, a1
 	ret
 

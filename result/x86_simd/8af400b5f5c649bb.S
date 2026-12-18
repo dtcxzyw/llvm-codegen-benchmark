@@ -114,12 +114,11 @@ func000000000000000a:
 	vzeroupper
 	retq
 
-.LCPI11_0:
-	.long	8
 	.prefalign	4, .Lfunc_end11, nop
 func00000000000000d8:
-	vpaddd	.LCPI11_0(%rip){1to8}, %ymm1, %ymm1
 	vpsrld	$3, %ymm1, %ymm1
+	vpcmpeqd	%ymm2, %ymm2, %ymm2
+	vpsubd	%ymm2, %ymm1, %ymm1
 	vpcmpnleud	%ymm0, %ymm1, %k0
 	vpmovm2w	%k0, %xmm0
 	vzeroupper
@@ -232,12 +231,11 @@ func0000000000000028:
 	vzeroupper
 	retq
 
-.LCPI22_0:
-	.long	8
 	.prefalign	4, .Lfunc_end22, nop
 func00000000000000c5:
-	vpaddd	.LCPI22_0(%rip){1to8}, %ymm1, %ymm1
 	vpsrld	$3, %ymm1, %ymm1
+	vpcmpeqd	%ymm2, %ymm2, %ymm2
+	vpsubd	%ymm2, %ymm1, %ymm1
 	vpcmpleud	%ymm0, %ymm1, %k0
 	vpmovm2w	%k0, %xmm0
 	vzeroupper

@@ -16,9 +16,8 @@ func0000000000000009:
 
 	.prefalign	4, .Lfunc_end2, nop
 func000000000000000d:
-	leaq	-8(%rdi), %rax
-	sarq	$3, %rax
-	addq	$-5, %rax
+	sarq	$3, %rdi
+	leaq	-6(%rdi), %rax
 	retq
 
 	.prefalign	4, .Lfunc_end3, nop

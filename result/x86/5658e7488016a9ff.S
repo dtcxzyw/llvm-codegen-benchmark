@@ -46,10 +46,9 @@ func0000000000000054:
 
 	.prefalign	4, .Lfunc_end5, nop
 func00000000000000c8:
-	movl	%esi, %eax
-	addq	$64, %rax
-	shrq	$6, %rax
-	cmpq	%rdi, %rax
+	shrl	$6, %esi
+	incq	%rsi
+	cmpq	%rdi, %rsi
 	seta	%al
 	retq
 
@@ -64,19 +63,17 @@ func0000000000000148:
 
 	.prefalign	4, .Lfunc_end7, nop
 func00000000000000c5:
-	movl	%esi, %eax
-	addq	$32, %rax
-	shrq	$5, %rax
-	cmpq	%rdi, %rax
+	shrl	$5, %esi
+	incq	%rsi
+	cmpq	%rdi, %rsi
 	setbe	%al
 	retq
 
 	.prefalign	4, .Lfunc_end8, nop
 func00000000000000c4:
-	movl	%esi, %eax
-	addq	$32, %rax
-	shrq	$5, %rax
-	cmpq	%rdi, %rax
+	shrl	$5, %esi
+	incq	%rsi
+	cmpq	%rdi, %rsi
 	setb	%al
 	retq
 

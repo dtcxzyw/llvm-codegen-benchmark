@@ -2,8 +2,8 @@
 	.prefalign	4, .Lfunc_end0, nop
 func0000000000000003:
 	subq	%rdi, %rsi
-	leaq	-2(%rsi), %rax
-	sarq	%rax
+	sarq	%rsi
+	leaq	-1(%rsi), %rax
 	retq
 
 	.prefalign	4, .Lfunc_end1, nop

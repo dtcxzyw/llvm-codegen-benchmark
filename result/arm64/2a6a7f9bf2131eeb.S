@@ -1,9 +1,8 @@
 func000000000000006a:
-	mov	x8, #-4294967296
-	sxtw	x9, w0
-	add	x8, x1, x8
-	cmp	x9, x8, asr #32
-	cset	w0, lt
+	asr	x8, x1, #32
+	sub	x8, x8, #1
+	cmp	x8, w0, sxtw
+	cset	w0, gt
 	ret
 
 func000000000000000a:

@@ -21,9 +21,9 @@ func0000000000000081:
 	ret
 
 func00000000000000c1:
-	mov	w8, #65522
-	add	w8, w1, w8
-	ubfx	w8, w8, #1, #15
+	mov	w8, #32761
+	add	w8, w8, w1, lsr #1
+	and	w8, w8, #0x7fff
 	cmp	w0, w8
 	cset	w0, eq
 	ret

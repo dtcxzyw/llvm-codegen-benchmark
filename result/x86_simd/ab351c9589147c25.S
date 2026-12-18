@@ -26,13 +26,13 @@ func0000000000000014:
 .LCPI2_0:
 	.long	55552
 .LCPI2_1:
-	.long	22272
+	.long	87
 	.prefalign	4, .Lfunc_end2, nop
 func000000000000001f:
 	vpandd	.LCPI2_0(%rip){1to8}, %ymm1, %ymm1
 	vpaddd	%ymm1, %ymm0, %ymm0
-	vpaddd	.LCPI2_1(%rip){1to8}, %ymm0, %ymm0
 	vpsrld	$8, %ymm0, %ymm0
+	vpaddd	.LCPI2_1(%rip){1to8}, %ymm0, %ymm0
 	retq
 
 .LCPI3_0:

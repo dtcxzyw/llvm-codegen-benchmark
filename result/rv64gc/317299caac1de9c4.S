@@ -1,12 +1,6 @@
 func0000000000000308:
-	li	a1, 1
-	slli	a0, a0, 32
-	slli	a1, a1, 34
-	srli	a0, a0, 32
-	addi	a1, a1, -12
-	add	a0, a0, a1
-	srli	a0, a0, 2
-	sext.w	a0, a0
+	srliw	a0, a0, 2
+	addi	a0, a0, -3
 	sltiu	a0, a0, 6
 	xori	a0, a0, 1
 	ret

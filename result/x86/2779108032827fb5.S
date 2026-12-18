@@ -2,8 +2,7 @@
 	.prefalign	4, .Lfunc_end0, nop
 func000000000000000b:
 	movslq	%edi, %rax
-	leaq	-8(,%rax,8), %rax
-	sarq	$3, %rax
+	decq	%rax
 	retq
 
 	.prefalign	4, .Lfunc_end1, nop

@@ -9,9 +9,8 @@ func000000000000001b:
 	.prefalign	4, .Lfunc_end1, nop
 func000000000000001c:
 	andl	$1073737728, %edi
-	movabsq	$137438953440, %rax
-	addq	%rdi, %rax
-	shrq	$5, %rax
+	shrl	$5, %edi
+	leal	-1(%rdi), %eax
 	retq
 
 	.prefalign	4, .Lfunc_end2, nop

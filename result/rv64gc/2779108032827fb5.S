@@ -1,8 +1,6 @@
 func000000000000000b:
 	sext.w	a0, a0
-	slli	a0, a0, 3
-	addi	a0, a0, -8
-	srai	a0, a0, 3
+	addi	a0, a0, -1
 	ret
 
 func000000000000000a:

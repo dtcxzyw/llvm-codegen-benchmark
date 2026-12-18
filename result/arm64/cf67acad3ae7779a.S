@@ -5,8 +5,7 @@ func0000000000000002:
 	ret
 
 func0000000000000003:
-	sxtw	x8, w0
-	sub	x8, x8, #2
-	asr	x0, x8, #1
+	sbfx	x8, x0, #1, #31
+	sub	x0, x8, #1
 	ret
 

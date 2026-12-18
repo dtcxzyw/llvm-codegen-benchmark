@@ -60,10 +60,9 @@ func000000000000000a:
 
 	.prefalign	4, .Lfunc_end9, nop
 func0000000000000007:
-	shlq	$30, %rdi
-	movabsq	$4294967296, %rax
-	addq	%rdi, %rax
-	shrq	$32, %rax
+	shrq	$2, %rdi
+	movl	%edi, %eax
+	incq	%rax
 	retq
 
 	.prefalign	4, .Lfunc_end10, nop

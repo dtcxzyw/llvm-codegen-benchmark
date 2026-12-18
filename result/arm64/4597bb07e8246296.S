@@ -13,10 +13,11 @@ func000000000000000b:
 	ret
 
 func000000000000001a:
-	add	w8, w2, #256
+	lsr	w8, w2, #8
 	orr	w9, w0, w1
-	ubfx	w8, w8, #16, #15
-	orr	w0, w9, w8, lsl #8
+	add	w8, w8, #1
+	and	w8, w8, #0x7fff00
+	orr	w0, w9, w8
 	ret
 
 func0000000000000013:

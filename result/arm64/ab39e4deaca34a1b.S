@@ -2,8 +2,8 @@ func0000000000000026:
 	add	x8, x2, x1
 	sub	x8, x8, #1
 	and	x8, x8, x0
-	add	x8, x8, #64
-	lsr	x0, x8, #6
+	lsr	x8, x8, #6
+	add	x0, x8, #1
 	ret
 
 func000000000000003e:
