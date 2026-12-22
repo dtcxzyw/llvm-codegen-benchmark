@@ -9,16 +9,16 @@ func000000000000001a:
 
 	.prefalign	4, .Lfunc_end1, nop
 func000000000000001b:
-	bzhil	%esi, %edi, %eax
+	bzhiq	%rsi, %rdi, %rax
 	retq
 
 	.prefalign	4, .Lfunc_end2, nop
 func0000000000000003:
-	bzhil	%esi, %edi, %eax
+	bzhiq	%rsi, %rdi, %rax
 	retq
 
 	.prefalign	4, .Lfunc_end3, nop
 func000000000000000b:
-	bzhil	%esi, %edi, %eax
+	bzhiq	%rsi, %rdi, %rax
 	retq
 

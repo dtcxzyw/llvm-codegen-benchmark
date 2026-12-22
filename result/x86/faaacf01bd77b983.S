@@ -19,13 +19,13 @@ func0000000000000005:
 
 	.prefalign	4, .Lfunc_end2, nop
 func0000000000000006:
-	bzhil	%edx, %esi, %eax
+	bzhiq	%rdx, %rsi, %rax
 	orq	%rdi, %rax
 	retq
 
 	.prefalign	4, .Lfunc_end3, nop
 func0000000000000007:
-	bzhil	%edx, %esi, %eax
+	bzhiq	%rdx, %rsi, %rax
 	orq	%rdi, %rax
 	retq
 

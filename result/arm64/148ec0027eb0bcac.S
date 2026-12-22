@@ -1,16 +1,14 @@
 func000000000000000c:
-	mov	w8, #-1
-	add	w9, w0, w1
-	lsl	w8, w8, w2
-	mvn	w8, w8
-	and	x0, x9, x8
+	mov	x8, #-1
+	add	x9, x0, x1
+	lsl	x8, x8, x2
+	bic	x0, x9, x8
 	ret
 
 func000000000000000d:
-	mov	w8, #-1
-	add	w9, w0, w1
-	lsl	w8, w8, w2
-	mvn	w8, w8
-	and	x0, x9, x8
+	mov	x8, #-1
+	add	x9, x0, x1
+	lsl	x8, x8, x2
+	bic	x0, x9, x8
 	ret
 
